@@ -1,0 +1,45 @@
+# Environment secrets (NEVER commit .env)
+.env
+
+# Raw, processed, rejected, and exported large data files (NEVER commit raw data)
+data/raw/
+data/processed/
+data/rejects/
+data/exports/
+*.tar.gz
+*.tgz
+*.zip
+*.pcap
+*.pcapng
+*.parquet
+*.log.labeled
+*.log
+
+# Keep only the tiny 1,000-row sample folder trackable
+!data/sample/
+!data/sample/.gitkeep
+
+# Python environments & caches
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Jupyter notebooks checkpoints
+.ipynb_checkpoints/
+
+# Saved large ML models
+*.joblib
+*.pkl
+*.model
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
