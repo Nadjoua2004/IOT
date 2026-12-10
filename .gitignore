@@ -18,6 +18,7 @@ data/exports/
 # Keep only the tiny 1,000-row sample folder trackable
 !data/sample/
 !data/sample/.gitkeep
+!data/sample/*.log.labeled
 
 # Python environments & caches
 venv/
