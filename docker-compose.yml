@@ -19,7 +19,7 @@ services:
       start_period: 20s
 
   neo4j:
-    image: neo4j:5.24.0-community
+    image: neo4j:5.24.2-community
     container_name: iot23_neo4j
     restart: unless-stopped
     ports:
@@ -27,8 +27,8 @@ services:
       - "${NEO4J_BOLT_PORT:-7687}:7687"
     environment:
       NEO4J_AUTH: "${NEO4J_USER}/${NEO4J_PASSWORD}"
-      NEO4J_USER: ${NEO4J_USER}
-      NEO4J_PASSWORD: ${NEO4J_PASSWORD}
+      HEALTHCHECK_USER: ${NEO4J_USER}
+      HEALTHCHECK_PASSWORD: ${NEO4J_PASSWORD}
       NEO4J_PLUGINS: '["apoc", "graph-data-science"]'
       NEO4J_dbms_security_procedures_unrestricted: "apoc.*,gds.*"
       NEO4J_dbms_security_procedures_allowlist: "apoc.*,gds.*"
@@ -40,7 +40,7 @@ services:
       - neo4j_logs:/logs
       - neo4j_plugins:/plugins
     healthcheck:
-      test: ["CMD-SHELL", "cypher-shell -u \"$$NEO4J_USER\" -p \"$$NEO4J_PASSWORD\" 'RETURN 1' || exit 1"]
+      test: ["CMD-SHELL", "cypher-shell -u \"$$HEALTHCHECK_USER\" -p \"$$HEALTHCHECK_PASSWORD\" 'RETURN 1' || exit 1"]
       interval: 20s
       timeout: 10s
       retries: 10

@@ -1,0 +1,335 @@
+{
+  "dataset_size": "sample",
+  "random_seed": 42,
+  "generated_at": "2026-12-12T00:13:28.882309+00:00",
+  "feature_metadata": {
+    "rows": 1030,
+    "numeric_features": [
+      "src_port",
+      "dst_port",
+      "duration",
+      "orig_bytes",
+      "resp_bytes",
+      "missed_bytes",
+      "orig_pkts",
+      "orig_ip_bytes",
+      "resp_pkts",
+      "resp_ip_bytes",
+      "duration_missing",
+      "bytes_missing",
+      "total_bytes",
+      "total_pkts",
+      "bytes_ratio",
+      "pkts_ratio",
+      "bytes_per_sec",
+      "scan_like_flag",
+      "src_in_degree",
+      "src_out_degree",
+      "src_distinct_peers",
+      "src_pagerank"
+    ],
+    "categorical_features": [
+      "proto",
+      "service",
+      "conn_state",
+      "history"
+    ],
+    "graph_features_attached": true,
+    "leakage_columns_excluded": [
+      "_id",
+      "uid",
+      "ts",
+      "ts_epoch",
+      "src_ip",
+      "dst_ip",
+      "source_file",
+      "scenario_id",
+      "line_number",
+      "ingestion_run_id",
+      "ingested_at",
+      "parser_version",
+      "label_binary",
+      "label_detailed",
+      "label_raw",
+      "detailed_label_raw",
+      "tunnel_parents",
+      "local_orig",
+      "local_resp"
+    ],
+    "rare_multiclass_merged_into_other": [],
+    "min_multiclass_count": 10,
+    "binary_class_counts": {
+      "benign": 611,
+      "malicious": 419
+    },
+    "multiclass_counts": {
+      "Benign": 611,
+      "PartOfAHorizontalPortScan": 259,
+      "Okiru": 85,
+      "DDoS": 75
+    }
+  },
+  "split": {
+    "strategy": "StratifiedGroupKFold (leave-entire-scenarios-out)",
+    "train_rows": 780,
+    "test_rows": 250,
+    "train_scenarios": [
+      "CTU-Honeypot-Capture-4-1",
+      "CTU-Honeypot-Capture-5-1",
+      "CTU-Honeypot-Capture-7-1",
+      "CTU-IoT-Malware-Capture-17-1"
+    ],
+    "test_scenarios": [
+      "CTU-IoT-Malware-Capture-1-1"
+    ],
+    "train_class_counts": {
+      "benign": 530,
+      "malicious": 250
+    },
+    "test_class_counts": {
+      "benign": 81,
+      "malicious": 169
+    },
+    "scale_pos_weight": 2.12
+  },
+  "binary_models": [
+    {
+      "model": "MajorityBaseline",
+      "precision_malicious": 0.0,
+      "recall_malicious": 0.0,
+      "f1_macro": 0.2447,
+      "f1_benign": 0.4894,
+      "f1_malicious": 0.0,
+      "pr_auc": 0.676,
+      "roc_auc": 0.5,
+      "confusion_matrix": [
+        [
+          81,
+          0
+        ],
+        [
+          169,
+          0
+        ]
+      ],
+      "train_seconds": 0.0104,
+      "inference_flows_per_sec": 43188.34,
+      "model_size_kb": 0.0
+    },
+    {
+      "model": "DecisionTreeBaseline",
+      "precision_malicious": 0.0,
+      "recall_malicious": 0.0,
+      "f1_macro": 0.2447,
+      "f1_benign": 0.4894,
+      "f1_malicious": 0.0,
+      "pr_auc": 0.676,
+      "roc_auc": 0.5,
+      "confusion_matrix": [
+        [
+          81,
+          0
+        ],
+        [
+          169,
+          0
+        ]
+      ],
+      "train_seconds": 0.0183,
+      "inference_flows_per_sec": 44758.75,
+      "model_size_kb": 0.0
+    },
+    {
+      "model": "RandomForest",
+      "precision_malicious": 0.8333,
+      "recall_malicious": 0.1183,
+      "f1_macro": 0.3544,
+      "f1_benign": 0.5016,
+      "f1_malicious": 0.2073,
+      "pr_auc": 0.886,
+      "roc_auc": 0.8752,
+      "confusion_matrix": [
+        [
+          77,
+          4
+        ],
+        [
+          149,
+          20
+        ]
+      ],
+      "train_seconds": 0.2256,
+      "inference_flows_per_sec": 7518.05,
+      "model_size_kb": 102.0
+    },
+    {
+      "model": "XGBoost",
+      "precision_malicious": 0.1486,
+      "recall_malicious": 0.0651,
+      "f1_macro": 0.1153,
+      "f1_benign": 0.1401,
+      "f1_malicious": 0.0905,
+      "pr_auc": 0.6417,
+      "roc_auc": 0.1437,
+      "confusion_matrix": [
+        [
+          18,
+          63
+        ],
+        [
+          158,
+          11
+        ]
+      ],
+      "train_seconds": 0.1158,
+      "inference_flows_per_sec": 29519.08,
+      "model_size_kb": 80.81
+    }
+  ],
+  "multiclass_summary": {
+    "classes": [
+      "Benign",
+      "DDoS",
+      "Okiru",
+      "PartOfAHorizontalPortScan"
+    ],
+    "train_classes_present": [
+      "Benign",
+      "DDoS",
+      "Okiru",
+      "PartOfAHorizontalPortScan"
+    ],
+    "test_classes_present": [
+      "Benign",
+      "PartOfAHorizontalPortScan"
+    ],
+    "rf_macro_f1": 0.2447,
+    "note": "In a strict leave-scenarios-out split, malware families unique to a held-out scenario cannot be seen during training; binary detection still tests generalization to unseen attacks."
+  },
+  "feature_importances": {
+    "RandomForest": [
+      {
+        "feature": "num__src_out_degree",
+        "importance": 0.139548
+      },
+      {
+        "feature": "num__dst_port",
+        "importance": 0.13466
+      },
+      {
+        "feature": "num__src_distinct_peers",
+        "importance": 0.116179
+      },
+      {
+        "feature": "cat__history_S",
+        "importance": 0.090942
+      },
+      {
+        "feature": "num__scan_like_flag",
+        "importance": 0.086119
+      },
+      {
+        "feature": "num__duration",
+        "importance": 0.071742
+      },
+      {
+        "feature": "cat__proto_tcp",
+        "importance": 0.045643
+      },
+      {
+        "feature": "cat__conn_state_S0",
+        "importance": 0.045346
+      },
+      {
+        "feature": "num__bytes_per_sec",
+        "importance": 0.039134
+      },
+      {
+        "feature": "num__total_bytes",
+        "importance": 0.031236
+      },
+      {
+        "feature": "num__bytes_ratio",
+        "importance": 0.026075
+      },
+      {
+        "feature": "num__pkts_ratio",
+        "importance": 0.023357
+      },
+      {
+        "feature": "num__orig_ip_bytes",
+        "importance": 0.023224
+      },
+      {
+        "feature": "num__orig_bytes",
+        "importance": 0.020387
+      },
+      {
+        "feature": "num__resp_ip_bytes",
+        "importance": 0.019171
+      }
+    ],
+    "XGBoost": [
+      {
+        "feature": "num__dst_port",
+        "importance": 1.0
+      },
+      {
+        "feature": "cat__history_missing",
+        "importance": 0.0
+      },
+      {
+        "feature": "cat__history_^f",
+        "importance": 0.0
+      },
+      {
+        "feature": "cat__history_^d",
+        "importance": 0.0
+      },
+      {
+        "feature": "cat__history_ShAFf",
+        "importance": 0.0
+      },
+      {
+        "feature": "cat__history_ShDadAttt",
+        "importance": 0.0
+      },
+      {
+        "feature": "cat__history_ShADafdtF",
+        "importance": 0.0
+      },
+      {
+        "feature": "cat__history_ShADafF",
+        "importance": 0.0
+      },
+      {
+        "feature": "cat__history_ShADadttWWtf",
+        "importance": 0.0
+      },
+      {
+        "feature": "cat__history_ShAFaf",
+        "importance": 0.0
+      },
+      {
+        "feature": "cat__history_ShADadtf",
+        "importance": 0.0
+      },
+      {
+        "feature": "cat__history_ShADadr",
+        "importance": 0.0
+      },
+      {
+        "feature": "cat__history_ShADadftF",
+        "importance": 0.0
+      },
+      {
+        "feature": "cat__history_ShADadfr",
+        "importance": 0.0
+      },
+      {
+        "feature": "cat__history_ShADadfFr",
+        "importance": 0.0
+      }
+    ]
+  }
+}

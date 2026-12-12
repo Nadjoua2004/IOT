@@ -1,0 +1,3070 @@
+{
+  "q01_top_talkers": [
+    {
+      "_id": "192.168.100.111",
+      "flows": 250,
+      "total_bytes": 0
+    },
+    {
+      "_id": "192.168.100.103",
+      "flows": 245,
+      "total_bytes": 288
+    },
+    {
+      "_id": "192.168.1.132",
+      "flows": 200,
+      "total_bytes": 373618
+    },
+    {
+      "_id": "192.168.2.3",
+      "flows": 154,
+      "total_bytes": 336915536
+    },
+    {
+      "_id": "fe80::5bcc:698e:39d5:cdf",
+      "flows": 64,
+      "total_bytes": 40852
+    },
+    {
+      "_id": "0.0.0.0",
+      "flows": 33,
+      "total_bytes": 144599
+    },
+    {
+      "_id": "::",
+      "flows": 26,
+      "total_bytes": 7688
+    },
+    {
+      "_id": "192.168.4.2",
+      "flows": 9,
+      "total_bytes": 0
+    },
+    {
+      "_id": "fe80::4eef:c0ff:fe27:561e",
+      "flows": 8,
+      "total_bytes": 2844
+    },
+    {
+      "_id": "192.168.2.1",
+      "flows": 6,
+      "total_bytes": 2412
+    }
+  ],
+  "q02_traffic_per_minute": [
+    {
+      "_id": "2018-05-09 15:30:00",
+      "flows": 82,
+      "malicious_flows": 44
+    },
+    {
+      "_id": "2018-05-09 15:31:00",
+      "flows": 130,
+      "malicious_flows": 91
+    },
+    {
+      "_id": "2018-05-09 15:32:00",
+      "flows": 38,
+      "malicious_flows": 34
+    },
+    {
+      "_id": "2018-09-06 09:43:00",
+      "flows": 250,
+      "malicious_flows": 250
+    },
+    {
+      "_id": "2018-09-21 09:40:00",
+      "flows": 1,
+      "malicious_flows": 0
+    },
+    {
+      "_id": "2018-09-21 09:41:00",
+      "flows": 4,
+      "malicious_flows": 0
+    },
+    {
+      "_id": "2018-09-21 09:43:00",
+      "flows": 1,
+      "malicious_flows": 0
+    },
+    {
+      "_id": "2018-09-21 09:45:00",
+      "flows": 1,
+      "malicious_flows": 0
+    },
+    {
+      "_id": "2018-09-21 09:46:00",
+      "flows": 3,
+      "malicious_flows": 0
+    },
+    {
+      "_id": "2018-09-21 09:48:00",
+      "flows": 1,
+      "malicious_flows": 0
+    },
+    {
+      "_id": "2018-09-21 09:50:00",
+      "flows": 1,
+      "malicious_flows": 0
+    },
+    {
+      "_id": "2018-09-21 09:52:00",
+      "flows": 60,
+      "malicious_flows": 0
+    },
+    {
+      "_id": "2018-09-21 09:53:00",
+      "flows": 7,
+      "malicious_flows": 0
+    },
+    {
+      "_id": "2018-09-21 09:54:00",
+      "flows": 7,
+      "malicious_flows": 0
+    },
+    {
+      "_id": "2018-09-21 09:56:00",
+      "flows": 3,
+      "malicious_flows": 0
+    },
+    {
+      "_id": "2018-09-21 09:57:00",
+      "flows": 16,
+      "malicious_flows": 0
+    },
+    {
+      "_id": "2018-09-21 09:58:00",
+      "flows": 2,
+      "malicious_flows": 0
+    },
+    {
+      "_id": "2018-09-21 10:00:00",
+      "flows": 6,
+      "malicious_flows": 0
+    },
+    {
+      "_id": "2018-09-21 10:02:00",
+      "flows": 16,
+      "malicious_flows": 0
+    },
+    {
+      "_id": "2018-09-21 10:03:00",
+      "flows": 2,
+      "malicious_flows": 0
+    },
+    {
+      "_id": "2018-09-21 10:04:00",
+      "flows": 3,
+      "malicious_flows": 0
+    },
+    {
+      "_id": "2018-09-21 10:05:00",
+      "flows": 3,
+      "malicious_flows": 0
+    },
+    {
+      "_id": "2018-09-21 10:07:00",
+      "flows": 14,
+      "malicious_flows": 0
+    },
+    {
+      "_id": "2018-09-21 10:08:00",
+      "flows": 2,
+      "malicious_flows": 0
+    },
+    {
+      "_id": "2018-09-21 10:09:00",
+      "flows": 1,
+      "malicious_flows": 0
+    },
+    {
+      "_id": "2018-09-21 10:11:00",
+      "flows": 4,
+      "malicious_flows": 0
+    },
+    {
+      "_id": "2018-09-21 10:12:00",
+      "flows": 14,
+      "malicious_flows": 0
+    },
+    {
+      "_id": "2018-09-21 10:13:00",
+      "flows": 3,
+      "malicious_flows": 0
+    },
+    {
+      "_id": "2018-09-21 10:14:00",
+      "flows": 1,
+      "malicious_flows": 0
+    },
+    {
+      "_id": "2018-09-21 10:15:00",
+      "flows": 1,
+      "malicious_flows": 0
+    },
+    {
+      "_id": "2018-09-21 10:17:00",
+      "flows": 16,
+      "malicious_flows": 0
+    },
+    {
+      "_id": "2018-09-21 10:18:00",
+      "flows": 2,
+      "malicious_flows": 0
+    },
+    {
+      "_id": "2018-09-21 10:19:00",
+      "flows": 1,
+      "malicious_flows": 0
+    },
+    {
+      "_id": "2018-09-21 10:20:00",
+      "flows": 2,
+      "malicious_flows": 0
+    },
+    {
+      "_id": "2018-09-21 10:22:00",
+      "flows": 2,
+      "malicious_flows": 0
+    },
+    {
+      "_id": "2018-10-25 12:06:00",
+      "flows": 1,
+      "malicious_flows": 0
+    },
+    {
+      "_id": "2018-10-25 12:08:00",
+      "flows": 1,
+      "malicious_flows": 0
+    },
+    {
+      "_id": "2018-10-25 12:09:00",
+      "flows": 1,
+      "malicious_flows": 0
+    },
+    {
+      "_id": "2018-10-25 12:10:00",
+      "flows": 1,
+      "malicious_flows": 0
+    },
+    {
+      "_id": "2018-10-25 12:17:00",
+      "flows": 3,
+      "malicious_flows": 0
+    },
+    {
+      "_id": "2018-10-25 12:21:00",
+      "flows": 1,
+      "malicious_flows": 0
+    },
+    {
+      "_id": "2018-10-25 12:23:00",
+      "flows": 1,
+      "malicious_flows": 0
+    },
+    {
+      "_id": "2018-10-25 12:25:00",
+      "flows": 1,
+      "malicious_flows": 0
+    },
+    {
+      "_id": "2018-10-25 12:26:00",
+      "flows": 1,
+      "malicious_flows": 0
+    },
+    {
+      "_id": "2018-10-25 12:32:00",
+      "flows": 2,
+      "malicious_flows": 0
+    },
+    {
+      "_id": "2018-10-25 12:38:00",
+      "flows": 1,
+      "malicious_flows": 0
+    },
+    {
+      "_id": "2018-10-25 12:41:00",
+      "flows": 1,
+      "malicious_flows": 0
+    },
+    {
+      "_id": "2018-10-25 12:43:00",
+      "flows": 1,
+      "malicious_flows": 0
+    },
+    {
+      "_id": "2018-10-25 12:44:00",
+      "flows": 1,
+      "malicious_flows": 0
+    },
+    {
+      "_id": "2018-10-25 12:45:00",
+      "flows": 1,
+      "malicious_flows": 0
+    },
+    {
+      "_id": "2018-10-25 12:47:00",
+      "flows": 2,
+      "malicious_flows": 0
+    },
+    {
+      "_id": "2018-10-25 12:56:00",
+      "flows": 1,
+      "malicious_flows": 0
+    },
+    {
+      "_id": "2018-10-25 12:58:00",
+      "flows": 1,
+      "malicious_flows": 0
+    },
+    {
+      "_id": "2018-10-25 12:59:00",
+      "flows": 1,
+      "malicious_flows": 0
+    },
+    {
+      "_id": "2018-10-25 13:01:00",
+      "flows": 2,
+      "malicious_flows": 0
+    },
+    {
+      "_id": "2018-10-25 13:02:00",
+      "flows": 9,
+      "malicious_flows": 0
+    },
+    {
+      "_id": "2018-10-25 13:03:00",
+      "flows": 1,
+      "malicious_flows": 0
+    },
+    {
+      "_id": "2018-10-25 13:14:00",
+      "flows": 1,
+      "malicious_flows": 0
+    },
+    {
+      "_id": "2018-10-25 13:17:00",
+      "flows": 2,
+      "malicious_flows": 0
+    },
+    {
+      "_id": "2018-10-25 13:29:00",
+      "flows": 1,
+      "malicious_flows": 0
+    },
+    {
+      "_id": "2018-10-25 13:32:00",
+      "flows": 2,
+      "malicious_flows": 0
+    },
+    {
+      "_id": "2018-10-25 13:34:00",
+      "flows": 1,
+      "malicious_flows": 0
+    },
+    {
+      "_id": "2018-10-25 13:36:00",
+      "flows": 1,
+      "malicious_flows": 0
+    },
+    {
+      "_id": "2018-10-25 13:37:00",
+      "flows": 1,
+      "malicious_flows": 0
+    },
+    {
+      "_id": "2018-10-25 13:47:00",
+      "flows": 3,
+      "malicious_flows": 0
+    },
+    {
+      "_id": "2018-10-25 13:49:00",
+      "flows": 2,
+      "malicious_flows": 0
+    },
+    {
+      "_id": "2018-10-25 13:55:00",
+      "flows": 1,
+      "malicious_flows": 0
+    },
+    {
+      "_id": "2018-10-25 14:02:00",
+      "flows": 8,
+      "malicious_flows": 0
+    },
+    {
+      "_id": "2018-10-25 14:10:00",
+      "flows": 1,
+      "malicious_flows": 0
+    },
+    {
+      "_id": "2018-10-25 14:12:00",
+      "flows": 1,
+      "malicious_flows": 0
+    },
+    {
+      "_id": "2018-10-25 14:13:00",
+      "flows": 1,
+      "malicious_flows": 0
+    },
+    {
+      "_id": "2018-10-25 14:17:00",
+      "flows": 2,
+      "malicious_flows": 0
+    },
+    {
+      "_id": "2018-10-25 14:24:00",
+      "flows": 1,
+      "malicious_flows": 0
+    },
+    {
+      "_id": "2018-10-25 14:25:00",
+      "flows": 1,
+      "malicious_flows": 0
+    },
+    {
+      "_id": "2018-10-25 14:32:00",
+      "flows": 2,
+      "malicious_flows": 0
+    },
+    {
+      "_id": "2018-10-25 14:44:00",
+      "flows": 1,
+      "malicious_flows": 0
+    },
+    {
+      "_id": "2018-10-25 14:47:00",
+      "flows": 2,
+      "malicious_flows": 0
+    },
+    {
+      "_id": "2018-10-25 14:48:00",
+      "flows": 2,
+      "malicious_flows": 0
+    },
+    {
+      "_id": "2018-10-25 14:58:00",
+      "flows": 1,
+      "malicious_flows": 0
+    },
+    {
+      "_id": "2018-10-25 15:02:00",
+      "flows": 8,
+      "malicious_flows": 0
+    },
+    {
+      "_id": "2018-10-25 15:17:00",
+      "flows": 2,
+      "malicious_flows": 0
+    },
+    {
+      "_id": "2018-10-25 15:18:00",
+      "flows": 1,
+      "malicious_flows": 0
+    },
+    {
+      "_id": "2018-10-25 15:22:00",
+      "flows": 1,
+      "malicious_flows": 0
+    },
+    {
+      "_id": "2018-10-25 15:24:00",
+      "flows": 1,
+      "malicious_flows": 0
+    },
+    {
+      "_id": "2018-10-25 15:32:00",
+      "flows": 2,
+      "malicious_flows": 0
+    },
+    {
+      "_id": "2018-10-25 15:33:00",
+      "flows": 1,
+      "malicious_flows": 0
+    },
+    {
+      "_id": "2018-10-25 15:47:00",
+      "flows": 2,
+      "malicious_flows": 0
+    },
+    {
+      "_id": "2018-10-25 15:53:00",
+      "flows": 1,
+      "malicious_flows": 0
+    },
+    {
+      "_id": "2018-10-25 15:58:00",
+      "flows": 1,
+      "malicious_flows": 0
+    },
+    {
+      "_id": "2018-10-25 15:59:00",
+      "flows": 1,
+      "malicious_flows": 0
+    },
+    {
+      "_id": "2018-10-25 16:02:00",
+      "flows": 10,
+      "malicious_flows": 0
+    },
+    {
+      "_id": "2018-10-25 16:08:00",
+      "flows": 1,
+      "malicious_flows": 0
+    },
+    {
+      "_id": "2018-10-25 16:17:00",
+      "flows": 2,
+      "malicious_flows": 0
+    },
+    {
+      "_id": "2018-10-25 16:29:00",
+      "flows": 1,
+      "malicious_flows": 0
+    },
+    {
+      "_id": "2018-10-25 16:32:00",
+      "flows": 2,
+      "malicious_flows": 0
+    },
+    {
+      "_id": "2018-10-25 16:34:00",
+      "flows": 2,
+      "malicious_flows": 0
+    },
+    {
+      "_id": "2018-10-25 16:43:00",
+      "flows": 1,
+      "malicious_flows": 0
+    },
+    {
+      "_id": "2018-10-25 16:47:00",
+      "flows": 2,
+      "malicious_flows": 0
+    },
+    {
+      "_id": "2018-10-25 17:02:00",
+      "flows": 8,
+      "malicious_flows": 0
+    },
+    {
+      "_id": "2018-10-25 17:05:00",
+      "flows": 1,
+      "malicious_flows": 0
+    }
+  ],
+  "q03_label_distribution_per_scenario": [
+    {
+      "_id": {
+        "scenario": "CTU-Honeypot-Capture-4-1",
+        "label": "benign"
+      },
+      "count": 200
+    },
+    {
+      "_id": {
+        "scenario": "CTU-Honeypot-Capture-5-1",
+        "label": "benign"
+      },
+      "count": 200
+    },
+    {
+      "_id": {
+        "scenario": "CTU-Honeypot-Capture-7-1",
+        "label": "benign"
+      },
+      "count": 130
+    },
+    {
+      "_id": {
+        "scenario": "CTU-IoT-Malware-Capture-1-1",
+        "label": "malicious"
+      },
+      "count": 169
+    },
+    {
+      "_id": {
+        "scenario": "CTU-IoT-Malware-Capture-1-1",
+        "label": "benign"
+      },
+      "count": 81
+    },
+    {
+      "_id": {
+        "scenario": "CTU-IoT-Malware-Capture-17-1",
+        "label": "malicious"
+      },
+      "count": 250
+    }
+  ],
+  "q04_top_malicious_dst_ports": [
+    {
+      "_id": 8081,
+      "flows": 90
+    },
+    {
+      "_id": 37215,
+      "flows": 85
+    },
+    {
+      "_id": 23,
+      "flows": 83
+    },
+    {
+      "_id": 52869,
+      "flows": 75
+    },
+    {
+      "_id": 8080,
+      "flows": 50
+    },
+    {
+      "_id": 2323,
+      "flows": 25
+    },
+    {
+      "_id": 9527,
+      "flows": 11
+    }
+  ],
+  "q05_hosts_many_distinct_ports": [
+    {
+      "_id": "192.168.100.103",
+      "flows": 245,
+      "distinct_ports": 70
+    },
+    {
+      "_id": "192.168.2.3",
+      "flows": 154,
+      "distinct_ports": 7
+    },
+    {
+      "_id": "192.168.1.132",
+      "flows": 200,
+      "distinct_ports": 6
+    },
+    {
+      "_id": "192.168.1.158",
+      "flows": 6,
+      "distinct_ports": 4
+    },
+    {
+      "_id": "192.168.100.111",
+      "flows": 250,
+      "distinct_ports": 3
+    },
+    {
+      "_id": "fe80::5bcc:698e:39d5:cdf",
+      "flows": 64,
+      "distinct_ports": 3
+    },
+    {
+      "_id": "fe80::4eef:c0ff:fe27:561e",
+      "flows": 8,
+      "distinct_ports": 3
+    },
+    {
+      "_id": "::",
+      "flows": 26,
+      "distinct_ports": 2
+    },
+    {
+      "_id": "fe80::6a05:71ff:fe67:dff2",
+      "flows": 2,
+      "distinct_ports": 2
+    },
+    {
+      "_id": "77.217.131.211",
+      "flows": 1,
+      "distinct_ports": 1
+    }
+  ],
+  "q06_avg_duration_bytes_by_proto_service": [
+    {
+      "_id": {
+        "proto": "tcp",
+        "service": "unknown"
+      },
+      "flows": 525,
+      "avg_duration": 0.5056614882506527,
+      "avg_orig_bytes": 0.9765013054830287,
+      "avg_resp_bytes": 0.28720626631853785
+    },
+    {
+      "_id": {
+        "proto": "udp",
+        "service": "dns"
+      },
+      "flows": 196,
+      "avg_duration": 1.7193463812154697,
+      "avg_orig_bytes": 341.64088397790056,
+      "avg_resp_bytes": 124.17127071823204
+    },
+    {
+      "_id": {
+        "proto": "udp",
+        "service": "unknown"
+      },
+      "flows": 149,
+      "avg_duration": 92.70949879518072,
+      "avg_orig_bytes": 3537.8313253012047,
+      "avg_resp_bytes": 42.21686746987952
+    },
+    {
+      "_id": {
+        "proto": "icmp",
+        "service": "unknown"
+      },
+      "flows": 64,
+      "avg_duration": 104.73770211864407,
+      "avg_orig_bytes": 281.08474576271186,
+      "avg_resp_bytes": 57.6271186440678
+    },
+    {
+      "_id": {
+        "proto": "udp",
+        "service": "dhcp"
+      },
+      "flows": 37,
+      "avg_duration": 81.00088856756757,
+      "avg_orig_bytes": 3916.189189189189,
+      "avg_resp_bytes": 178.3783783783784
+    },
+    {
+      "_id": {
+        "proto": "tcp",
+        "service": "http"
+      },
+      "flows": 32,
+      "avg_duration": 54.6054878125,
+      "avg_orig_bytes": 1148.6875,
+      "avg_resp_bytes": 849.0625
+    },
+    {
+      "_id": {
+        "proto": "tcp",
+        "service": "ssl"
+      },
+      "flows": 27,
+      "avg_duration": 275.12971633333336,
+      "avg_orig_bytes": 12098.518518518518,
+      "avg_resp_bytes": 12489153.888888888
+    }
+  ],
+  "q07_conn_state_benign_vs_malicious": [
+    {
+      "_id": {
+        "conn_state": "S0",
+        "label": "malicious"
+      },
+      "count": 417
+    },
+    {
+      "_id": {
+        "conn_state": "SF",
+        "label": "benign"
+      },
+      "count": 283
+    },
+    {
+      "_id": {
+        "conn_state": "S0",
+        "label": "benign"
+      },
+      "count": 203
+    },
+    {
+      "_id": {
+        "conn_state": "OTH",
+        "label": "benign"
+      },
+      "count": 65
+    },
+    {
+      "_id": {
+        "conn_state": "SH",
+        "label": "benign"
+      },
+      "count": 23
+    },
+    {
+      "_id": {
+        "conn_state": "RSTR",
+        "label": "benign"
+      },
+      "count": 13
+    },
+    {
+      "_id": {
+        "conn_state": "SHR",
+        "label": "benign"
+      },
+      "count": 12
+    },
+    {
+      "_id": {
+        "conn_state": "S3",
+        "label": "benign"
+      },
+      "count": 8
+    },
+    {
+      "_id": {
+        "conn_state": "S1",
+        "label": "benign"
+      },
+      "count": 3
+    },
+    {
+      "_id": {
+        "conn_state": "REJ",
+        "label": "malicious"
+      },
+      "count": 2
+    },
+    {
+      "_id": {
+        "conn_state": "RSTO",
+        "label": "benign"
+      },
+      "count": 1
+    }
+  ],
+  "q08_rare_detailed_labels": [
+    {
+      "_id": "DDoS",
+      "count": 75
+    },
+    {
+      "_id": "Okiru",
+      "count": 85
+    },
+    {
+      "_id": "PartOfAHorizontalPortScan",
+      "count": 259
+    }
+  ],
+  "q09_busiest_windows": [
+    {
+      "_id": "2018-09-06 09:43:00",
+      "flows": 250,
+      "bytes": 20000
+    },
+    {
+      "_id": "2018-05-09 15:31:00",
+      "flows": 130,
+      "bytes": 11088
+    },
+    {
+      "_id": "2018-05-09 15:30:00",
+      "flows": 82,
+      "bytes": 6784
+    },
+    {
+      "_id": "2018-09-21 09:52:00",
+      "flows": 60,
+      "bytes": 6648329
+    },
+    {
+      "_id": "2018-05-09 15:32:00",
+      "flows": 38,
+      "bytes": 3600
+    },
+    {
+      "_id": "2018-09-21 10:02:00",
+      "flows": 16,
+      "bytes": 5393
+    },
+    {
+      "_id": "2018-09-21 09:57:00",
+      "flows": 16,
+      "bytes": 3390
+    },
+    {
+      "_id": "2018-09-21 10:17:00",
+      "flows": 16,
+      "bytes": 5106
+    },
+    {
+      "_id": "2018-09-21 10:07:00",
+      "flows": 14,
+      "bytes": 6122
+    },
+    {
+      "_id": "2018-09-21 10:12:00",
+      "flows": 14,
+      "bytes": 16808
+    }
+  ],
+  "q10_failed_connection_ratio_per_host": [
+    {
+      "_id": "192.168.100.111",
+      "total_flows": 250,
+      "failed_flows": 250,
+      "failed_ratio": 1.0
+    },
+    {
+      "_id": "0.0.0.0",
+      "total_flows": 33,
+      "failed_flows": 33,
+      "failed_ratio": 1.0
+    },
+    {
+      "_id": "fe80::80e6:50ff:fe12:1464",
+      "total_flows": 6,
+      "failed_flows": 6,
+      "failed_ratio": 1.0
+    },
+    {
+      "_id": "169.254.15.115",
+      "total_flows": 6,
+      "failed_flows": 6,
+      "failed_ratio": 1.0
+    },
+    {
+      "_id": "fe80::18:e207:b314:641b",
+      "total_flows": 6,
+      "failed_flows": 6,
+      "failed_ratio": 1.0
+    },
+    {
+      "_id": "192.168.2.1",
+      "total_flows": 6,
+      "failed_flows": 6,
+      "failed_ratio": 1.0
+    },
+    {
+      "_id": "fe80::211:32ff:fe8d:ffe2",
+      "total_flows": 2,
+      "failed_flows": 2,
+      "failed_ratio": 1.0
+    },
+    {
+      "_id": "192.168.100.103",
+      "total_flows": 245,
+      "failed_flows": 242,
+      "failed_ratio": 0.9877551020408163
+    },
+    {
+      "_id": "fe80::4eef:c0ff:fe27:561e",
+      "total_flows": 8,
+      "failed_flows": 6,
+      "failed_ratio": 0.75
+    },
+    {
+      "_id": "fe80::5bcc:698e:39d5:cdf",
+      "total_flows": 64,
+      "failed_flows": 42,
+      "failed_ratio": 0.65625
+    }
+  ],
+  "q11_selective_scenario_malicious": [],
+  "q12_selective_src_ip_timeline": [
+    {
+      "_id": "75b15ebf9e38142ebf0065438a618246",
+      "ts": "2018-10-25 12:06:37.400000",
+      "ts_epoch": 1540469197.400159,
+      "uid": "CnaDAG3n5r8eiG4su2",
+      "src": {
+        "ip": "192.168.1.132",
+        "port": 1900
+      },
+      "dst": {
+        "ip": "239.255.255.250",
+        "port": 1900
+      },
+      "proto": "udp",
+      "service": null,
+      "conn_state": "S0",
+      "history": "D",
+      "stats": {
+        "duration": 160.367579,
+        "orig_bytes": 7536,
+        "resp_bytes": 0,
+        "missed_bytes": 0,
+        "orig_pkts": 24,
+        "orig_ip_bytes": 8208,
+        "resp_pkts": 0,
+        "resp_ip_bytes": 0
+      },
+      "label": {
+        "binary": "benign",
+        "detailed": "Benign",
+        "raw": "benign",
+        "detailed_raw": null
+      },
+      "meta": {
+        "scenario": "CTU-Honeypot-Capture-4-1",
+        "source_file": "CTU-Honeypot-Capture-4-1__conn.log.labeled",
+        "line_number": 10,
+        "run_id": "run_20261212T001302Z_39ae42d9",
+        "ingested_at": "2026-12-12T00:13:02.448026+00:00",
+        "parser_version": "1.0.0"
+      }
+    },
+    {
+      "_id": "0123e76fc8d71147dc1017f97234f284",
+      "ts": "2018-10-25 12:08:22.538000",
+      "ts_epoch": 1540469302.53864,
+      "uid": "CGm6jB4dXK71ZDWUDh",
+      "src": {
+        "ip": "192.168.1.132",
+        "port": 58687
+      },
+      "dst": {
+        "ip": "216.239.35.4",
+        "port": 123
+      },
+      "proto": "udp",
+      "service": null,
+      "conn_state": "SF",
+      "history": "Dd",
+      "stats": {
+        "duration": 0.114184,
+        "orig_bytes": 48,
+        "resp_bytes": 48,
+        "missed_bytes": 0,
+        "orig_pkts": 1,
+        "orig_ip_bytes": 76,
+        "resp_pkts": 1,
+        "resp_ip_bytes": 76
+      },
+      "label": {
+        "binary": "benign",
+        "detailed": "Benign",
+        "raw": "benign",
+        "detailed_raw": null
+      },
+      "meta": {
+        "scenario": "CTU-Honeypot-Capture-4-1",
+        "source_file": "CTU-Honeypot-Capture-4-1__conn.log.labeled",
+        "line_number": 9,
+        "run_id": "run_20261212T001302Z_39ae42d9",
+        "ingested_at": "2026-12-12T00:13:02.448026+00:00",
+        "parser_version": "1.0.0"
+      }
+    },
+    {
+      "_id": "8148b2ee2bc69618feb85f092caebb37",
+      "ts": "2018-10-25 12:09:45.734000",
+      "ts_epoch": 1540469385.734089,
+      "uid": "CUrxU238nt0m6yTgKf",
+      "src": {
+        "ip": "192.168.1.132",
+        "port": 32893
+      },
+      "dst": {
+        "ip": "216.239.35.8",
+        "port": 123
+      },
+      "proto": "udp",
+      "service": null,
+      "conn_state": "SF",
+      "history": "Dd",
+      "stats": {
+        "duration": 0.016986,
+        "orig_bytes": 48,
+        "resp_bytes": 48,
+        "missed_bytes": 0,
+        "orig_pkts": 1,
+        "orig_ip_bytes": 76,
+        "resp_pkts": 1,
+        "resp_ip_bytes": 76
+      },
+      "label": {
+        "binary": "benign",
+        "detailed": "Benign",
+        "raw": "benign",
+        "detailed_raw": null
+      },
+      "meta": {
+        "scenario": "CTU-Honeypot-Capture-4-1",
+        "source_file": "CTU-Honeypot-Capture-4-1__conn.log.labeled",
+        "line_number": 11,
+        "run_id": "run_20261212T001302Z_39ae42d9",
+        "ingested_at": "2026-12-12T00:13:02.448026+00:00",
+        "parser_version": "1.0.0"
+      }
+    },
+    {
+      "_id": "e523541415f75f721df1fd0c64a38e20",
+      "ts": "2018-10-25 12:10:18.379000",
+      "ts_epoch": 1540469418.379528,
+      "uid": "CAvXOZ3htimWEtglii",
+      "src": {
+        "ip": "192.168.1.132",
+        "port": 1900
+      },
+      "dst": {
+        "ip": "239.255.255.250",
+        "port": 1900
+      },
+      "proto": "udp",
+      "service": null,
+      "conn_state": "S0",
+      "history": "D",
+      "stats": {
+        "duration": 384.518261,
+        "orig_bytes": 15072,
+        "resp_bytes": 0,
+        "missed_bytes": 0,
+        "orig_pkts": 48,
+        "orig_ip_bytes": 16416,
+        "resp_pkts": 0,
+        "resp_ip_bytes": 0
+      },
+      "label": {
+        "binary": "benign",
+        "detailed": "Benign",
+        "raw": "benign",
+        "detailed_raw": null
+      },
+      "meta": {
+        "scenario": "CTU-Honeypot-Capture-4-1",
+        "source_file": "CTU-Honeypot-Capture-4-1__conn.log.labeled",
+        "line_number": 14,
+        "run_id": "run_20261212T001302Z_39ae42d9",
+        "ingested_at": "2026-12-12T00:13:02.448026+00:00",
+        "parser_version": "1.0.0"
+      }
+    },
+    {
+      "_id": "7d147f541f3ced1ca2caad167fe08cee",
+      "ts": "2018-10-25 12:17:11.265000",
+      "ts_epoch": 1540469831.265405,
+      "uid": "CUo9DH2QDnCaBIGjkg",
+      "src": {
+        "ip": "192.168.1.132",
+        "port": 52801
+      },
+      "dst": {
+        "ip": "192.168.1.1",
+        "port": 53
+      },
+      "proto": "udp",
+      "service": "dns",
+      "conn_state": "SF",
+      "history": "Dd",
+      "stats": {
+        "duration": 0.036724,
+        "orig_bytes": 34,
+        "resp_bytes": 311,
+        "missed_bytes": 0,
+        "orig_pkts": 1,
+        "orig_ip_bytes": 62,
+        "resp_pkts": 1,
+        "resp_ip_bytes": 339
+      },
+      "label": {
+        "binary": "benign",
+        "detailed": "Benign",
+        "raw": "benign",
+        "detailed_raw": null
+      },
+      "meta": {
+        "scenario": "CTU-Honeypot-Capture-4-1",
+        "source_file": "CTU-Honeypot-Capture-4-1__conn.log.labeled",
+        "line_number": 13,
+        "run_id": "run_20261212T001302Z_39ae42d9",
+        "ingested_at": "2026-12-12T00:13:02.448026+00:00",
+        "parser_version": "1.0.0"
+      }
+    },
+    {
+      "_id": "83827781d517d7f8f0303ede2346036e",
+      "ts": "2018-10-25 12:17:11.302000",
+      "ts_epoch": 1540469831.302625,
+      "uid": "CGQf8t1kjdxB5PHXL4",
+      "src": {
+        "ip": "192.168.1.132",
+        "port": 53395
+      },
+      "dst": {
+        "ip": "2.16.60.82",
+        "port": 443
+      },
+      "proto": "tcp",
+      "service": null,
+      "conn_state": "SF",
+      "history": "ShAFf",
+      "stats": {
+        "duration": 0.003497,
+        "orig_bytes": 0,
+        "resp_bytes": 0,
+        "missed_bytes": 0,
+        "orig_pkts": 5,
+        "orig_ip_bytes": 212,
+        "resp_pkts": 3,
+        "resp_ip_bytes": 144
+      },
+      "label": {
+        "binary": "benign",
+        "detailed": "Benign",
+        "raw": "benign",
+        "detailed_raw": null
+      },
+      "meta": {
+        "scenario": "CTU-Honeypot-Capture-4-1",
+        "source_file": "CTU-Honeypot-Capture-4-1__conn.log.labeled",
+        "line_number": 12,
+        "run_id": "run_20261212T001302Z_39ae42d9",
+        "ingested_at": "2026-12-12T00:13:02.448026+00:00",
+        "parser_version": "1.0.0"
+      }
+    },
+    {
+      "_id": "252e0d518d02463a41e8ad904a5d56f8",
+      "ts": "2018-10-25 12:17:43.253000",
+      "ts_epoch": 1540469863.253209,
+      "uid": "CP01y62UX7tbTa1x39",
+      "src": {
+        "ip": "192.168.1.132",
+        "port": 1900
+      },
+      "dst": {
+        "ip": "239.255.255.250",
+        "port": 1900
+      },
+      "proto": "udp",
+      "service": null,
+      "conn_state": "S0",
+      "history": "D",
+      "stats": {
+        "duration": 1633.04433,
+        "orig_bytes": 60288,
+        "resp_bytes": 0,
+        "missed_bytes": 0,
+        "orig_pkts": 192,
+        "orig_ip_bytes": 65664,
+        "resp_pkts": 0,
+        "resp_ip_bytes": 0
+      },
+      "label": {
+        "binary": "benign",
+        "detailed": "Benign",
+        "raw": "benign",
+        "detailed_raw": null
+      },
+      "meta": {
+        "scenario": "CTU-Honeypot-Capture-4-1",
+        "source_file": "CTU-Honeypot-Capture-4-1__conn.log.labeled",
+        "line_number": 25,
+        "run_id": "run_20261212T001302Z_39ae42d9",
+        "ingested_at": "2026-12-12T00:13:02.448026+00:00",
+        "parser_version": "1.0.0"
+      }
+    },
+    {
+      "_id": "7498681220eee08942a745bace9be829",
+      "ts": "2018-10-25 12:21:21.850000",
+      "ts_epoch": 1540470081.850824,
+      "uid": "CfJsUD2NGQvnK2p7Vd",
+      "src": {
+        "ip": "192.168.1.132",
+        "port": 58124
+      },
+      "dst": {
+        "ip": "216.239.35.12",
+        "port": 123
+      },
+      "proto": "udp",
+      "service": null,
+      "conn_state": "SF",
+      "history": "Dd",
+      "stats": {
+        "duration": 0.270332,
+        "orig_bytes": 48,
+        "resp_bytes": 48,
+        "missed_bytes": 0,
+        "orig_pkts": 1,
+        "orig_ip_bytes": 76,
+        "resp_pkts": 1,
+        "resp_ip_bytes": 76
+      },
+      "label": {
+        "binary": "benign",
+        "detailed": "Benign",
+        "raw": "benign",
+        "detailed_raw": null
+      },
+      "meta": {
+        "scenario": "CTU-Honeypot-Capture-4-1",
+        "source_file": "CTU-Honeypot-Capture-4-1__conn.log.labeled",
+        "line_number": 15,
+        "run_id": "run_20261212T001302Z_39ae42d9",
+        "ingested_at": "2026-12-12T00:13:02.448026+00:00",
+        "parser_version": "1.0.0"
+      }
+    },
+    {
+      "_id": "f8082a97d3e17684c38c0649c8ed6847",
+      "ts": "2018-10-25 12:23:07.222000",
+      "ts_epoch": 1540470187.222098,
+      "uid": "CVwKZS98dRvk1jeH2",
+      "src": {
+        "ip": "192.168.1.132",
+        "port": 35313
+      },
+      "dst": {
+        "ip": "216.239.35.0",
+        "port": 123
+      },
+      "proto": "udp",
+      "service": null,
+      "conn_state": "SF",
+      "history": "Dd",
+      "stats": {
+        "duration": 0.111429,
+        "orig_bytes": 48,
+        "resp_bytes": 48,
+        "missed_bytes": 0,
+        "orig_pkts": 1,
+        "orig_ip_bytes": 76,
+        "resp_pkts": 1,
+        "resp_ip_bytes": 76
+      },
+      "label": {
+        "binary": "benign",
+        "detailed": "Benign",
+        "raw": "benign",
+        "detailed_raw": null
+      },
+      "meta": {
+        "scenario": "CTU-Honeypot-Capture-4-1",
+        "source_file": "CTU-Honeypot-Capture-4-1__conn.log.labeled",
+        "line_number": 16,
+        "run_id": "run_20261212T001302Z_39ae42d9",
+        "ingested_at": "2026-12-12T00:13:02.448026+00:00",
+        "parser_version": "1.0.0"
+      }
+    },
+    {
+      "_id": "32a9bde8b0bdb94a84e0d913f11b7290",
+      "ts": "2018-10-25 12:25:55.430000",
+      "ts_epoch": 1540470355.430009,
+      "uid": "CzbHG4aoHRooWvyMg",
+      "src": {
+        "ip": "192.168.1.132",
+        "port": 46064
+      },
+      "dst": {
+        "ip": "216.239.35.4",
+        "port": 123
+      },
+      "proto": "udp",
+      "service": null,
+      "conn_state": "SF",
+      "history": "Dd",
+      "stats": {
+        "duration": 0.114433,
+        "orig_bytes": 48,
+        "resp_bytes": 48,
+        "missed_bytes": 0,
+        "orig_pkts": 1,
+        "orig_ip_bytes": 76,
+        "resp_pkts": 1,
+        "resp_ip_bytes": 76
+      },
+      "label": {
+        "binary": "benign",
+        "detailed": "Benign",
+        "raw": "benign",
+        "detailed_raw": null
+      },
+      "meta": {
+        "scenario": "CTU-Honeypot-Capture-4-1",
+        "source_file": "CTU-Honeypot-Capture-4-1__conn.log.labeled",
+        "line_number": 17,
+        "run_id": "run_20261212T001302Z_39ae42d9",
+        "ingested_at": "2026-12-12T00:13:02.448026+00:00",
+        "parser_version": "1.0.0"
+      }
+    },
+    {
+      "_id": "7ea97b2a2c60145f77585678c2441324",
+      "ts": "2018-10-25 12:26:59.608000",
+      "ts_epoch": 1540470419.608808,
+      "uid": "CbTB0B2ZnnDWLAIml3",
+      "src": {
+        "ip": "192.168.1.132",
+        "port": 45230
+      },
+      "dst": {
+        "ip": "216.239.35.8",
+        "port": 123
+      },
+      "proto": "udp",
+      "service": null,
+      "conn_state": "SF",
+      "history": "Dd",
+      "stats": {
+        "duration": 0.016984,
+        "orig_bytes": 48,
+        "resp_bytes": 48,
+        "missed_bytes": 0,
+        "orig_pkts": 1,
+        "orig_ip_bytes": 76,
+        "resp_pkts": 1,
+        "resp_ip_bytes": 76
+      },
+      "label": {
+        "binary": "benign",
+        "detailed": "Benign",
+        "raw": "benign",
+        "detailed_raw": null
+      },
+      "meta": {
+        "scenario": "CTU-Honeypot-Capture-4-1",
+        "source_file": "CTU-Honeypot-Capture-4-1__conn.log.labeled",
+        "line_number": 18,
+        "run_id": "run_20261212T001302Z_39ae42d9",
+        "ingested_at": "2026-12-12T00:13:02.448026+00:00",
+        "parser_version": "1.0.0"
+      }
+    },
+    {
+      "_id": "66fad2ace04f8a8bd3b32bb25b91ce81",
+      "ts": "2018-10-25 12:32:11.305000",
+      "ts_epoch": 1540470731.305747,
+      "uid": "C2Lv0t2TFb4oOybzrh",
+      "src": {
+        "ip": "192.168.1.132",
+        "port": 48230
+      },
+      "dst": {
+        "ip": "192.168.1.1",
+        "port": 53
+      },
+      "proto": "udp",
+      "service": "dns",
+      "conn_state": "SF",
+      "history": "Dd",
+      "stats": {
+        "duration": 0.040227,
+        "orig_bytes": 34,
+        "resp_bytes": 311,
+        "missed_bytes": 0,
+        "orig_pkts": 1,
+        "orig_ip_bytes": 62,
+        "resp_pkts": 1,
+        "resp_ip_bytes": 339
+      },
+      "label": {
+        "binary": "benign",
+        "detailed": "Benign",
+        "raw": "benign",
+        "detailed_raw": null
+      },
+      "meta": {
+        "scenario": "CTU-Honeypot-Capture-4-1",
+        "source_file": "CTU-Honeypot-Capture-4-1__conn.log.labeled",
+        "line_number": 20,
+        "run_id": "run_20261212T001302Z_39ae42d9",
+        "ingested_at": "2026-12-12T00:13:02.448026+00:00",
+        "parser_version": "1.0.0"
+      }
+    },
+    {
+      "_id": "7d6b0fc84c4a409260ddb6b1a0a089b7",
+      "ts": "2018-10-25 12:32:11.346000",
+      "ts_epoch": 1540470731.346472,
+      "uid": "CKT1nF2pKxpwesvEtj",
+      "src": {
+        "ip": "192.168.1.132",
+        "port": 53396
+      },
+      "dst": {
+        "ip": "2.16.60.82",
+        "port": 443
+      },
+      "proto": "tcp",
+      "service": null,
+      "conn_state": "SF",
+      "history": "ShAFf",
+      "stats": {
+        "duration": 0.003497,
+        "orig_bytes": 0,
+        "resp_bytes": 0,
+        "missed_bytes": 0,
+        "orig_pkts": 4,
+        "orig_ip_bytes": 172,
+        "resp_pkts": 2,
+        "resp_ip_bytes": 92
+      },
+      "label": {
+        "binary": "benign",
+        "detailed": "Benign",
+        "raw": "benign",
+        "detailed_raw": null
+      },
+      "meta": {
+        "scenario": "CTU-Honeypot-Capture-4-1",
+        "source_file": "CTU-Honeypot-Capture-4-1__conn.log.labeled",
+        "line_number": 19,
+        "run_id": "run_20261212T001302Z_39ae42d9",
+        "ingested_at": "2026-12-12T00:13:02.448026+00:00",
+        "parser_version": "1.0.0"
+      }
+    },
+    {
+      "_id": "1b3343a20b0f699db3434d836d745658",
+      "ts": "2018-10-25 12:38:30.727000",
+      "ts_epoch": 1540471110.727073,
+      "uid": "CaBoMhYTG8hXEYKUl",
+      "src": {
+        "ip": "192.168.1.132",
+        "port": 49002
+      },
+      "dst": {
+        "ip": "216.239.35.12",
+        "port": 123
+      },
+      "proto": "udp",
+      "service": null,
+      "conn_state": "SF",
+      "history": "Dd",
+      "stats": {
+        "duration": 0.270346,
+        "orig_bytes": 48,
+        "resp_bytes": 48,
+        "missed_bytes": 0,
+        "orig_pkts": 1,
+        "orig_ip_bytes": 76,
+        "resp_pkts": 1,
+        "resp_ip_bytes": 76
+      },
+      "label": {
+        "binary": "benign",
+        "detailed": "Benign",
+        "raw": "benign",
+        "detailed_raw": null
+      },
+      "meta": {
+        "scenario": "CTU-Honeypot-Capture-4-1",
+        "source_file": "CTU-Honeypot-Capture-4-1__conn.log.labeled",
+        "line_number": 21,
+        "run_id": "run_20261212T001302Z_39ae42d9",
+        "ingested_at": "2026-12-12T00:13:02.448026+00:00",
+        "parser_version": "1.0.0"
+      }
+    },
+    {
+      "_id": "c0c0af064e3d4bb3c14698221f7d9e79",
+      "ts": "2018-10-25 12:41:15.097000",
+      "ts_epoch": 1540471275.097352,
+      "uid": "CNKSzj2AzuaCQBuSsj",
+      "src": {
+        "ip": "192.168.1.132",
+        "port": 46411
+      },
+      "dst": {
+        "ip": "216.239.35.0",
+        "port": 123
+      },
+      "proto": "udp",
+      "service": null,
+      "conn_state": "SF",
+      "history": "Dd",
+      "stats": {
+        "duration": 0.109684,
+        "orig_bytes": 48,
+        "resp_bytes": 48,
+        "missed_bytes": 0,
+        "orig_pkts": 1,
+        "orig_ip_bytes": 76,
+        "resp_pkts": 1,
+        "resp_ip_bytes": 76
+      },
+      "label": {
+        "binary": "benign",
+        "detailed": "Benign",
+        "raw": "benign",
+        "detailed_raw": null
+      },
+      "meta": {
+        "scenario": "CTU-Honeypot-Capture-4-1",
+        "source_file": "CTU-Honeypot-Capture-4-1__conn.log.labeled",
+        "line_number": 22,
+        "run_id": "run_20261212T001302Z_39ae42d9",
+        "ingested_at": "2026-12-12T00:13:02.448026+00:00",
+        "parser_version": "1.0.0"
+      }
+    },
+    {
+      "_id": "97a72d5c4532670e78d82293311de9dd",
+      "ts": "2018-10-25 12:43:38.303000",
+      "ts_epoch": 1540471418.303992,
+      "uid": "CQeo6C4faCIKjIhMM3",
+      "src": {
+        "ip": "192.168.1.132",
+        "port": 49057
+      },
+      "dst": {
+        "ip": "216.239.35.4",
+        "port": 123
+      },
+      "proto": "udp",
+      "service": null,
+      "conn_state": "SF",
+      "history": "Dd",
+      "stats": {
+        "duration": 0.114426,
+        "orig_bytes": 48,
+        "resp_bytes": 48,
+        "missed_bytes": 0,
+        "orig_pkts": 1,
+        "orig_ip_bytes": 76,
+        "resp_pkts": 1,
+        "resp_ip_bytes": 76
+      },
+      "label": {
+        "binary": "benign",
+        "detailed": "Benign",
+        "raw": "benign",
+        "detailed_raw": null
+      },
+      "meta": {
+        "scenario": "CTU-Honeypot-Capture-4-1",
+        "source_file": "CTU-Honeypot-Capture-4-1__conn.log.labeled",
+        "line_number": 23,
+        "run_id": "run_20261212T001302Z_39ae42d9",
+        "ingested_at": "2026-12-12T00:13:02.448026+00:00",
+        "parser_version": "1.0.0"
+      }
+    },
+    {
+      "_id": "02222547e100119d1ee25c627f9aa1f5",
+      "ts": "2018-10-25 12:44:54.493000",
+      "ts_epoch": 1540471494.493815,
+      "uid": "CDoMg14pwYZ0Rylhf1",
+      "src": {
+        "ip": "192.168.1.132",
+        "port": 42282
+      },
+      "dst": {
+        "ip": "216.239.35.8",
+        "port": 123
+      },
+      "proto": "udp",
+      "service": null,
+      "conn_state": "SF",
+      "history": "Dd",
+      "stats": {
+        "duration": 0.01698,
+        "orig_bytes": 48,
+        "resp_bytes": 48,
+        "missed_bytes": 0,
+        "orig_pkts": 1,
+        "orig_ip_bytes": 76,
+        "resp_pkts": 1,
+        "resp_ip_bytes": 76
+      },
+      "label": {
+        "binary": "benign",
+        "detailed": "Benign",
+        "raw": "benign",
+        "detailed_raw": null
+      },
+      "meta": {
+        "scenario": "CTU-Honeypot-Capture-4-1",
+        "source_file": "CTU-Honeypot-Capture-4-1__conn.log.labeled",
+        "line_number": 24,
+        "run_id": "run_20261212T001302Z_39ae42d9",
+        "ingested_at": "2026-12-12T00:13:02.448026+00:00",
+        "parser_version": "1.0.0"
+      }
+    },
+    {
+      "_id": "94042c00d43d2a9723f839ceacf1daa4",
+      "ts": "2018-10-25 12:45:57.061000",
+      "ts_epoch": 1540471557.061917,
+      "uid": "CAb9Gv4xgifq99dLkc",
+      "src": {
+        "ip": "192.168.1.132",
+        "port": 1900
+      },
+      "dst": {
+        "ip": "239.255.255.250",
+        "port": 1900
+      },
+      "proto": "udp",
+      "service": null,
+      "conn_state": "S0",
+      "history": "D",
+      "stats": {
+        "duration": 766.04856,
+        "orig_bytes": 28260,
+        "resp_bytes": 0,
+        "missed_bytes": 0,
+        "orig_pkts": 90,
+        "orig_ip_bytes": 30780,
+        "resp_pkts": 0,
+        "resp_ip_bytes": 0
+      },
+      "label": {
+        "binary": "benign",
+        "detailed": "Benign",
+        "raw": "benign",
+        "detailed_raw": null
+      },
+      "meta": {
+        "scenario": "CTU-Honeypot-Capture-4-1",
+        "source_file": "CTU-Honeypot-Capture-4-1__conn.log.labeled",
+        "line_number": 30,
+        "run_id": "run_20261212T001302Z_39ae42d9",
+        "ingested_at": "2026-12-12T00:13:02.448026+00:00",
+        "parser_version": "1.0.0"
+      }
+    },
+    {
+      "_id": "13c7cf47ad8dba0914dba7509e45d33d",
+      "ts": "2018-10-25 12:47:11.350000",
+      "ts_epoch": 1540471631.350066,
+      "uid": "C1NlJjzoaDWwde1ak",
+      "src": {
+        "ip": "192.168.1.132",
+        "port": 34110
+      },
+      "dst": {
+        "ip": "192.168.1.1",
+        "port": 53
+      },
+      "proto": "udp",
+      "service": "dns",
+      "conn_state": "SF",
+      "history": "Dd",
+      "stats": {
+        "duration": 0.183145,
+        "orig_bytes": 34,
+        "resp_bytes": 311,
+        "missed_bytes": 0,
+        "orig_pkts": 1,
+        "orig_ip_bytes": 62,
+        "resp_pkts": 1,
+        "resp_ip_bytes": 339
+      },
+      "label": {
+        "binary": "benign",
+        "detailed": "Benign",
+        "raw": "benign",
+        "detailed_raw": null
+      },
+      "meta": {
+        "scenario": "CTU-Honeypot-Capture-4-1",
+        "source_file": "CTU-Honeypot-Capture-4-1__conn.log.labeled",
+        "line_number": 27,
+        "run_id": "run_20261212T001302Z_39ae42d9",
+        "ingested_at": "2026-12-12T00:13:02.448026+00:00",
+        "parser_version": "1.0.0"
+      }
+    },
+    {
+      "_id": "140f493167e85370c730044cd91fd968",
+      "ts": "2018-10-25 12:47:11.533000",
+      "ts_epoch": 1540471631.533708,
+      "uid": "CAkyqq4QzwUJQDuxnc",
+      "src": {
+        "ip": "192.168.1.132",
+        "port": 56406
+      },
+      "dst": {
+        "ip": "2.16.60.139",
+        "port": 443
+      },
+      "proto": "tcp",
+      "service": null,
+      "conn_state": "SF",
+      "history": "ShAFf",
+      "stats": {
+        "duration": 0.003498,
+        "orig_bytes": 0,
+        "resp_bytes": 0,
+        "missed_bytes": 0,
+        "orig_pkts": 4,
+        "orig_ip_bytes": 172,
+        "resp_pkts": 2,
+        "resp_ip_bytes": 92
+      },
+      "label": {
+        "binary": "benign",
+        "detailed": "Benign",
+        "raw": "benign",
+        "detailed_raw": null
+      },
+      "meta": {
+        "scenario": "CTU-Honeypot-Capture-4-1",
+        "source_file": "CTU-Honeypot-Capture-4-1__conn.log.labeled",
+        "line_number": 26,
+        "run_id": "run_20261212T001302Z_39ae42d9",
+        "ingested_at": "2026-12-12T00:13:02.448026+00:00",
+        "parser_version": "1.0.0"
+      }
+    },
+    {
+      "_id": "ef3954c9732b53558eef63ff010f4653",
+      "ts": "2018-10-25 12:56:31.611000",
+      "ts_epoch": 1540472191.611346,
+      "uid": "Cv5jrH2pHRn5GLjwy2",
+      "src": {
+        "ip": "192.168.1.132",
+        "port": 52937
+      },
+      "dst": {
+        "ip": "216.239.35.12",
+        "port": 123
+      },
+      "proto": "udp",
+      "service": null,
+      "conn_state": "SF",
+      "history": "Dd",
+      "stats": {
+        "duration": 0.272344,
+        "orig_bytes": 48,
+        "resp_bytes": 48,
+        "missed_bytes": 0,
+        "orig_pkts": 1,
+        "orig_ip_bytes": 76,
+        "resp_pkts": 1,
+        "resp_ip_bytes": 76
+      },
+      "label": {
+        "binary": "benign",
+        "detailed": "Benign",
+        "raw": "benign",
+        "detailed_raw": null
+      },
+      "meta": {
+        "scenario": "CTU-Honeypot-Capture-4-1",
+        "source_file": "CTU-Honeypot-Capture-4-1__conn.log.labeled",
+        "line_number": 28,
+        "run_id": "run_20261212T001302Z_39ae42d9",
+        "ingested_at": "2026-12-12T00:13:02.448026+00:00",
+        "parser_version": "1.0.0"
+      }
+    },
+    {
+      "_id": "cc116a6a932c3eaadcea0c9be3f85510",
+      "ts": "2018-10-25 12:58:34.983000",
+      "ts_epoch": 1540472314.983162,
+      "uid": "Ce0eby5SunbIYssC6",
+      "src": {
+        "ip": "192.168.1.132",
+        "port": 53418
+      },
+      "dst": {
+        "ip": "216.239.35.0",
+        "port": 123
+      },
+      "proto": "udp",
+      "service": null,
+      "conn_state": "SF",
+      "history": "Dd",
+      "stats": {
+        "duration": 0.109436,
+        "orig_bytes": 48,
+        "resp_bytes": 48,
+        "missed_bytes": 0,
+        "orig_pkts": 1,
+        "orig_ip_bytes": 76,
+        "resp_pkts": 1,
+        "resp_ip_bytes": 76
+      },
+      "label": {
+        "binary": "benign",
+        "detailed": "Benign",
+        "raw": "benign",
+        "detailed_raw": null
+      },
+      "meta": {
+        "scenario": "CTU-Honeypot-Capture-4-1",
+        "source_file": "CTU-Honeypot-Capture-4-1__conn.log.labeled",
+        "line_number": 29,
+        "run_id": "run_20261212T001302Z_39ae42d9",
+        "ingested_at": "2026-12-12T00:13:02.448026+00:00",
+        "parser_version": "1.0.0"
+      }
+    },
+    {
+      "_id": "18a66b241e1f902b80e67de47a605971",
+      "ts": "2018-10-25 12:59:44.714000",
+      "ts_epoch": 1540472384.714259,
+      "uid": "CYBsqO1jX0dBXEeQUi",
+      "src": {
+        "ip": "192.168.1.132",
+        "port": 1900
+      },
+      "dst": {
+        "ip": "239.255.255.250",
+        "port": 1900
+      },
+      "proto": "udp",
+      "service": null,
+      "conn_state": "S0",
+      "history": "D",
+      "stats": {
+        "duration": 50.851218,
+        "orig_bytes": 3768,
+        "resp_bytes": 0,
+        "missed_bytes": 0,
+        "orig_pkts": 12,
+        "orig_ip_bytes": 4104,
+        "resp_pkts": 0,
+        "resp_ip_bytes": 0
+      },
+      "label": {
+        "binary": "benign",
+        "detailed": "Benign",
+        "raw": "benign",
+        "detailed_raw": null
+      },
+      "meta": {
+        "scenario": "CTU-Honeypot-Capture-4-1",
+        "source_file": "CTU-Honeypot-Capture-4-1__conn.log.labeled",
+        "line_number": 31,
+        "run_id": "run_20261212T001302Z_39ae42d9",
+        "ingested_at": "2026-12-12T00:13:02.448026+00:00",
+        "parser_version": "1.0.0"
+      }
+    },
+    {
+      "_id": "5eefd00b320497320272f99cd7f3ca31",
+      "ts": "2018-10-25 13:01:34.191000",
+      "ts_epoch": 1540472494.191783,
+      "uid": "CAOq8i3svbVXkWbZD3",
+      "src": {
+        "ip": "192.168.1.132",
+        "port": 60468
+      },
+      "dst": {
+        "ip": "216.239.35.4",
+        "port": 123
+      },
+      "proto": "udp",
+      "service": null,
+      "conn_state": "SF",
+      "history": "Dd",
+      "stats": {
+        "duration": 0.114417,
+        "orig_bytes": 48,
+        "resp_bytes": 48,
+        "missed_bytes": 0,
+        "orig_pkts": 1,
+        "orig_ip_bytes": 76,
+        "resp_pkts": 1,
+        "resp_ip_bytes": 76
+      },
+      "label": {
+        "binary": "benign",
+        "detailed": "Benign",
+        "raw": "benign",
+        "detailed_raw": null
+      },
+      "meta": {
+        "scenario": "CTU-Honeypot-Capture-4-1",
+        "source_file": "CTU-Honeypot-Capture-4-1__conn.log.labeled",
+        "line_number": 40,
+        "run_id": "run_20261212T001302Z_39ae42d9",
+        "ingested_at": "2026-12-12T00:13:02.448026+00:00",
+        "parser_version": "1.0.0"
+      }
+    },
+    {
+      "_id": "9cd8f569cd0bde73688f4d9246d26b43",
+      "ts": "2018-10-25 13:01:42.078000",
+      "ts_epoch": 1540472502.078251,
+      "uid": "CZa3qT1YOqrDnum2ud",
+      "src": {
+        "ip": "192.168.1.132",
+        "port": 1900
+      },
+      "dst": {
+        "ip": "239.255.255.250",
+        "port": 1900
+      },
+      "proto": "udp",
+      "service": null,
+      "conn_state": "S0",
+      "history": "D",
+      "stats": {
+        "duration": 50.868027,
+        "orig_bytes": 3768,
+        "resp_bytes": 0,
+        "missed_bytes": 0,
+        "orig_pkts": 12,
+        "orig_ip_bytes": 4104,
+        "resp_pkts": 0,
+        "resp_ip_bytes": 0
+      },
+      "label": {
+        "binary": "benign",
+        "detailed": "Benign",
+        "raw": "benign",
+        "detailed_raw": null
+      },
+      "meta": {
+        "scenario": "CTU-Honeypot-Capture-4-1",
+        "source_file": "CTU-Honeypot-Capture-4-1__conn.log.labeled",
+        "line_number": 42,
+        "run_id": "run_20261212T001302Z_39ae42d9",
+        "ingested_at": "2026-12-12T00:13:02.448026+00:00",
+        "parser_version": "1.0.0"
+      }
+    },
+    {
+      "_id": "c929284a137ef565acc246a987170f8b",
+      "ts": "2018-10-25 13:02:04.797000",
+      "ts_epoch": 1540472524.797195,
+      "uid": "CROWuH3A0maFhUNqHl",
+      "src": {
+        "ip": "192.168.1.132",
+        "port": 40730
+      },
+      "dst": {
+        "ip": "192.168.1.1",
+        "port": 53
+      },
+      "proto": "udp",
+      "service": "dns",
+      "conn_state": "SF",
+      "history": "Dd",
+      "stats": {
+        "duration": 0.050455,
+        "orig_bytes": 37,
+        "resp_bytes": 179,
+        "missed_bytes": 0,
+        "orig_pkts": 1,
+        "orig_ip_bytes": 65,
+        "resp_pkts": 1,
+        "resp_ip_bytes": 207
+      },
+      "label": {
+        "binary": "benign",
+        "detailed": "Benign",
+        "raw": "benign",
+        "detailed_raw": null
+      },
+      "meta": {
+        "scenario": "CTU-Honeypot-Capture-4-1",
+        "source_file": "CTU-Honeypot-Capture-4-1__conn.log.labeled",
+        "line_number": 34,
+        "run_id": "run_20261212T001302Z_39ae42d9",
+        "ingested_at": "2026-12-12T00:13:02.448026+00:00",
+        "parser_version": "1.0.0"
+      }
+    },
+    {
+      "_id": "38cd7eb664d59dbf1815b75d82168d19",
+      "ts": "2018-10-25 13:02:04.848000",
+      "ts_epoch": 1540472524.848149,
+      "uid": "CpMGWx1WZnjO78jNT2",
+      "src": {
+        "ip": "192.168.1.132",
+        "port": 50152
+      },
+      "dst": {
+        "ip": "192.168.1.1",
+        "port": 53
+      },
+      "proto": "udp",
+      "service": "dns",
+      "conn_state": "SF",
+      "history": "Dd",
+      "stats": {
+        "duration": 0.003998,
+        "orig_bytes": 37,
+        "resp_bytes": 442,
+        "missed_bytes": 0,
+        "orig_pkts": 1,
+        "orig_ip_bytes": 65,
+        "resp_pkts": 1,
+        "resp_ip_bytes": 470
+      },
+      "label": {
+        "binary": "benign",
+        "detailed": "Benign",
+        "raw": "benign",
+        "detailed_raw": null
+      },
+      "meta": {
+        "scenario": "CTU-Honeypot-Capture-4-1",
+        "source_file": "CTU-Honeypot-Capture-4-1__conn.log.labeled",
+        "line_number": 35,
+        "run_id": "run_20261212T001302Z_39ae42d9",
+        "ingested_at": "2026-12-12T00:13:02.448026+00:00",
+        "parser_version": "1.0.0"
+      }
+    },
+    {
+      "_id": "a936966f8e11c699a99b25e382a0e8b7",
+      "ts": "2018-10-25 13:02:04.852000",
+      "ts_epoch": 1540472524.852647,
+      "uid": "C0wssT3JKSiAqhCZw",
+      "src": {
+        "ip": "192.168.1.132",
+        "port": 56806
+      },
+      "dst": {
+        "ip": "52.209.221.67",
+        "port": 80
+      },
+      "proto": "tcp",
+      "service": "http",
+      "conn_state": "SF",
+      "history": "ShADadtfF",
+      "stats": {
+        "duration": 0.088446,
+        "orig_bytes": 1847,
+        "resp_bytes": 1539,
+        "missed_bytes": 0,
+        "orig_pkts": 7,
+        "orig_ip_bytes": 2139,
+        "resp_pkts": 7,
+        "resp_ip_bytes": 1823
+      },
+      "label": {
+        "binary": "benign",
+        "detailed": "Benign",
+        "raw": "benign",
+        "detailed_raw": null
+      },
+      "meta": {
+        "scenario": "CTU-Honeypot-Capture-4-1",
+        "source_file": "CTU-Honeypot-Capture-4-1__conn.log.labeled",
+        "line_number": 32,
+        "run_id": "run_20261212T001302Z_39ae42d9",
+        "ingested_at": "2026-12-12T00:13:02.448026+00:00",
+        "parser_version": "1.0.0"
+      }
+    },
+    {
+      "_id": "9dc7675fd5a6819d8c07692bfdd97035",
+      "ts": "2018-10-25 13:02:04.942000",
+      "ts_epoch": 1540472524.942095,
+      "uid": "C6MXM823vAYEWDE1wi",
+      "src": {
+        "ip": "192.168.1.132",
+        "port": 42585
+      },
+      "dst": {
+        "ip": "192.168.1.1",
+        "port": 53
+      },
+      "proto": "udp",
+      "service": "dns",
+      "conn_state": "SF",
+      "history": "Dd",
+      "stats": {
+        "duration": 0.000499,
+        "orig_bytes": 37,
+        "resp_bytes": 100,
+        "missed_bytes": 0,
+        "orig_pkts": 1,
+        "orig_ip_bytes": 65,
+        "resp_pkts": 1,
+        "resp_ip_bytes": 128
+      },
+      "label": {
+        "binary": "benign",
+        "detailed": "Benign",
+        "raw": "benign",
+        "detailed_raw": null
+      },
+      "meta": {
+        "scenario": "CTU-Honeypot-Capture-4-1",
+        "source_file": "CTU-Honeypot-Capture-4-1__conn.log.labeled",
+        "line_number": 36,
+        "run_id": "run_20261212T001302Z_39ae42d9",
+        "ingested_at": "2026-12-12T00:13:02.448026+00:00",
+        "parser_version": "1.0.0"
+      }
+    },
+    {
+      "_id": "c0cd9254f3a5bf3358cc762b1f8d575b",
+      "ts": "2018-10-25 13:02:04.943000",
+      "ts_epoch": 1540472524.943343,
+      "uid": "C52U38ISU4nIzZmwd",
+      "src": {
+        "ip": "192.168.1.132",
+        "port": 49327
+      },
+      "dst": {
+        "ip": "192.168.1.1",
+        "port": 53
+      },
+      "proto": "udp",
+      "service": "dns",
+      "conn_state": "SF",
+      "history": "Dd",
+      "stats": {
+        "duration": 0.0005,
+        "orig_bytes": 37,
+        "resp_bytes": 132,
+        "missed_bytes": 0,
+        "orig_pkts": 1,
+        "orig_ip_bytes": 65,
+        "resp_pkts": 1,
+        "resp_ip_bytes": 160
+      },
+      "label": {
+        "binary": "benign",
+        "detailed": "Benign",
+        "raw": "benign",
+        "detailed_raw": null
+      },
+      "meta": {
+        "scenario": "CTU-Honeypot-Capture-4-1",
+        "source_file": "CTU-Honeypot-Capture-4-1__conn.log.labeled",
+        "line_number": 37,
+        "run_id": "run_20261212T001302Z_39ae42d9",
+        "ingested_at": "2026-12-12T00:13:02.448026+00:00",
+        "parser_version": "1.0.0"
+      }
+    },
+    {
+      "_id": "4a1ea40f31c419ec77747d38a566723f",
+      "ts": "2018-10-25 13:02:04.944000",
+      "ts_epoch": 1540472524.944342,
+      "uid": "CZAnC51NxxuVdfhg28",
+      "src": {
+        "ip": "192.168.1.132",
+        "port": 60404
+      },
+      "dst": {
+        "ip": "52.215.95.120",
+        "port": 80
+      },
+      "proto": "tcp",
+      "service": "http",
+      "conn_state": "SF",
+      "history": "ShADadfF",
+      "stats": {
+        "duration": 0.109187,
+        "orig_bytes": 1847,
+        "resp_bytes": 791,
+        "missed_bytes": 0,
+        "orig_pkts": 6,
+        "orig_ip_bytes": 2099,
+        "resp_pkts": 6,
+        "resp_ip_bytes": 1035
+      },
+      "label": {
+        "binary": "benign",
+        "detailed": "Benign",
+        "raw": "benign",
+        "detailed_raw": null
+      },
+      "meta": {
+        "scenario": "CTU-Honeypot-Capture-4-1",
+        "source_file": "CTU-Honeypot-Capture-4-1__conn.log.labeled",
+        "line_number": 33,
+        "run_id": "run_20261212T001302Z_39ae42d9",
+        "ingested_at": "2026-12-12T00:13:02.448026+00:00",
+        "parser_version": "1.0.0"
+      }
+    },
+    {
+      "_id": "dedafc903d95a30d86dff0cb0c2601b7",
+      "ts": "2018-10-25 13:02:11.535000",
+      "ts_epoch": 1540472531.535825,
+      "uid": "CTtK543h1wuw8BOjx",
+      "src": {
+        "ip": "192.168.1.132",
+        "port": 41945
+      },
+      "dst": {
+        "ip": "192.168.1.1",
+        "port": 53
+      },
+      "proto": "udp",
+      "service": "dns",
+      "conn_state": "SF",
+      "history": "Dd",
+      "stats": {
+        "duration": 0.04621,
+        "orig_bytes": 34,
+        "resp_bytes": 297,
+        "missed_bytes": 0,
+        "orig_pkts": 1,
+        "orig_ip_bytes": 62,
+        "resp_pkts": 1,
+        "resp_ip_bytes": 325
+      },
+      "label": {
+        "binary": "benign",
+        "detailed": "Benign",
+        "raw": "benign",
+        "detailed_raw": null
+      },
+      "meta": {
+        "scenario": "CTU-Honeypot-Capture-4-1",
+        "source_file": "CTU-Honeypot-Capture-4-1__conn.log.labeled",
+        "line_number": 39,
+        "run_id": "run_20261212T001302Z_39ae42d9",
+        "ingested_at": "2026-12-12T00:13:02.448026+00:00",
+        "parser_version": "1.0.0"
+      }
+    },
+    {
+      "_id": "6e1b44bba12b83decdf1721e4ad7c373",
+      "ts": "2018-10-25 13:02:11.582000",
+      "ts_epoch": 1540472531.58253,
+      "uid": "C29JTF1UOZjbQoRx3",
+      "src": {
+        "ip": "192.168.1.132",
+        "port": 53406
+      },
+      "dst": {
+        "ip": "2.16.60.82",
+        "port": 443
+      },
+      "proto": "tcp",
+      "service": null,
+      "conn_state": "SF",
+      "history": "ShAFaf",
+      "stats": {
+        "duration": 0.003499,
+        "orig_bytes": 0,
+        "resp_bytes": 0,
+        "missed_bytes": 0,
+        "orig_pkts": 4,
+        "orig_ip_bytes": 172,
+        "resp_pkts": 3,
+        "resp_ip_bytes": 132
+      },
+      "label": {
+        "binary": "benign",
+        "detailed": "Benign",
+        "raw": "benign",
+        "detailed_raw": null
+      },
+      "meta": {
+        "scenario": "CTU-Honeypot-Capture-4-1",
+        "source_file": "CTU-Honeypot-Capture-4-1__conn.log.labeled",
+        "line_number": 38,
+        "run_id": "run_20261212T001302Z_39ae42d9",
+        "ingested_at": "2026-12-12T00:13:02.448026+00:00",
+        "parser_version": "1.0.0"
+      }
+    },
+    {
+      "_id": "69850112a345298ea5cb9d71d8d75734",
+      "ts": "2018-10-25 13:02:19.348000",
+      "ts_epoch": 1540472539.348081,
+      "uid": "C3yNIb4bmZB9PGimj8",
+      "src": {
+        "ip": "192.168.1.132",
+        "port": 47872
+      },
+      "dst": {
+        "ip": "216.239.35.8",
+        "port": 123
+      },
+      "proto": "udp",
+      "service": null,
+      "conn_state": "SF",
+      "history": "Dd",
+      "stats": {
+        "duration": 0.017238,
+        "orig_bytes": 48,
+        "resp_bytes": 48,
+        "missed_bytes": 0,
+        "orig_pkts": 1,
+        "orig_ip_bytes": 76,
+        "resp_pkts": 1,
+        "resp_ip_bytes": 76
+      },
+      "label": {
+        "binary": "benign",
+        "detailed": "Benign",
+        "raw": "benign",
+        "detailed_raw": null
+      },
+      "meta": {
+        "scenario": "CTU-Honeypot-Capture-4-1",
+        "source_file": "CTU-Honeypot-Capture-4-1__conn.log.labeled",
+        "line_number": 41,
+        "run_id": "run_20261212T001302Z_39ae42d9",
+        "ingested_at": "2026-12-12T00:13:02.448026+00:00",
+        "parser_version": "1.0.0"
+      }
+    },
+    {
+      "_id": "5962ed6ce8c081413dafdece13177d13",
+      "ts": "2018-10-25 13:03:34.499000",
+      "ts_epoch": 1540472614.499427,
+      "uid": "C025uM1dmPB9pqTkP9",
+      "src": {
+        "ip": "192.168.1.132",
+        "port": 1900
+      },
+      "dst": {
+        "ip": "239.255.255.250",
+        "port": 1900
+      },
+      "proto": "udp",
+      "service": null,
+      "conn_state": "S0",
+      "history": "D",
+      "stats": {
+        "duration": 1480.810378,
+        "orig_bytes": 52752,
+        "resp_bytes": 0,
+        "missed_bytes": 0,
+        "orig_pkts": 168,
+        "orig_ip_bytes": 57456,
+        "resp_pkts": 0,
+        "resp_ip_bytes": 0
+      },
+      "label": {
+        "binary": "benign",
+        "detailed": "Benign",
+        "raw": "benign",
+        "detailed_raw": null
+      },
+      "meta": {
+        "scenario": "CTU-Honeypot-Capture-4-1",
+        "source_file": "CTU-Honeypot-Capture-4-1__conn.log.labeled",
+        "line_number": 46,
+        "run_id": "run_20261212T001302Z_39ae42d9",
+        "ingested_at": "2026-12-12T00:13:02.448026+00:00",
+        "parser_version": "1.0.0"
+      }
+    },
+    {
+      "_id": "41e6fa1f123c171394a4eccee24ee76f",
+      "ts": "2018-10-25 13:14:35.464000",
+      "ts_epoch": 1540473275.464119,
+      "uid": "C505sa1jNFFexpP6a3",
+      "src": {
+        "ip": "192.168.1.132",
+        "port": 40117
+      },
+      "dst": {
+        "ip": "216.239.35.12",
+        "port": 123
+      },
+      "proto": "udp",
+      "service": null,
+      "conn_state": "SF",
+      "history": "Dd",
+      "stats": {
+        "duration": 0.269349,
+        "orig_bytes": 48,
+        "resp_bytes": 48,
+        "missed_bytes": 0,
+        "orig_pkts": 1,
+        "orig_ip_bytes": 76,
+        "resp_pkts": 1,
+        "resp_ip_bytes": 76
+      },
+      "label": {
+        "binary": "benign",
+        "detailed": "Benign",
+        "raw": "benign",
+        "detailed_raw": null
+      },
+      "meta": {
+        "scenario": "CTU-Honeypot-Capture-4-1",
+        "source_file": "CTU-Honeypot-Capture-4-1__conn.log.labeled",
+        "line_number": 43,
+        "run_id": "run_20261212T001302Z_39ae42d9",
+        "ingested_at": "2026-12-12T00:13:02.448026+00:00",
+        "parser_version": "1.0.0"
+      }
+    },
+    {
+      "_id": "04ce64501495c5771b8d6880e53ba2c4",
+      "ts": "2018-10-25 13:17:11.583000",
+      "ts_epoch": 1540473431.583954,
+      "uid": "Cv2jEb1aOYScmCnL5g",
+      "src": {
+        "ip": "192.168.1.132",
+        "port": 44519
+      },
+      "dst": {
+        "ip": "192.168.1.1",
+        "port": 53
+      },
+      "proto": "udp",
+      "service": "dns",
+      "conn_state": "SF",
+      "history": "Dd",
+      "stats": {
+        "duration": 0.036214,
+        "orig_bytes": 34,
+        "resp_bytes": 311,
+        "missed_bytes": 0,
+        "orig_pkts": 1,
+        "orig_ip_bytes": 62,
+        "resp_pkts": 1,
+        "resp_ip_bytes": 339
+      },
+      "label": {
+        "binary": "benign",
+        "detailed": "Benign",
+        "raw": "benign",
+        "detailed_raw": null
+      },
+      "meta": {
+        "scenario": "CTU-Honeypot-Capture-4-1",
+        "source_file": "CTU-Honeypot-Capture-4-1__conn.log.labeled",
+        "line_number": 45,
+        "run_id": "run_20261212T001302Z_39ae42d9",
+        "ingested_at": "2026-12-12T00:13:02.448026+00:00",
+        "parser_version": "1.0.0"
+      }
+    },
+    {
+      "_id": "ebb0a8cd6bcce6227d538c4b71aab7e2",
+      "ts": "2018-10-25 13:17:11.620000",
+      "ts_epoch": 1540473431.620666,
+      "uid": "Cx8IgN3iIIlwEhtIg3",
+      "src": {
+        "ip": "192.168.1.132",
+        "port": 56414
+      },
+      "dst": {
+        "ip": "2.16.60.139",
+        "port": 443
+      },
+      "proto": "tcp",
+      "service": null,
+      "conn_state": "SF",
+      "history": "ShAFf",
+      "stats": {
+        "duration": 0.003495,
+        "orig_bytes": 0,
+        "resp_bytes": 0,
+        "missed_bytes": 0,
+        "orig_pkts": 5,
+        "orig_ip_bytes": 212,
+        "resp_pkts": 3,
+        "resp_ip_bytes": 144
+      },
+      "label": {
+        "binary": "benign",
+        "detailed": "Benign",
+        "raw": "benign",
+        "detailed_raw": null
+      },
+      "meta": {
+        "scenario": "CTU-Honeypot-Capture-4-1",
+        "source_file": "CTU-Honeypot-Capture-4-1__conn.log.labeled",
+        "line_number": 44,
+        "run_id": "run_20261212T001302Z_39ae42d9",
+        "ingested_at": "2026-12-12T00:13:02.448026+00:00",
+        "parser_version": "1.0.0"
+      }
+    },
+    {
+      "_id": "4b29b1107e463baeb230a091f5a83ced",
+      "ts": "2018-10-25 13:29:15.445000",
+      "ts_epoch": 1540474155.445242,
+      "uid": "CTIWJf3d4syOW81YAb",
+      "src": {
+        "ip": "192.168.1.132",
+        "port": 1900
+      },
+      "dst": {
+        "ip": "239.255.255.250",
+        "port": 1900
+      },
+      "proto": "udp",
+      "service": null,
+      "conn_state": "S0",
+      "history": "D",
+      "stats": {
+        "duration": 1032.879228,
+        "orig_bytes": 37680,
+        "resp_bytes": 0,
+        "missed_bytes": 0,
+        "orig_pkts": 120,
+        "orig_ip_bytes": 41040,
+        "resp_pkts": 0,
+        "resp_ip_bytes": 0
+      },
+      "label": {
+        "binary": "benign",
+        "detailed": "Benign",
+        "raw": "benign",
+        "detailed_raw": null
+      },
+      "meta": {
+        "scenario": "CTU-Honeypot-Capture-4-1",
+        "source_file": "CTU-Honeypot-Capture-4-1__conn.log.labeled",
+        "line_number": 54,
+        "run_id": "run_20261212T001302Z_39ae42d9",
+        "ingested_at": "2026-12-12T00:13:02.448026+00:00",
+        "parser_version": "1.0.0"
+      }
+    },
+    {
+      "_id": "84e60141c9d9b7c28b222ab59e975c28",
+      "ts": "2018-10-25 13:32:11.623000",
+      "ts_epoch": 1540474331.623219,
+      "uid": "CRpfqB3kixgb3iGKY2",
+      "src": {
+        "ip": "192.168.1.132",
+        "port": 35624
+      },
+      "dst": {
+        "ip": "192.168.1.1",
+        "port": 53
+      },
+      "proto": "udp",
+      "service": "dns",
+      "conn_state": "SF",
+      "history": "Dd",
+      "stats": {
+        "duration": 0.200137,
+        "orig_bytes": 34,
+        "resp_bytes": 297,
+        "missed_bytes": 0,
+        "orig_pkts": 1,
+        "orig_ip_bytes": 62,
+        "resp_pkts": 1,
+        "resp_ip_bytes": 325
+      },
+      "label": {
+        "binary": "benign",
+        "detailed": "Benign",
+        "raw": "benign",
+        "detailed_raw": null
+      },
+      "meta": {
+        "scenario": "CTU-Honeypot-Capture-4-1",
+        "source_file": "CTU-Honeypot-Capture-4-1__conn.log.labeled",
+        "line_number": 48,
+        "run_id": "run_20261212T001302Z_39ae42d9",
+        "ingested_at": "2026-12-12T00:13:02.448026+00:00",
+        "parser_version": "1.0.0"
+      }
+    },
+    {
+      "_id": "d2198011b41d65ceb7a093ae39141089",
+      "ts": "2018-10-25 13:32:11.823000",
+      "ts_epoch": 1540474331.823843,
+      "uid": "CaUj5SqM6MzuzRMn2",
+      "src": {
+        "ip": "192.168.1.132",
+        "port": 53408
+      },
+      "dst": {
+        "ip": "2.16.60.82",
+        "port": 443
+      },
+      "proto": "tcp",
+      "service": null,
+      "conn_state": "SF",
+      "history": "ShAFf",
+      "stats": {
+        "duration": 0.003496,
+        "orig_bytes": 0,
+        "resp_bytes": 0,
+        "missed_bytes": 0,
+        "orig_pkts": 4,
+        "orig_ip_bytes": 172,
+        "resp_pkts": 2,
+        "resp_ip_bytes": 92
+      },
+      "label": {
+        "binary": "benign",
+        "detailed": "Benign",
+        "raw": "benign",
+        "detailed_raw": null
+      },
+      "meta": {
+        "scenario": "CTU-Honeypot-Capture-4-1",
+        "source_file": "CTU-Honeypot-Capture-4-1__conn.log.labeled",
+        "line_number": 47,
+        "run_id": "run_20261212T001302Z_39ae42d9",
+        "ingested_at": "2026-12-12T00:13:02.448026+00:00",
+        "parser_version": "1.0.0"
+      }
+    },
+    {
+      "_id": "ad68f05881f34cb70b0a69a00b66160d",
+      "ts": "2018-10-25 13:34:26.832000",
+      "ts_epoch": 1540474466.832336,
+      "uid": "C1SR67La2smGPXQgl",
+      "src": {
+        "ip": "192.168.1.132",
+        "port": 37547
+      },
+      "dst": {
+        "ip": "216.239.35.0",
+        "port": 123
+      },
+      "proto": "udp",
+      "service": null,
+      "conn_state": "SF",
+      "history": "Dd",
+      "stats": {
+        "duration": 0.109694,
+        "orig_bytes": 48,
+        "resp_bytes": 48,
+        "missed_bytes": 0,
+        "orig_pkts": 1,
+        "orig_ip_bytes": 76,
+        "resp_pkts": 1,
+        "resp_ip_bytes": 76
+      },
+      "label": {
+        "binary": "benign",
+        "detailed": "Benign",
+        "raw": "benign",
+        "detailed_raw": null
+      },
+      "meta": {
+        "scenario": "CTU-Honeypot-Capture-4-1",
+        "source_file": "CTU-Honeypot-Capture-4-1__conn.log.labeled",
+        "line_number": 49,
+        "run_id": "run_20261212T001302Z_39ae42d9",
+        "ingested_at": "2026-12-12T00:13:02.448026+00:00",
+        "parser_version": "1.0.0"
+      }
+    },
+    {
+      "_id": "4a44886345afa258453c681feb7e8312",
+      "ts": "2018-10-25 13:36:35.043000",
+      "ts_epoch": 1540474595.043308,
+      "uid": "C9rfg3DPGazGisG8f",
+      "src": {
+        "ip": "192.168.1.132",
+        "port": 42661
+      },
+      "dst": {
+        "ip": "216.239.35.4",
+        "port": 123
+      },
+      "proto": "udp",
+      "service": null,
+      "conn_state": "SF",
+      "history": "Dd",
+      "stats": {
+        "duration": 0.116179,
+        "orig_bytes": 48,
+        "resp_bytes": 48,
+        "missed_bytes": 0,
+        "orig_pkts": 1,
+        "orig_ip_bytes": 76,
+        "resp_pkts": 1,
+        "resp_ip_bytes": 76
+      },
+      "label": {
+        "binary": "benign",
+        "detailed": "Benign",
+        "raw": "benign",
+        "detailed_raw": null
+      },
+      "meta": {
+        "scenario": "CTU-Honeypot-Capture-4-1",
+        "source_file": "CTU-Honeypot-Capture-4-1__conn.log.labeled",
+        "line_number": 50,
+        "run_id": "run_20261212T001302Z_39ae42d9",
+        "ingested_at": "2026-12-12T00:13:02.448026+00:00",
+        "parser_version": "1.0.0"
+      }
+    },
+    {
+      "_id": "a9567c68edccfb3c98ca47db1d9cd0c2",
+      "ts": "2018-10-25 13:37:40.224000",
+      "ts_epoch": 1540474660.224139,
+      "uid": "C4ZMI03YRLJpGsS1Gk",
+      "src": {
+        "ip": "192.168.1.132",
+        "port": 58337
+      },
+      "dst": {
+        "ip": "216.239.35.8",
+        "port": 123
+      },
+      "proto": "udp",
+      "service": null,
+      "conn_state": "SF",
+      "history": "Dd",
+      "stats": {
+        "duration": 0.016732,
+        "orig_bytes": 48,
+        "resp_bytes": 48,
+        "missed_bytes": 0,
+        "orig_pkts": 1,
+        "orig_ip_bytes": 76,
+        "resp_pkts": 1,
+        "resp_ip_bytes": 76
+      },
+      "label": {
+        "binary": "benign",
+        "detailed": "Benign",
+        "raw": "benign",
+        "detailed_raw": null
+      },
+      "meta": {
+        "scenario": "CTU-Honeypot-Capture-4-1",
+        "source_file": "CTU-Honeypot-Capture-4-1__conn.log.labeled",
+        "line_number": 51,
+        "run_id": "run_20261212T001302Z_39ae42d9",
+        "ingested_at": "2026-12-12T00:13:02.448026+00:00",
+        "parser_version": "1.0.0"
+      }
+    },
+    {
+      "_id": "f1a1ac5f101bf2dcc292d0ee284ad31c",
+      "ts": "2018-10-25 13:47:11.829000",
+      "ts_epoch": 1540475231.829978,
+      "uid": "CaL5Zl1IYbzg8TOvN1",
+      "src": {
+        "ip": "192.168.1.132",
+        "port": 37762
+      },
+      "dst": {
+        "ip": "192.168.1.1",
+        "port": 53
+      },
+      "proto": "udp",
+      "service": "dns",
+      "conn_state": "SF",
+      "history": "Dd",
+      "stats": {
+        "duration": 0.119679,
+        "orig_bytes": 34,
+        "resp_bytes": 297,
+        "missed_bytes": 0,
+        "orig_pkts": 1,
+        "orig_ip_bytes": 62,
+        "resp_pkts": 1,
+        "resp_ip_bytes": 325
+      },
+      "label": {
+        "binary": "benign",
+        "detailed": "Benign",
+        "raw": "benign",
+        "detailed_raw": null
+      },
+      "meta": {
+        "scenario": "CTU-Honeypot-Capture-4-1",
+        "source_file": "CTU-Honeypot-Capture-4-1__conn.log.labeled",
+        "line_number": 53,
+        "run_id": "run_20261212T001302Z_39ae42d9",
+        "ingested_at": "2026-12-12T00:13:02.448026+00:00",
+        "parser_version": "1.0.0"
+      }
+    },
+    {
+      "_id": "f5265aaccf0dd67eafe128f23af81217",
+      "ts": "2018-10-25 13:47:11.950000",
+      "ts_epoch": 1540475231.950154,
+      "uid": "CB0DUp1dWFoiXeHlk6",
+      "src": {
+        "ip": "192.168.1.132",
+        "port": 53409
+      },
+      "dst": {
+        "ip": "2.16.60.82",
+        "port": 443
+      },
+      "proto": "tcp",
+      "service": null,
+      "conn_state": "SF",
+      "history": "ShAFf",
+      "stats": {
+        "duration": 3.000292,
+        "orig_bytes": 0,
+        "resp_bytes": 0,
+        "missed_bytes": 0,
+        "orig_pkts": 6,
+        "orig_ip_bytes": 276,
+        "resp_pkts": 2,
+        "resp_ip_bytes": 92
+      },
+      "label": {
+        "binary": "benign",
+        "detailed": "Benign",
+        "raw": "benign",
+        "detailed_raw": null
+      },
+      "meta": {
+        "scenario": "CTU-Honeypot-Capture-4-1",
+        "source_file": "CTU-Honeypot-Capture-4-1__conn.log.labeled",
+        "line_number": 52,
+        "run_id": "run_20261212T001302Z_39ae42d9",
+        "ingested_at": "2026-12-12T00:13:02.448026+00:00",
+        "parser_version": "1.0.0"
+      }
+    },
+    {
+      "_id": "1ec6c25062d7db1f86b39db651dfce71",
+      "ts": "2018-10-25 13:47:29.018000",
+      "ts_epoch": 1540475249.018951,
+      "uid": "Chp7Wb6fF9MF6uU2k",
+      "src": {
+        "ip": "192.168.1.132",
+        "port": 1900
+      },
+      "dst": {
+        "ip": "239.255.255.250",
+        "port": 1900
+      },
+      "proto": "udp",
+      "service": null,
+      "conn_state": "S0",
+      "history": "D",
+      "stats": {
+        "duration": 50.83058,
+        "orig_bytes": 3768,
+        "resp_bytes": 0,
+        "missed_bytes": 0,
+        "orig_pkts": 12,
+        "orig_ip_bytes": 4104,
+        "resp_pkts": 0,
+        "resp_ip_bytes": 0
+      },
+      "label": {
+        "binary": "benign",
+        "detailed": "Benign",
+        "raw": "benign",
+        "detailed_raw": null
+      },
+      "meta": {
+        "scenario": "CTU-Honeypot-Capture-4-1",
+        "source_file": "CTU-Honeypot-Capture-4-1__conn.log.labeled",
+        "line_number": 55,
+        "run_id": "run_20261212T001302Z_39ae42d9",
+        "ingested_at": "2026-12-12T00:13:02.448026+00:00",
+        "parser_version": "1.0.0"
+      }
+    },
+    {
+      "_id": "e796f2dd10c005da62edead36f412917",
+      "ts": "2018-10-25 13:49:17.340000",
+      "ts_epoch": 1540475357.340566,
+      "uid": "CG5S7F4VEBuoeB9Xs9",
+      "src": {
+        "ip": "192.168.1.132",
+        "port": 60830
+      },
+      "dst": {
+        "ip": "216.239.35.12",
+        "port": 123
+      },
+      "proto": "udp",
+      "service": null,
+      "conn_state": "SF",
+      "history": "Dd",
+      "stats": {
+        "duration": 0.270102,
+        "orig_bytes": 48,
+        "resp_bytes": 48,
+        "missed_bytes": 0,
+        "orig_pkts": 1,
+        "orig_ip_bytes": 76,
+        "resp_pkts": 1,
+        "resp_ip_bytes": 76
+      },
+      "label": {
+        "binary": "benign",
+        "detailed": "Benign",
+        "raw": "benign",
+        "detailed_raw": null
+      },
+      "meta": {
+        "scenario": "CTU-Honeypot-Capture-4-1",
+        "source_file": "CTU-Honeypot-Capture-4-1__conn.log.labeled",
+        "line_number": 56,
+        "run_id": "run_20261212T001302Z_39ae42d9",
+        "ingested_at": "2026-12-12T00:13:02.448026+00:00",
+        "parser_version": "1.0.0"
+      }
+    },
+    {
+      "_id": "0ca52ea4f442f3e1bd08e2e5122fcedd",
+      "ts": "2018-10-25 13:49:19.960000",
+      "ts_epoch": 1540475359.960583,
+      "uid": "Cnb06s1Znjnung2qr1",
+      "src": {
+        "ip": "192.168.1.132",
+        "port": 1900
+      },
+      "dst": {
+        "ip": "239.255.255.250",
+        "port": 1900
+      },
+      "proto": "udp",
+      "service": null,
+      "conn_state": "S0",
+      "history": "D",
+      "stats": {
+        "duration": 322.370929,
+        "orig_bytes": 13188,
+        "resp_bytes": 0,
+        "missed_bytes": 0,
+        "orig_pkts": 42,
+        "orig_ip_bytes": 14364,
+        "resp_pkts": 0,
+        "resp_ip_bytes": 0
+      },
+      "label": {
+        "binary": "benign",
+        "detailed": "Benign",
+        "raw": "benign",
+        "detailed_raw": null
+      },
+      "meta": {
+        "scenario": "CTU-Honeypot-Capture-4-1",
+        "source_file": "CTU-Honeypot-Capture-4-1__conn.log.labeled",
+        "line_number": 57,
+        "run_id": "run_20261212T001302Z_39ae42d9",
+        "ingested_at": "2026-12-12T00:13:02.448026+00:00",
+        "parser_version": "1.0.0"
+      }
+    },
+    {
+      "_id": "b8cc39c4b5df75fad06d7d0a20416df6",
+      "ts": "2018-10-25 13:55:44.953000",
+      "ts_epoch": 1540475744.953356,
+      "uid": "CmSPZM1VeGjyWUKnSc",
+      "src": {
+        "ip": "192.168.1.132",
+        "port": 1900
+      },
+      "dst": {
+        "ip": "239.255.255.250",
+        "port": 1900
+      },
+      "proto": "udp",
+      "service": null,
+      "conn_state": "S0",
+      "history": "D",
+      "stats": {
+        "duration": 1643.646987,
+        "orig_bytes": 58404,
+        "resp_bytes": 0,
+        "missed_bytes": 0,
+        "orig_pkts": 186,
+        "orig_ip_bytes": 63612,
+        "resp_pkts": 0,
+        "resp_ip_bytes": 0
+      },
+      "label": {
+        "binary": "benign",
+        "detailed": "Benign",
+        "raw": "benign",
+        "detailed_raw": null
+      },
+      "meta": {
+        "scenario": "CTU-Honeypot-Capture-4-1",
+        "source_file": "CTU-Honeypot-Capture-4-1__conn.log.labeled",
+        "line_number": 71,
+        "run_id": "run_20261212T001302Z_39ae42d9",
+        "ingested_at": "2026-12-12T00:13:02.448026+00:00",
+        "parser_version": "1.0.0"
+      }
+    }
+  ],
+  "q13_selective_port_23": [
+    {
+      "_id": "malicious",
+      "count": 83
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "dataset_size": "sample",
+  "producer": {
+    "stream_name": "stream:iot23:flows:sample",
+    "speed_factor": "max",
+    "maxlen": 50000,
+    "events_produced": 1030,
+    "stream_length_after_maxlen": 1030,
+    "trimmed_events": 0,
+    "produce_seconds": 0.1391,
+    "events_per_sec_produced": 7403.87,
+    "memory_before_bytes": 1740304,
+    "memory_after_bytes": 1917880
+  },
+  "consumer": {
+    "events_consumed": 1030,
+    "consume_seconds": 3.5466,
+    "events_per_sec_consumed": 290.42,
+    "latency_p50_ms": 3657.07,
+    "latency_p95_ms": 4614.45,
+    "alerts_triggered": 513,
+    "rule_thresholds": {
+      "port_scan_threshold": 8,
+      "dst_scan_threshold": 10,
+      "burst_60s_threshold": 20,
+      "window_seconds": 60.0
+    },
+    "alert_scores": {
+      "rule1_scan": {
+        "tp": 391,
+        "fp": 96,
+        "fn": 28,
+        "precision": 0.8029,
+        "recall": 0.9332,
+        "f1": 0.8631
+      },
+      "rule2_burst": {
+        "tp": 390,
+        "fp": 103,
+        "fn": 29,
+        "precision": 0.7911,
+        "recall": 0.9308,
+        "f1": 0.8553
+      },
+      "combined": {
+        "tp": 404,
+        "fp": 109,
+        "fn": 15,
+        "precision": 0.7875,
+        "recall": 0.9642,
+        "f1": 0.867
+      }
+    },
+    "redis_used_memory_bytes": 2065216,
+    "redis_used_memory_human": "1.97M",
+    "redis_peak_memory_human": "2.06M"
+  },
+  "maxlen_trimming_check": {
+    "requested_maxlen": 200,
+    "events_pushed": 1030,
+    "resulting_stream_len": 205
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "dataset_size": "sample",
+  "host_nodes": 456,
+  "scenario_nodes": 5,
+  "connected_to_edges": 461,
+  "load_seconds": 3.7966
+}

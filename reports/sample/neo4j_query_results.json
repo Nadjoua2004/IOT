@@ -1,0 +1,662 @@
+{
+  "timings_ms": {
+    "q01_highest_degree": 33.069,
+    "q02_highest_fan_out": 77.082,
+    "q03_shortest_path": 16.734,
+    "q04_neighbors_of_infected": 19.645,
+    "q05_only_external_peers": 21.726,
+    "q06_contacted_by_benign_and_malicious": 29.83,
+    "q07_two_hop_spread": 41.89,
+    "q08_highest_malicious_ratio_edges": 26.927
+  },
+  "results": {
+    "q01_highest_degree": [
+      {
+        "ip": "192.168.100.111",
+        "internal": true,
+        "out_degree": 250,
+        "in_degree": 0,
+        "total_degree": 250
+      },
+      {
+        "ip": "192.168.100.103",
+        "internal": true,
+        "out_degree": 134,
+        "in_degree": 5,
+        "total_degree": 139
+      },
+      {
+        "ip": "192.168.2.3",
+        "internal": true,
+        "out_degree": 33,
+        "in_degree": 0,
+        "total_degree": 33
+      },
+      {
+        "ip": "192.168.1.132",
+        "internal": true,
+        "out_degree": 11,
+        "in_degree": 0,
+        "total_degree": 11
+      },
+      {
+        "ip": "ff02::fb",
+        "internal": false,
+        "out_degree": 0,
+        "in_degree": 6,
+        "total_degree": 6
+      },
+      {
+        "ip": "192.168.1.158",
+        "internal": true,
+        "out_degree": 4,
+        "in_degree": 1,
+        "total_degree": 5
+      },
+      {
+        "ip": "ff02::16",
+        "internal": false,
+        "out_degree": 0,
+        "in_degree": 5,
+        "total_degree": 5
+      },
+      {
+        "ip": "::",
+        "internal": true,
+        "out_degree": 5,
+        "in_degree": 0,
+        "total_degree": 5
+      },
+      {
+        "ip": "192.168.1.1",
+        "internal": true,
+        "out_degree": 1,
+        "in_degree": 3,
+        "total_degree": 4
+      },
+      {
+        "ip": "fe80::4eef:c0ff:fe27:561e",
+        "internal": true,
+        "out_degree": 4,
+        "in_degree": 0,
+        "total_degree": 4
+      },
+      {
+        "ip": "224.0.0.251",
+        "internal": false,
+        "out_degree": 0,
+        "in_degree": 3,
+        "total_degree": 3
+      },
+      {
+        "ip": "255.255.255.255",
+        "internal": true,
+        "out_degree": 1,
+        "in_degree": 2,
+        "total_degree": 3
+      },
+      {
+        "ip": "ff02::2",
+        "internal": false,
+        "out_degree": 0,
+        "in_degree": 3,
+        "total_degree": 3
+      },
+      {
+        "ip": "fe80::5bcc:698e:39d5:cdf",
+        "internal": true,
+        "out_degree": 3,
+        "in_degree": 0,
+        "total_degree": 3
+      },
+      {
+        "ip": "0.0.0.0",
+        "internal": true,
+        "out_degree": 2,
+        "in_degree": 0,
+        "total_degree": 2
+      }
+    ],
+    "q02_highest_fan_out": [
+      {
+        "src_ip": "192.168.100.111",
+        "internal": true,
+        "distinct_targets": 250,
+        "total_flows": 250,
+        "malicious_flows": 250
+      },
+      {
+        "src_ip": "192.168.100.103",
+        "internal": true,
+        "distinct_targets": 134,
+        "total_flows": 245,
+        "malicious_flows": 169
+      },
+      {
+        "src_ip": "192.168.2.3",
+        "internal": true,
+        "distinct_targets": 33,
+        "total_flows": 154,
+        "malicious_flows": 0
+      },
+      {
+        "src_ip": "192.168.1.132",
+        "internal": true,
+        "distinct_targets": 11,
+        "total_flows": 200,
+        "malicious_flows": 0
+      },
+      {
+        "src_ip": "::",
+        "internal": true,
+        "distinct_targets": 4,
+        "total_flows": 26,
+        "malicious_flows": 0
+      },
+      {
+        "src_ip": "192.168.1.158",
+        "internal": true,
+        "distinct_targets": 4,
+        "total_flows": 6,
+        "malicious_flows": 0
+      },
+      {
+        "src_ip": "fe80::5bcc:698e:39d5:cdf",
+        "internal": true,
+        "distinct_targets": 3,
+        "total_flows": 64,
+        "malicious_flows": 0
+      },
+      {
+        "src_ip": "fe80::4eef:c0ff:fe27:561e",
+        "internal": true,
+        "distinct_targets": 3,
+        "total_flows": 8,
+        "malicious_flows": 0
+      },
+      {
+        "src_ip": "fe80::6a05:71ff:fe67:dff2",
+        "internal": true,
+        "distinct_targets": 2,
+        "total_flows": 2,
+        "malicious_flows": 0
+      },
+      {
+        "src_ip": "0.0.0.0",
+        "internal": true,
+        "distinct_targets": 1,
+        "total_flows": 33,
+        "malicious_flows": 0
+      },
+      {
+        "src_ip": "192.168.4.2",
+        "internal": true,
+        "distinct_targets": 1,
+        "total_flows": 9,
+        "malicious_flows": 0
+      },
+      {
+        "src_ip": "fe80::18:e207:b314:641b",
+        "internal": true,
+        "distinct_targets": 1,
+        "total_flows": 6,
+        "malicious_flows": 0
+      },
+      {
+        "src_ip": "192.168.2.1",
+        "internal": true,
+        "distinct_targets": 1,
+        "total_flows": 6,
+        "malicious_flows": 0
+      },
+      {
+        "src_ip": "fe80::80e6:50ff:fe12:1464",
+        "internal": true,
+        "distinct_targets": 1,
+        "total_flows": 6,
+        "malicious_flows": 0
+      },
+      {
+        "src_ip": "169.254.15.115",
+        "internal": true,
+        "distinct_targets": 1,
+        "total_flows": 6,
+        "malicious_flows": 0
+      }
+    ],
+    "q03_shortest_path": [],
+    "q04_neighbors_of_infected": [
+      {
+        "infected_ip": "192.168.100.103",
+        "neighbor_ip": "114.252.229.189",
+        "scenario": "CTU-IoT-Malware-Capture-1-1",
+        "flows": 3,
+        "malicious_flows": 3
+      },
+      {
+        "infected_ip": "192.168.100.103",
+        "neighbor_ip": "157.139.228.218",
+        "scenario": "CTU-IoT-Malware-Capture-1-1",
+        "flows": 3,
+        "malicious_flows": 3
+      },
+      {
+        "infected_ip": "192.168.100.103",
+        "neighbor_ip": "159.183.195.153",
+        "scenario": "CTU-IoT-Malware-Capture-1-1",
+        "flows": 3,
+        "malicious_flows": 3
+      },
+      {
+        "infected_ip": "192.168.100.103",
+        "neighbor_ip": "167.185.30.24",
+        "scenario": "CTU-IoT-Malware-Capture-1-1",
+        "flows": 3,
+        "malicious_flows": 3
+      },
+      {
+        "infected_ip": "192.168.100.103",
+        "neighbor_ip": "193.27.150.202",
+        "scenario": "CTU-IoT-Malware-Capture-1-1",
+        "flows": 3,
+        "malicious_flows": 3
+      },
+      {
+        "infected_ip": "192.168.100.103",
+        "neighbor_ip": "79.19.121.231",
+        "scenario": "CTU-IoT-Malware-Capture-1-1",
+        "flows": 3,
+        "malicious_flows": 3
+      },
+      {
+        "infected_ip": "192.168.100.103",
+        "neighbor_ip": "208.98.38.74",
+        "scenario": "CTU-IoT-Malware-Capture-1-1",
+        "flows": 3,
+        "malicious_flows": 3
+      },
+      {
+        "infected_ip": "192.168.100.103",
+        "neighbor_ip": "185.155.75.66",
+        "scenario": "CTU-IoT-Malware-Capture-1-1",
+        "flows": 3,
+        "malicious_flows": 3
+      },
+      {
+        "infected_ip": "192.168.100.103",
+        "neighbor_ip": "9.42.255.130",
+        "scenario": "CTU-IoT-Malware-Capture-1-1",
+        "flows": 3,
+        "malicious_flows": 3
+      },
+      {
+        "infected_ip": "192.168.100.103",
+        "neighbor_ip": "133.214.177.90",
+        "scenario": "CTU-IoT-Malware-Capture-1-1",
+        "flows": 3,
+        "malicious_flows": 3
+      },
+      {
+        "infected_ip": "192.168.100.103",
+        "neighbor_ip": "196.4.130.35",
+        "scenario": "CTU-IoT-Malware-Capture-1-1",
+        "flows": 3,
+        "malicious_flows": 3
+      },
+      {
+        "infected_ip": "192.168.100.103",
+        "neighbor_ip": "131.79.222.29",
+        "scenario": "CTU-IoT-Malware-Capture-1-1",
+        "flows": 3,
+        "malicious_flows": 3
+      },
+      {
+        "infected_ip": "192.168.100.103",
+        "neighbor_ip": "139.57.54.239",
+        "scenario": "CTU-IoT-Malware-Capture-1-1",
+        "flows": 3,
+        "malicious_flows": 3
+      },
+      {
+        "infected_ip": "192.168.100.103",
+        "neighbor_ip": "205.67.37.168",
+        "scenario": "CTU-IoT-Malware-Capture-1-1",
+        "flows": 3,
+        "malicious_flows": 3
+      },
+      {
+        "infected_ip": "192.168.100.103",
+        "neighbor_ip": "104.15.217.111",
+        "scenario": "CTU-IoT-Malware-Capture-1-1",
+        "flows": 3,
+        "malicious_flows": 3
+      },
+      {
+        "infected_ip": "192.168.100.103",
+        "neighbor_ip": "47.186.63.12",
+        "scenario": "CTU-IoT-Malware-Capture-1-1",
+        "flows": 3,
+        "malicious_flows": 3
+      },
+      {
+        "infected_ip": "192.168.100.103",
+        "neighbor_ip": "126.19.105.2",
+        "scenario": "CTU-IoT-Malware-Capture-1-1",
+        "flows": 3,
+        "malicious_flows": 3
+      },
+      {
+        "infected_ip": "192.168.100.103",
+        "neighbor_ip": "212.110.180.188",
+        "scenario": "CTU-IoT-Malware-Capture-1-1",
+        "flows": 3,
+        "malicious_flows": 3
+      },
+      {
+        "infected_ip": "192.168.100.103",
+        "neighbor_ip": "176.131.225.247",
+        "scenario": "CTU-IoT-Malware-Capture-1-1",
+        "flows": 3,
+        "malicious_flows": 3
+      },
+      {
+        "infected_ip": "192.168.100.103",
+        "neighbor_ip": "142.28.176.45",
+        "scenario": "CTU-IoT-Malware-Capture-1-1",
+        "flows": 3,
+        "malicious_flows": 3
+      },
+      {
+        "infected_ip": "192.168.100.103",
+        "neighbor_ip": "88.25.208.145",
+        "scenario": "CTU-IoT-Malware-Capture-1-1",
+        "flows": 3,
+        "malicious_flows": 3
+      },
+      {
+        "infected_ip": "192.168.100.103",
+        "neighbor_ip": "125.219.36.111",
+        "scenario": "CTU-IoT-Malware-Capture-1-1",
+        "flows": 3,
+        "malicious_flows": 3
+      },
+      {
+        "infected_ip": "192.168.100.103",
+        "neighbor_ip": "102.168.123.18",
+        "scenario": "CTU-IoT-Malware-Capture-1-1",
+        "flows": 3,
+        "malicious_flows": 3
+      },
+      {
+        "infected_ip": "192.168.100.103",
+        "neighbor_ip": "106.186.242.22",
+        "scenario": "CTU-IoT-Malware-Capture-1-1",
+        "flows": 3,
+        "malicious_flows": 3
+      },
+      {
+        "infected_ip": "192.168.100.103",
+        "neighbor_ip": "163.215.228.4",
+        "scenario": "CTU-IoT-Malware-Capture-1-1",
+        "flows": 3,
+        "malicious_flows": 3
+      }
+    ],
+    "q05_only_external_peers": [
+      {
+        "ip": "192.168.100.111",
+        "internal": true,
+        "peer_count": 250
+      },
+      {
+        "ip": "::",
+        "internal": true,
+        "peer_count": 4
+      },
+      {
+        "ip": "fe80::4eef:c0ff:fe27:561e",
+        "internal": true,
+        "peer_count": 3
+      },
+      {
+        "ip": "fe80::5bcc:698e:39d5:cdf",
+        "internal": true,
+        "peer_count": 3
+      },
+      {
+        "ip": "fe80::6a05:71ff:fe67:dff2",
+        "internal": true,
+        "peer_count": 2
+      },
+      {
+        "ip": "fe80::211:32ff:fe8d:ffe2",
+        "internal": true,
+        "peer_count": 1
+      },
+      {
+        "ip": "192.168.2.1",
+        "internal": true,
+        "peer_count": 1
+      },
+      {
+        "ip": "fe80::18:e207:b314:641b",
+        "internal": true,
+        "peer_count": 1
+      },
+      {
+        "ip": "fe80::80e6:50ff:fe12:1464",
+        "internal": true,
+        "peer_count": 1
+      },
+      {
+        "ip": "169.254.15.115",
+        "internal": true,
+        "peer_count": 1
+      }
+    ],
+    "q06_contacted_by_benign_and_malicious": [],
+    "q07_two_hop_spread": [],
+    "q08_highest_malicious_ratio_edges": [
+      {
+        "src_ip": "192.168.100.103",
+        "dst_ip": "114.252.229.189",
+        "scenario": "CTU-IoT-Malware-Capture-1-1",
+        "flows": 3,
+        "malicious_flows": 3,
+        "malicious_ratio": 1.0
+      },
+      {
+        "src_ip": "192.168.100.103",
+        "dst_ip": "176.65.163.218",
+        "scenario": "CTU-IoT-Malware-Capture-1-1",
+        "flows": 3,
+        "malicious_flows": 3,
+        "malicious_ratio": 1.0
+      },
+      {
+        "src_ip": "192.168.100.103",
+        "dst_ip": "131.174.215.147",
+        "scenario": "CTU-IoT-Malware-Capture-1-1",
+        "flows": 3,
+        "malicious_flows": 3,
+        "malicious_ratio": 1.0
+      },
+      {
+        "src_ip": "192.168.100.103",
+        "dst_ip": "178.63.128.143",
+        "scenario": "CTU-IoT-Malware-Capture-1-1",
+        "flows": 3,
+        "malicious_flows": 3,
+        "malicious_ratio": 1.0
+      },
+      {
+        "src_ip": "192.168.100.103",
+        "dst_ip": "163.215.228.4",
+        "scenario": "CTU-IoT-Malware-Capture-1-1",
+        "flows": 3,
+        "malicious_flows": 3,
+        "malicious_ratio": 1.0
+      },
+      {
+        "src_ip": "192.168.100.103",
+        "dst_ip": "52.228.207.106",
+        "scenario": "CTU-IoT-Malware-Capture-1-1",
+        "flows": 3,
+        "malicious_flows": 3,
+        "malicious_ratio": 1.0
+      },
+      {
+        "src_ip": "192.168.100.103",
+        "dst_ip": "35.215.170.178",
+        "scenario": "CTU-IoT-Malware-Capture-1-1",
+        "flows": 3,
+        "malicious_flows": 3,
+        "malicious_ratio": 1.0
+      },
+      {
+        "src_ip": "192.168.100.103",
+        "dst_ip": "102.168.123.18",
+        "scenario": "CTU-IoT-Malware-Capture-1-1",
+        "flows": 3,
+        "malicious_flows": 3,
+        "malicious_ratio": 1.0
+      },
+      {
+        "src_ip": "192.168.100.103",
+        "dst_ip": "47.140.34.32",
+        "scenario": "CTU-IoT-Malware-Capture-1-1",
+        "flows": 3,
+        "malicious_flows": 3,
+        "malicious_ratio": 1.0
+      },
+      {
+        "src_ip": "192.168.100.103",
+        "dst_ip": "65.127.233.163",
+        "scenario": "CTU-IoT-Malware-Capture-1-1",
+        "flows": 3,
+        "malicious_flows": 3,
+        "malicious_ratio": 1.0
+      },
+      {
+        "src_ip": "192.168.100.103",
+        "dst_ip": "104.15.217.111",
+        "scenario": "CTU-IoT-Malware-Capture-1-1",
+        "flows": 3,
+        "malicious_flows": 3,
+        "malicious_ratio": 1.0
+      },
+      {
+        "src_ip": "192.168.100.103",
+        "dst_ip": "125.219.36.111",
+        "scenario": "CTU-IoT-Malware-Capture-1-1",
+        "flows": 3,
+        "malicious_flows": 3,
+        "malicious_ratio": 1.0
+      },
+      {
+        "src_ip": "192.168.100.103",
+        "dst_ip": "61.215.126.36",
+        "scenario": "CTU-IoT-Malware-Capture-1-1",
+        "flows": 3,
+        "malicious_flows": 3,
+        "malicious_ratio": 1.0
+      },
+      {
+        "src_ip": "192.168.100.103",
+        "dst_ip": "111.92.128.54",
+        "scenario": "CTU-IoT-Malware-Capture-1-1",
+        "flows": 3,
+        "malicious_flows": 3,
+        "malicious_ratio": 1.0
+      },
+      {
+        "src_ip": "192.168.100.103",
+        "dst_ip": "161.90.43.63",
+        "scenario": "CTU-IoT-Malware-Capture-1-1",
+        "flows": 3,
+        "malicious_flows": 3,
+        "malicious_ratio": 1.0
+      },
+      {
+        "src_ip": "192.168.100.103",
+        "dst_ip": "25.140.221.21",
+        "scenario": "CTU-IoT-Malware-Capture-1-1",
+        "flows": 3,
+        "malicious_flows": 3,
+        "malicious_ratio": 1.0
+      },
+      {
+        "src_ip": "192.168.100.103",
+        "dst_ip": "106.186.242.22",
+        "scenario": "CTU-IoT-Malware-Capture-1-1",
+        "flows": 3,
+        "malicious_flows": 3,
+        "malicious_ratio": 1.0
+      },
+      {
+        "src_ip": "192.168.100.103",
+        "dst_ip": "19.217.46.253",
+        "scenario": "CTU-IoT-Malware-Capture-1-1",
+        "flows": 3,
+        "malicious_flows": 3,
+        "malicious_ratio": 1.0
+      },
+      {
+        "src_ip": "192.168.100.103",
+        "dst_ip": "193.189.106.178",
+        "scenario": "CTU-IoT-Malware-Capture-1-1",
+        "flows": 3,
+        "malicious_flows": 3,
+        "malicious_ratio": 1.0
+      },
+      {
+        "src_ip": "192.168.100.103",
+        "dst_ip": "87.111.206.14",
+        "scenario": "CTU-IoT-Malware-Capture-1-1",
+        "flows": 3,
+        "malicious_flows": 3,
+        "malicious_ratio": 1.0
+      },
+      {
+        "src_ip": "192.168.100.103",
+        "dst_ip": "126.19.105.2",
+        "scenario": "CTU-IoT-Malware-Capture-1-1",
+        "flows": 3,
+        "malicious_flows": 3,
+        "malicious_ratio": 1.0
+      },
+      {
+        "src_ip": "192.168.100.103",
+        "dst_ip": "185.155.75.66",
+        "scenario": "CTU-IoT-Malware-Capture-1-1",
+        "flows": 3,
+        "malicious_flows": 3,
+        "malicious_ratio": 1.0
+      },
+      {
+        "src_ip": "192.168.100.103",
+        "dst_ip": "176.131.225.247",
+        "scenario": "CTU-IoT-Malware-Capture-1-1",
+        "flows": 3,
+        "malicious_flows": 3,
+        "malicious_ratio": 1.0
+      },
+      {
+        "src_ip": "192.168.100.103",
+        "dst_ip": "193.27.150.202",
+        "scenario": "CTU-IoT-Malware-Capture-1-1",
+        "flows": 3,
+        "malicious_flows": 3,
+        "malicious_ratio": 1.0
+      },
+      {
+        "src_ip": "192.168.100.103",
+        "dst_ip": "38.103.171.238",
+        "scenario": "CTU-IoT-Malware-Capture-1-1",
+        "flows": 3,
+        "malicious_flows": 3,
+        "malicious_ratio": 1.0
+      }
+    ]
+  }
+}

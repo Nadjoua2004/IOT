@@ -1,0 +1,213 @@
+{
+  "dataset_size": "sample",
+  "hosts_scored": 456,
+  "wcc_component_count": 6,
+  "louvain_community_count": 6,
+  "top_pagerank_hosts": [
+    {
+      "ip": "192.168.100.103",
+      "is_internal": true,
+      "in_degree": 5.0,
+      "out_degree": 134.0,
+      "distinct_peers": 136,
+      "pagerank": 0.80044748,
+      "wcc_id": 0,
+      "community_id": 4
+    },
+    {
+      "ip": "ff02::fb",
+      "is_internal": false,
+      "in_degree": 6.0,
+      "out_degree": 0.0,
+      "distinct_peers": 5,
+      "pagerank": 0.63875,
+      "wcc_id": 3,
+      "community_id": 120
+    },
+    {
+      "ip": "192.168.1.158",
+      "is_internal": true,
+      "in_degree": 1.0,
+      "out_degree": 4.0,
+      "distinct_peers": 4,
+      "pagerank": 0.59538791,
+      "wcc_id": 9,
+      "community_id": 18
+    },
+    {
+      "ip": "192.168.1.1",
+      "is_internal": true,
+      "in_degree": 3.0,
+      "out_degree": 1.0,
+      "distinct_peers": 3,
+      "pagerank": 0.52398581,
+      "wcc_id": 9,
+      "community_id": 18
+    },
+    {
+      "ip": "224.0.0.251",
+      "is_internal": false,
+      "in_degree": 3.0,
+      "out_degree": 0.0,
+      "distinct_peers": 3,
+      "pagerank": 0.41214773,
+      "wcc_id": 2,
+      "community_id": 105
+    },
+    {
+      "ip": "ff02::16",
+      "is_internal": false,
+      "in_degree": 5.0,
+      "out_degree": 0.0,
+      "distinct_peers": 4,
+      "pagerank": 0.339125,
+      "wcc_id": 3,
+      "community_id": 120
+    },
+    {
+      "ip": "ff02::2",
+      "is_internal": false,
+      "in_degree": 3.0,
+      "out_degree": 0.0,
+      "distinct_peers": 3,
+      "pagerank": 0.288125,
+      "wcc_id": 3,
+      "community_id": 120
+    },
+    {
+      "ip": "255.255.255.255",
+      "is_internal": true,
+      "in_degree": 2.0,
+      "out_degree": 1.0,
+      "distinct_peers": 2,
+      "pagerank": 0.2775,
+      "wcc_id": 9,
+      "community_id": 18
+    },
+    {
+      "ip": "192.168.4.1",
+      "is_internal": true,
+      "in_degree": 1.0,
+      "out_degree": 0.0,
+      "distinct_peers": 1,
+      "pagerank": 0.2775,
+      "wcc_id": 15,
+      "community_id": 229
+    },
+    {
+      "ip": "151.80.19.218",
+      "is_internal": false,
+      "in_degree": 1.0,
+      "out_degree": 0.0,
+      "distinct_peers": 1,
+      "pagerank": 0.2765199,
+      "wcc_id": 9,
+      "community_id": 18
+    }
+  ],
+  "top_out_degree_hosts": [
+    {
+      "ip": "192.168.100.111",
+      "is_internal": true,
+      "in_degree": 0.0,
+      "out_degree": 250.0,
+      "distinct_peers": 250,
+      "pagerank": 0.15,
+      "wcc_id": 1,
+      "community_id": 24
+    },
+    {
+      "ip": "192.168.100.103",
+      "is_internal": true,
+      "in_degree": 5.0,
+      "out_degree": 134.0,
+      "distinct_peers": 136,
+      "pagerank": 0.80044748,
+      "wcc_id": 0,
+      "community_id": 4
+    },
+    {
+      "ip": "192.168.2.3",
+      "is_internal": true,
+      "in_degree": 0.0,
+      "out_degree": 33.0,
+      "distinct_peers": 33,
+      "pagerank": 0.15,
+      "wcc_id": 2,
+      "community_id": 105
+    },
+    {
+      "ip": "192.168.1.132",
+      "is_internal": true,
+      "in_degree": 0.0,
+      "out_degree": 11.0,
+      "distinct_peers": 11,
+      "pagerank": 0.15,
+      "wcc_id": 9,
+      "community_id": 18
+    },
+    {
+      "ip": "::",
+      "is_internal": true,
+      "in_degree": 0.0,
+      "out_degree": 5.0,
+      "distinct_peers": 4,
+      "pagerank": 0.15,
+      "wcc_id": 3,
+      "community_id": 120
+    },
+    {
+      "ip": "192.168.1.158",
+      "is_internal": true,
+      "in_degree": 1.0,
+      "out_degree": 4.0,
+      "distinct_peers": 4,
+      "pagerank": 0.59538791,
+      "wcc_id": 9,
+      "community_id": 18
+    },
+    {
+      "ip": "fe80::4eef:c0ff:fe27:561e",
+      "is_internal": true,
+      "in_degree": 0.0,
+      "out_degree": 4.0,
+      "distinct_peers": 3,
+      "pagerank": 0.15,
+      "wcc_id": 3,
+      "community_id": 120
+    },
+    {
+      "ip": "fe80::5bcc:698e:39d5:cdf",
+      "is_internal": true,
+      "in_degree": 0.0,
+      "out_degree": 3.0,
+      "distinct_peers": 3,
+      "pagerank": 0.15,
+      "wcc_id": 3,
+      "community_id": 120
+    },
+    {
+      "ip": "0.0.0.0",
+      "is_internal": true,
+      "in_degree": 0.0,
+      "out_degree": 2.0,
+      "distinct_peers": 1,
+      "pagerank": 0.15,
+      "wcc_id": 9,
+      "community_id": 18
+    },
+    {
+      "ip": "fe80::6a05:71ff:fe67:dff2",
+      "is_internal": true,
+      "in_degree": 0.0,
+      "out_degree": 2.0,
+      "distinct_peers": 2,
+      "pagerank": 0.15,
+      "wcc_id": 3,
+      "community_id": 120
+    }
+  ],
+  "elapsed_seconds": 1.9877,
+  "exported_parquet": "C:\\Users\\Nadjoua\\Desktop\\IOT-project\\data\\processed\\sample\\host_graph_features.parquet",
+  "exported_csv": "C:\\Users\\Nadjoua\\Desktop\\IOT-project\\data\\processed\\sample\\host_graph_features.csv"
+}
