@@ -1,0 +1,79 @@
+{
+  "elapsed_seconds": 238.71,
+  "peak_ram_mb": 298.1,
+  "fixed_test_scenarios": [
+    "CTU-Honeypot-Capture-7-1",
+    "CTU-IoT-Malware-Capture-1-1",
+    "CTU-IoT-Malware-Capture-3-1",
+    "CTU-IoT-Malware-Capture-34-1",
+    "CTU-IoT-Malware-Capture-8-1"
+  ],
+  "small_tier": {
+    "rows": 65162,
+    "scenarios": [
+      "CTU-IoT-Malware-Capture-1-1",
+      "CTU-IoT-Malware-Capture-17-1",
+      "CTU-IoT-Malware-Capture-20-1",
+      "CTU-IoT-Malware-Capture-3-1",
+      "CTU-IoT-Malware-Capture-34-1",
+      "CTU-IoT-Malware-Capture-35-1",
+      "CTU-IoT-Malware-Capture-8-1",
+      "CTU-Honeypot-Capture-7-1",
+      "CTU-Honeypot-Capture-5-1",
+      "CTU-Honeypot-Capture-4-1"
+    ],
+    "labels": {
+      "PartOfAHorizontalPortScan": 19537,
+      "Benign": 24226,
+      "DDoS": 6178,
+      "Okiru": 2440,
+      "C&C-HeartBeat": 2,
+      "C&C-Torii": 15,
+      "Attack": 314,
+      "C&C": 12445,
+      "C&C-FileDownload": 5
+    }
+  },
+  "large_tier": {
+    "rows": 353111,
+    "scenarios": [
+      "CTU-IoT-Malware-Capture-1-1",
+      "CTU-IoT-Malware-Capture-17-1",
+      "CTU-IoT-Malware-Capture-20-1",
+      "CTU-IoT-Malware-Capture-21-1",
+      "CTU-IoT-Malware-Capture-3-1",
+      "CTU-IoT-Malware-Capture-33-1",
+      "CTU-IoT-Malware-Capture-34-1",
+      "CTU-IoT-Malware-Capture-35-1",
+      "CTU-IoT-Malware-Capture-36-1",
+      "CTU-IoT-Malware-Capture-39-1",
+      "CTU-IoT-Malware-Capture-42-1",
+      "CTU-IoT-Malware-Capture-43-1",
+      "CTU-IoT-Malware-Capture-44-1",
+      "CTU-IoT-Malware-Capture-48-1",
+      "CTU-IoT-Malware-Capture-49-1",
+      "CTU-IoT-Malware-Capture-52-1",
+      "CTU-IoT-Malware-Capture-60-1",
+      "CTU-IoT-Malware-Capture-7-1",
+      "CTU-IoT-Malware-Capture-8-1",
+      "CTU-IoT-Malware-Capture-9-1",
+      "CTU-Honeypot-Capture-7-1",
+      "CTU-Honeypot-Capture-5-1",
+      "CTU-Honeypot-Capture-4-1"
+    ],
+    "labels": {
+      "PartOfAHorizontalPortScan": 183270,
+      "Benign": 56858,
+      "DDoS": 34336,
+      "Okiru": 65538,
+      "C&C-HeartBeat": 165,
+      "C&C-Torii": 29,
+      "Attack": 336,
+      "C&C": 12508,
+      "C&C-FileDownload": 43,
+      "FileDownload": 16,
+      "C&C-HeartBeat-FileDownload": 11,
+      "C&C-Mirai": 1
+    }
+  }
+}
