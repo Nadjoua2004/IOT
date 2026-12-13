@@ -1,2 +1,2 @@
-model,precision_malicious,recall_malicious,f1_macro,f1_benign,f1_malicious,pr_auc,roc_auc,train_seconds,inference_flows_per_sec,model_size_kb
-LightGBM,0.8032,0.0633,0.2456,0.3738,0.1174,0.8557,0.6804,317.1812,188581.98,285.9
+model,threshold,precision_malicious,recall_malicious,f1_macro,f1_benign,f1_malicious,pr_auc,roc_auc,train_seconds,inference_flows_per_sec,model_size_kb
+LightGBM,0.78,0.9173,0.1802,0.3527,0.4041,0.3013,0.9255,0.7974,2.6999,454013.25,99.57

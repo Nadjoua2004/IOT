@@ -1,9 +1,9 @@
 {
   "dataset_size": "20gb_large_tier",
   "random_seed": 42,
-  "generated_at": "2026-12-13T14:59:07.826076+00:00",
+  "generated_at": "2026-12-13T23:35:42.808933+00:00",
   "split": {
-    "strategy": "Fixed leave-5-scenarios-out",
+    "strategy": "Fixed leave-5-scenarios-out (OOF threshold=0.78)",
     "train_rows": 312981,
     "test_rows": 40130,
     "train_scenarios": [
@@ -37,119 +37,92 @@
   "binary_models": [
     {
       "model": "LightGBM",
-      "precision_malicious": 0.8032,
-      "recall_malicious": 0.0633,
-      "f1_macro": 0.2456,
-      "f1_benign": 0.3738,
-      "f1_malicious": 0.1174,
-      "pr_auc": 0.8557,
-      "roc_auc": 0.6804,
+      "precision_malicious": 0.9173,
+      "recall_malicious": 0.1802,
+      "f1_macro": 0.3527,
+      "f1_benign": 0.4041,
+      "f1_malicious": 0.3013,
+      "pr_auc": 0.9255,
+      "roc_auc": 0.7974,
       "confusion_matrix": [
         [
-          8776,
-          479
+          8753,
+          502
         ],
         [
-          28920,
-          1955
+          25310,
+          5565
         ]
       ],
-      "train_seconds": 317.1812,
-      "inference_flows_per_sec": 188581.98,
-      "model_size_kb": 285.9
+      "train_seconds": 2.6999,
+      "inference_flows_per_sec": 454013.25,
+      "model_size_kb": 99.57
     }
   ],
   "multiclass_summary": {
-    "classes": [
-      "Attack",
-      "Benign",
-      "C&C",
-      "C&C-HeartBeat",
-      "DDoS",
-      "Okiru",
-      "PartOfAHorizontalPortScan",
-      "other"
-    ],
-    "train_classes_present": [
-      "Attack",
-      "Benign",
-      "C&C",
-      "C&C-HeartBeat",
-      "DDoS",
-      "Okiru",
-      "PartOfAHorizontalPortScan",
-      "other"
-    ],
-    "test_classes_present": [
-      "Attack",
-      "Benign",
-      "C&C",
-      "DDoS",
-      "PartOfAHorizontalPortScan"
-    ],
-    "lightgbm_macro_f1": 0.1495
+    "lightgbm_macro_f1": 0.0527
   },
   "feature_importances": {
     "LightGBM": [
       {
-        "feature": "num__src_port",
-        "importance": 0.192389
+        "feature": "bytes_per_orig_pkt",
+        "importance": 0.385716
       },
       {
-        "feature": "num__dst_port",
-        "importance": 0.162368
+        "feature": "history",
+        "importance": 0.171518
       },
       {
-        "feature": "num__duration",
-        "importance": 0.116279
+        "feature": "orig_ip_bytes",
+        "importance": 0.109637
       },
       {
-        "feature": "num__orig_ip_bytes",
-        "importance": 0.099789
+        "feature": "dst_port",
+        "importance": 0.076088
       },
       {
-        "feature": "num__orig_bytes",
-        "importance": 0.066808
+        "feature": "pkts_ratio",
+        "importance": 0.070355
       },
       {
-        "feature": "num__pkts_ratio",
-        "importance": 0.057082
+        "feature": "dst_is_telnet",
+        "importance": 0.068618
       },
       {
-        "feature": "num__orig_pkts",
-        "importance": 0.052008
+        "feature": "duration",
+        "importance": 0.062951
       },
       {
-        "feature": "num__resp_pkts",
-        "importance": 0.041015
+        "feature": "orig_pkts",
+        "importance": 0.029873
       },
       {
-        "feature": "cat__proto_tcp",
-        "importance": 0.03129
+        "feature": "total_pkts",
+        "importance": 0.007536
       },
       {
-        "feature": "num__scan_like_flag",
-        "importance": 0.029175
+        "feature": "duration_missing",
+        "importance": 0.004038
       },
       {
-        "feature": "cat__conn_state_REJ",
-        "importance": 0.02241
+        "feature": "dst_is_well_known",
+        "importance": 0.003621
       },
       {
-        "feature": "num__total_pkts",
-        "importance": 0.02241
+        "feature": "scan_like_flag",
+        "importance": 0.003217
       },
       {
-        "feature": "num__resp_ip_bytes",
-        "importance": 0.018182
+        "feature": "dst_is_http",
+        "importance": 0.00167
       },
       {
-        "feature": "num__total_bytes",
-        "importance": 0.014376
+        "feature": "conn_state",
+        "importance": 0.001606
       },
       {
-        "feature": "num__bytes_ratio",
-        "importance": 0.013953
+        "feature": "dst_port_bucket",
+        "importance": 0.001307
       }
     ]
   }
