@@ -292,45 +292,69 @@ elif page.startswith("5."):
 elif page.startswith("6."):
     st.title("6. Machine Learning Results: Random Forest, XGBoost & LightGBM (Phase 6)")
 
-    # --- Section 1: Active dataset report (default: sample — RF & XGBoost) ---
     ml_rep = load_json_if_exists(config.REPORTS_DIR / "ml_metrics.json")
-    if not ml_rep:
+    large_dir = config.PROJECT_ROOT / "reports" / "20gb"
+    lgbm_rep = load_json_if_exists(large_dir / "ml_metrics.json") if large_dir != config.REPORTS_DIR else None
+
+    if not ml_rep and not lgbm_rep:
         st.warning("Run Phase 6 training first (`python -m src.ml.train`).")
     else:
-        st.header(f"Baseline, Random Forest & XGBoost (`{ml_rep.get('dataset_size', config.DATASET_SIZE)}`)")
-        st.info(
-            f"**Honest Split:** `{ml_rep['split']['strategy']}` — "
-            f"Train: `{ml_rep['split']['train_rows']:,}` rows ({ml_rep['split']['train_scenarios']}) | "
-            f"Test: `{ml_rep['split']['test_rows']:,}` rows ({ml_rep['split']['test_scenarios']})"
-        )
-        mdf = pd.DataFrame(ml_rep["binary_models"])
+        combined_models = []
+        combined_fi = {}
+        model_meta = {}
+
+        if ml_rep:
+            sample_label = ml_rep.get("dataset_size", config.DATASET_SIZE)
+            st.info(
+                f"**Honest Split (`{sample_label}`):** `{ml_rep['split']['strategy']}` — "
+                f"Train: `{ml_rep['split']['train_rows']:,}` rows ({ml_rep['split']['train_scenarios']}) | "
+                f"Test: `{ml_rep['split']['test_rows']:,}` rows ({ml_rep['split']['test_scenarios']})"
+            )
+            for row in ml_rep["binary_models"]:
+                combined_models.append({"dataset": sample_label, **row})
+                model_meta[row["model"]] = {"dataset": sample_label, "plots_dir": config.REPORTS_DIR / "plots"}
+            combined_fi.update(ml_rep.get("feature_importances", {}))
+
+        if lgbm_rep:
+            large_label = lgbm_rep.get("dataset_size", "20gb")
+            st.info(
+                f"**Honest Split (`{large_label}`):** `{lgbm_rep['split']['strategy']}` — "
+                f"Train: `{lgbm_rep['split']['train_rows']:,}` rows ({len(lgbm_rep['split']['train_scenarios'])} scenarios) | "
+                f"Test: `{lgbm_rep['split']['test_rows']:,}` rows ({lgbm_rep['split']['test_scenarios']})"
+            )
+            for row in lgbm_rep["binary_models"]:
+                combined_models.append({"dataset": large_label, **row})
+                model_meta[row["model"]] = {"dataset": large_label, "plots_dir": large_dir / "plots"}
+            combined_fi.update(lgbm_rep.get("feature_importances", {}))
+
+        mdf = pd.DataFrame(combined_models)
         st.dataframe(mdf.drop(columns=["confusion_matrix"]), use_container_width=True)
 
-        model_names = [r["model"] for r in ml_rep["binary_models"]]
-        default_idx = model_names.index("RandomForest") if "RandomForest" in model_names else 0
+        model_names = [r["model"] for r in combined_models]
+        default_idx = model_names.index("LightGBM") if "LightGBM" in model_names else 0
         selected_model = st.selectbox(
-            "Inspect Confusion Matrix & Feature Importances (Sample Models)",
+            "Inspect Confusion Matrix & Feature Importances",
             model_names,
             index=default_idx,
-            key="sample_model_select",
+            key="unified_model_select",
         )
 
         c1, c2 = st.columns(2)
         with c1:
             st.subheader(f"Confusion Matrix ({selected_model})")
-            model_row = next(r for r in ml_rep["binary_models"] if r["model"] == selected_model)
+            model_row = next(r for r in combined_models if r["model"] == selected_model)
             cm = model_row["confusion_matrix"]
             fig_cm = px.imshow(
                 cm,
                 text_auto=True,
                 x=["Pred Benign", "Pred Malicious"],
                 y=["True Benign", "True Malicious"],
-                title=f"{selected_model} Confusion Matrix",
+                title=f"{selected_model} Confusion Matrix ({model_meta[selected_model]['dataset']})",
             )
             st.plotly_chart(fig_cm, use_container_width=True)
         with c2:
             st.subheader(f"Top Feature Importances ({selected_model})")
-            fi_df = pd.DataFrame(ml_rep.get("feature_importances", {}).get(selected_model, []))
+            fi_df = pd.DataFrame(combined_fi.get(selected_model, []))
             if not fi_df.empty:
                 st.plotly_chart(
                     px.bar(fi_df.sort_values("importance"), x="importance", y="feature", orientation="h"),
@@ -339,57 +363,13 @@ elif page.startswith("6."):
             else:
                 st.info(f"No feature importances recorded for `{selected_model}`.")
 
-    # --- Section 2: Additional 20 GB Large-Tier LightGBM Results ---
-    large_dir = config.PROJECT_ROOT / "reports" / "20gb"
-    lgbm_rep = load_json_if_exists(large_dir / "ml_metrics.json") if large_dir != config.REPORTS_DIR else None
-    if lgbm_rep:
-        st.divider()
-        st.header("LightGBM Results — 20 GB Large Tier (353,111 rows, 23 scenarios)")
-        st.info(
-            f"**Honest Split (`{lgbm_rep.get('dataset_size', '20gb')}`):** `{lgbm_rep['split']['strategy']}` — "
-            f"Train: `{lgbm_rep['split']['train_rows']:,}` rows ({len(lgbm_rep['split']['train_scenarios'])} scenarios) | "
-            f"Test: `{lgbm_rep['split']['test_rows']:,}` rows ({lgbm_rep['split']['test_scenarios']})"
-        )
-        lgbm_df = pd.DataFrame(lgbm_rep["binary_models"])
-        st.dataframe(lgbm_df.drop(columns=["confusion_matrix"]), use_container_width=True)
-
-        lgbm_models = [r["model"] for r in lgbm_rep["binary_models"]]
-        lgbm_selected = (
-            st.selectbox(
-                "Inspect Confusion Matrix & Feature Importances (20 GB Tier)",
-                lgbm_models,
-                index=0,
-                key="large_model_select",
-            )
-            if len(lgbm_models) > 1
-            else lgbm_models[0]
-        )
-
-        lc1, lc2 = st.columns(2)
-        with lc1:
-            st.subheader(f"Confusion Matrix ({lgbm_selected})")
-            l_row = next(r for r in lgbm_rep["binary_models"] if r["model"] == lgbm_selected)
-            fig_lcm = px.imshow(
-                l_row["confusion_matrix"],
-                text_auto=True,
-                x=["Pred Benign", "Pred Malicious"],
-                y=["True Benign", "True Malicious"],
-                title=f"{lgbm_selected} Confusion Matrix (20 GB)",
-            )
-            st.plotly_chart(fig_lcm, use_container_width=True)
-        with lc2:
-            st.subheader(f"Top Feature Importances ({lgbm_selected})")
-            lfi_df = pd.DataFrame(lgbm_rep.get("feature_importances", {}).get(lgbm_selected, []))
-            if not lfi_df.empty:
-                st.plotly_chart(
-                    px.bar(lfi_df.sort_values("importance"), x="importance", y="feature", orientation="h"),
-                    use_container_width=True,
-                )
-
-        plots_dir = large_dir / "plots"
+        plots_dir = model_meta[selected_model]["plots_dir"]
         if plots_dir.exists():
-            for plot_path in sorted(plots_dir.glob("*.png")):
-                st.image(str(plot_path), caption=plot_path.name, use_column_width=True)
+            plot_files = sorted(plots_dir.glob("*.png"))
+            if plot_files:
+                st.subheader(f"Evaluation Plots ({selected_model})")
+                for plot_path in plot_files:
+                    st.image(str(plot_path), caption=plot_path.name, use_column_width=True)
 
 
 # ---------------------------------------------------------------------------
