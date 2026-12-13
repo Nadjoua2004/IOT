@@ -1,7 +1,7 @@
 {
   "dataset_size": "sample",
   "random_seed": 42,
-  "generated_at": "2026-12-12T00:13:28.882309+00:00",
+  "generated_at": "2026-12-13T14:30:30.383242+00:00",
   "feature_metadata": {
     "rows": 1030,
     "numeric_features": [
@@ -112,8 +112,8 @@
           0
         ]
       ],
-      "train_seconds": 0.0104,
-      "inference_flows_per_sec": 43188.34,
+      "train_seconds": 0.0078,
+      "inference_flows_per_sec": 82702.05,
       "model_size_kb": 0.0
     },
     {
@@ -135,8 +135,8 @@
           0
         ]
       ],
-      "train_seconds": 0.0183,
-      "inference_flows_per_sec": 44758.75,
+      "train_seconds": 0.0134,
+      "inference_flows_per_sec": 75396.58,
       "model_size_kb": 0.0
     },
     {
@@ -158,8 +158,8 @@
           20
         ]
       ],
-      "train_seconds": 0.2256,
-      "inference_flows_per_sec": 7518.05,
+      "train_seconds": 0.1847,
+      "inference_flows_per_sec": 8155.73,
       "model_size_kb": 102.0
     },
     {
@@ -181,8 +181,8 @@
           11
         ]
       ],
-      "train_seconds": 0.1158,
-      "inference_flows_per_sec": 29519.08,
+      "train_seconds": 0.1057,
+      "inference_flows_per_sec": 28188.07,
       "model_size_kb": 80.81
     }
   ],

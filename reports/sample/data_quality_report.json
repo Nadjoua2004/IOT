@@ -1,12 +1,12 @@
 {
-  "ingestion_run_id": "run_20261212T001334Z_c1aaa500",
+  "ingestion_run_id": "run_20261213T143035Z_6d39a633",
   "dataset_size": "sample",
-  "generated_at": "2026-12-12T00:13:34.572288+00:00",
+  "generated_at": "2026-12-13T14:30:35.159589+00:00",
   "parser_version": "1.0.0",
-  "elapsed_seconds": 0.098,
-  "rows_per_second": 10509.43,
-  "output_parquet": "C:\\Users\\Nadjoua\\Desktop\\IOT-project\\data\\processed\\sample\\flows.parquet",
-  "rejects_file": "C:\\Users\\Nadjoua\\Desktop\\IOT-project\\data\\rejects\\sample\\rejects.jsonl",
+  "elapsed_seconds": 0.1097,
+  "rows_per_second": 9388.38,
+  "output_parquet": "C:\\Users\\ELITE COMPUTER\\Desktop\\learn programming\\webs\\IOT\\data\\processed\\sample\\flows.parquet",
+  "rejects_file": "C:\\Users\\ELITE COMPUTER\\Desktop\\learn programming\\webs\\IOT\\data\\rejects\\sample\\rejects.jsonl",
   "totals": {
     "files_processed": 5,
     "rows_read": 1030,

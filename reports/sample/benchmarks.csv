@@ -1,18 +1,18 @@
 component,metric,median_value,p95_value,unit,notes
-ETL_Parquet,ingestion_rows_per_sec,10509.43,10509.43,rows/s,"read=1030, elapsed=0.098s"
-MongoDB,query_latency_q01_top_talkers,4.598,4.795,ms,5 runs with indexes
-MongoDB,query_latency_q02_traffic_per_minute,5.508,6.223,ms,5 runs with indexes
-MongoDB,query_latency_q03_label_distribution_per_scenario,3.835,4.27,ms,5 runs with indexes
-MongoDB,query_latency_q04_top_malicious_dst_ports,3.155,6.832,ms,5 runs with indexes
-MongoDB,query_latency_q05_hosts_many_distinct_ports,3.685,4.256,ms,5 runs with indexes
-MongoDB,query_latency_q06_avg_duration_bytes_by_proto_service,5.474,5.651,ms,5 runs with indexes
-MongoDB,query_latency_q07_conn_state_benign_vs_malicious,3.153,4.05,ms,5 runs with indexes
-MongoDB,query_latency_q08_rare_detailed_labels,3.177,3.699,ms,5 runs with indexes
-MongoDB,query_latency_q09_busiest_windows,5.564,6.828,ms,5 runs with indexes
-MongoDB,query_latency_q10_failed_connection_ratio_per_host,4.715,5.829,ms,5 runs with indexes
-MongoDB,query_latency_q11_selective_scenario_malicious,2.278,3.155,ms,5 runs with indexes
-MongoDB,query_latency_q12_selective_src_ip_timeline,3.598,71.272,ms,5 runs with indexes
-MongoDB,query_latency_q13_selective_port_23,2.129,3.536,ms,5 runs with indexes
-Neo4j,graph_load_time,3.7966,3.7966,s,"hosts=456, edges=461"
-Redis,replay_produce_throughput,7403.87,7403.87,events/s,events=1030
-Redis,stream_consume_throughput,290.42,290.42,events/s,mem=1.97M
+ETL_Parquet,ingestion_rows_per_sec,9388.38,9388.38,rows/s,"read=1030, elapsed=0.1097s"
+MongoDB,query_latency_q01_top_talkers,2.691,3.023,ms,5 runs with indexes
+MongoDB,query_latency_q02_traffic_per_minute,4.142,4.593,ms,5 runs with indexes
+MongoDB,query_latency_q03_label_distribution_per_scenario,4.519,17.631,ms,5 runs with indexes
+MongoDB,query_latency_q04_top_malicious_dst_ports,2.689,2.795,ms,5 runs with indexes
+MongoDB,query_latency_q05_hosts_many_distinct_ports,2.374,2.513,ms,5 runs with indexes
+MongoDB,query_latency_q06_avg_duration_bytes_by_proto_service,3.03,3.241,ms,5 runs with indexes
+MongoDB,query_latency_q07_conn_state_benign_vs_malicious,2.351,2.606,ms,5 runs with indexes
+MongoDB,query_latency_q08_rare_detailed_labels,2.181,2.242,ms,5 runs with indexes
+MongoDB,query_latency_q09_busiest_windows,3.696,3.721,ms,5 runs with indexes
+MongoDB,query_latency_q10_failed_connection_ratio_per_host,3.352,3.51,ms,5 runs with indexes
+MongoDB,query_latency_q11_selective_scenario_malicious,1.56,1.837,ms,5 runs with indexes
+MongoDB,query_latency_q12_selective_src_ip_timeline,2.293,2.438,ms,5 runs with indexes
+MongoDB,query_latency_q13_selective_port_23,1.643,1.737,ms,5 runs with indexes
+Neo4j,graph_load_time,3.7446,3.7446,s,"hosts=456, edges=461"
+Redis,replay_produce_throughput,15180.75,15180.75,events/s,events=1030
+Redis,stream_consume_throughput,442.49,442.49,events/s,mem=1.97M

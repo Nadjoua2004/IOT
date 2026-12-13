@@ -1,9 +1,9 @@
 # Data Quality Report (`DATASET_SIZE=sample`)
 
-- **Ingestion Run ID:** `run_20261212T001334Z_c1aaa500`
-- **Generated At (UTC):** `2026-12-12T00:13:34.572288+00:00`
+- **Ingestion Run ID:** `run_20261213T143035Z_6d39a633`
+- **Generated At (UTC):** `2026-12-13T14:30:35.159589+00:00`
 - **Parser Version:** `1.0.0`
-- **Elapsed Time:** `0.10 s` (`10509 rows/s`)
+- **Elapsed Time:** `0.11 s` (`9388 rows/s`)
 
 ## 1. Before vs After Cleaning
 

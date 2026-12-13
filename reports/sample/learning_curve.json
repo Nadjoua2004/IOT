@@ -26,7 +26,7 @@
       "minority_recall_std": 0.1911,
       "pr_auc_mean": 0.8849,
       "pr_auc_std": 0.0018,
-      "train_seconds_mean": 0.1927
+      "train_seconds_mean": 0.163
     },
     {
       "fraction_pct": 10,
@@ -38,7 +38,7 @@
       "minority_recall_std": 0.0,
       "pr_auc_mean": 0.6417,
       "pr_auc_std": 0.0,
-      "train_seconds_mean": 0.0304
+      "train_seconds_mean": 0.0268
     },
     {
       "fraction_pct": 25,
@@ -50,7 +50,7 @@
       "minority_recall_std": 0.0,
       "pr_auc_mean": 0.8844,
       "pr_auc_std": 0.0012,
-      "train_seconds_mean": 0.2299
+      "train_seconds_mean": 0.2019
     },
     {
       "fraction_pct": 25,
@@ -62,7 +62,7 @@
       "minority_recall_std": 0.0,
       "pr_auc_mean": 0.6417,
       "pr_auc_std": 0.0,
-      "train_seconds_mean": 0.0356
+      "train_seconds_mean": 0.0339
     },
     {
       "fraction_pct": 50,
@@ -74,7 +74,7 @@
       "minority_recall_std": 0.0,
       "pr_auc_mean": 0.8785,
       "pr_auc_std": 0.0089,
-      "train_seconds_mean": 0.191
+      "train_seconds_mean": 0.1546
     },
     {
       "fraction_pct": 50,
@@ -86,7 +86,7 @@
       "minority_recall_std": 0.0,
       "pr_auc_mean": 0.6417,
       "pr_auc_std": 0.0,
-      "train_seconds_mean": 0.0361
+      "train_seconds_mean": 0.0583
     },
     {
       "fraction_pct": 75,
@@ -98,7 +98,7 @@
       "minority_recall_std": 0.0558,
       "pr_auc_mean": 0.8852,
       "pr_auc_std": 0.0012,
-      "train_seconds_mean": 0.2263
+      "train_seconds_mean": 0.1601
     },
     {
       "fraction_pct": 75,
@@ -110,7 +110,7 @@
       "minority_recall_std": 0.0,
       "pr_auc_mean": 0.6417,
       "pr_auc_std": 0.0,
-      "train_seconds_mean": 0.0398
+      "train_seconds_mean": 0.0436
     },
     {
       "fraction_pct": 100,
@@ -122,7 +122,7 @@
       "minority_recall_std": 0.1088,
       "pr_auc_mean": 0.8875,
       "pr_auc_std": 0.0018,
-      "train_seconds_mean": 0.2278
+      "train_seconds_mean": 0.164
     },
     {
       "fraction_pct": 100,
@@ -134,7 +134,7 @@
       "minority_recall_std": 0.0,
       "pr_auc_mean": 0.6417,
       "pr_auc_std": 0.0,
-      "train_seconds_mean": 0.0438
+      "train_seconds_mean": 0.0464
     }
   ]
 }

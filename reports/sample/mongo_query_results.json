@@ -46,9 +46,9 @@
       "total_bytes": 2844
     },
     {
-      "_id": "192.168.2.1",
+      "_id": "fe80::18:e207:b314:641b",
       "flows": 6,
-      "total_bytes": 2412
+      "total_bytes": 4070
     }
   ],
   "q02_traffic_per_minute": [
@@ -649,6 +649,11 @@
       "distinct_ports": 4
     },
     {
+      "_id": "fe80::4eef:c0ff:fe27:561e",
+      "flows": 8,
+      "distinct_ports": 3
+    },
+    {
       "_id": "192.168.100.111",
       "flows": 250,
       "distinct_ports": 3
@@ -659,9 +664,9 @@
       "distinct_ports": 3
     },
     {
-      "_id": "fe80::4eef:c0ff:fe27:561e",
-      "flows": 8,
-      "distinct_ports": 3
+      "_id": "fe80::6a05:71ff:fe67:dff2",
+      "flows": 2,
+      "distinct_ports": 2
     },
     {
       "_id": "::",
@@ -669,12 +674,7 @@
       "distinct_ports": 2
     },
     {
-      "_id": "fe80::6a05:71ff:fe67:dff2",
-      "flows": 2,
-      "distinct_ports": 2
-    },
-    {
-      "_id": "77.217.131.211",
+      "_id": "192.168.1.1",
       "flows": 1,
       "distinct_ports": 1
     }
@@ -871,11 +871,6 @@
       "bytes": 3600
     },
     {
-      "_id": "2018-09-21 10:02:00",
-      "flows": 16,
-      "bytes": 5393
-    },
-    {
       "_id": "2018-09-21 09:57:00",
       "flows": 16,
       "bytes": 3390
@@ -884,6 +879,11 @@
       "_id": "2018-09-21 10:17:00",
       "flows": 16,
       "bytes": 5106
+    },
+    {
+      "_id": "2018-09-21 10:02:00",
+      "flows": 16,
+      "bytes": 5393
     },
     {
       "_id": "2018-09-21 10:07:00",
@@ -916,13 +916,13 @@
       "failed_ratio": 1.0
     },
     {
-      "_id": "169.254.15.115",
+      "_id": "fe80::18:e207:b314:641b",
       "total_flows": 6,
       "failed_flows": 6,
       "failed_ratio": 1.0
     },
     {
-      "_id": "fe80::18:e207:b314:641b",
+      "_id": "169.254.15.115",
       "total_flows": 6,
       "failed_flows": 6,
       "failed_ratio": 1.0
@@ -997,8 +997,8 @@
         "scenario": "CTU-Honeypot-Capture-4-1",
         "source_file": "CTU-Honeypot-Capture-4-1__conn.log.labeled",
         "line_number": 10,
-        "run_id": "run_20261212T001302Z_39ae42d9",
-        "ingested_at": "2026-12-12T00:13:02.448026+00:00",
+        "run_id": "run_20261213T143006Z_bfb27f7f",
+        "ingested_at": "2026-12-13T14:30:06.545463+00:00",
         "parser_version": "1.0.0"
       }
     },
@@ -1039,8 +1039,8 @@
         "scenario": "CTU-Honeypot-Capture-4-1",
         "source_file": "CTU-Honeypot-Capture-4-1__conn.log.labeled",
         "line_number": 9,
-        "run_id": "run_20261212T001302Z_39ae42d9",
-        "ingested_at": "2026-12-12T00:13:02.448026+00:00",
+        "run_id": "run_20261213T143006Z_bfb27f7f",
+        "ingested_at": "2026-12-13T14:30:06.545463+00:00",
         "parser_version": "1.0.0"
       }
     },
@@ -1081,8 +1081,8 @@
         "scenario": "CTU-Honeypot-Capture-4-1",
         "source_file": "CTU-Honeypot-Capture-4-1__conn.log.labeled",
         "line_number": 11,
-        "run_id": "run_20261212T001302Z_39ae42d9",
-        "ingested_at": "2026-12-12T00:13:02.448026+00:00",
+        "run_id": "run_20261213T143006Z_bfb27f7f",
+        "ingested_at": "2026-12-13T14:30:06.545463+00:00",
         "parser_version": "1.0.0"
       }
     },
@@ -1123,8 +1123,8 @@
         "scenario": "CTU-Honeypot-Capture-4-1",
         "source_file": "CTU-Honeypot-Capture-4-1__conn.log.labeled",
         "line_number": 14,
-        "run_id": "run_20261212T001302Z_39ae42d9",
-        "ingested_at": "2026-12-12T00:13:02.448026+00:00",
+        "run_id": "run_20261213T143006Z_bfb27f7f",
+        "ingested_at": "2026-12-13T14:30:06.545463+00:00",
         "parser_version": "1.0.0"
       }
     },
@@ -1165,8 +1165,8 @@
         "scenario": "CTU-Honeypot-Capture-4-1",
         "source_file": "CTU-Honeypot-Capture-4-1__conn.log.labeled",
         "line_number": 13,
-        "run_id": "run_20261212T001302Z_39ae42d9",
-        "ingested_at": "2026-12-12T00:13:02.448026+00:00",
+        "run_id": "run_20261213T143006Z_bfb27f7f",
+        "ingested_at": "2026-12-13T14:30:06.545463+00:00",
         "parser_version": "1.0.0"
       }
     },
@@ -1207,8 +1207,8 @@
         "scenario": "CTU-Honeypot-Capture-4-1",
         "source_file": "CTU-Honeypot-Capture-4-1__conn.log.labeled",
         "line_number": 12,
-        "run_id": "run_20261212T001302Z_39ae42d9",
-        "ingested_at": "2026-12-12T00:13:02.448026+00:00",
+        "run_id": "run_20261213T143006Z_bfb27f7f",
+        "ingested_at": "2026-12-13T14:30:06.545463+00:00",
         "parser_version": "1.0.0"
       }
     },
@@ -1249,8 +1249,8 @@
         "scenario": "CTU-Honeypot-Capture-4-1",
         "source_file": "CTU-Honeypot-Capture-4-1__conn.log.labeled",
         "line_number": 25,
-        "run_id": "run_20261212T001302Z_39ae42d9",
-        "ingested_at": "2026-12-12T00:13:02.448026+00:00",
+        "run_id": "run_20261213T143006Z_bfb27f7f",
+        "ingested_at": "2026-12-13T14:30:06.545463+00:00",
         "parser_version": "1.0.0"
       }
     },
@@ -1291,8 +1291,8 @@
         "scenario": "CTU-Honeypot-Capture-4-1",
         "source_file": "CTU-Honeypot-Capture-4-1__conn.log.labeled",
         "line_number": 15,
-        "run_id": "run_20261212T001302Z_39ae42d9",
-        "ingested_at": "2026-12-12T00:13:02.448026+00:00",
+        "run_id": "run_20261213T143006Z_bfb27f7f",
+        "ingested_at": "2026-12-13T14:30:06.545463+00:00",
         "parser_version": "1.0.0"
       }
     },
@@ -1333,8 +1333,8 @@
         "scenario": "CTU-Honeypot-Capture-4-1",
         "source_file": "CTU-Honeypot-Capture-4-1__conn.log.labeled",
         "line_number": 16,
-        "run_id": "run_20261212T001302Z_39ae42d9",
-        "ingested_at": "2026-12-12T00:13:02.448026+00:00",
+        "run_id": "run_20261213T143006Z_bfb27f7f",
+        "ingested_at": "2026-12-13T14:30:06.545463+00:00",
         "parser_version": "1.0.0"
       }
     },
@@ -1375,8 +1375,8 @@
         "scenario": "CTU-Honeypot-Capture-4-1",
         "source_file": "CTU-Honeypot-Capture-4-1__conn.log.labeled",
         "line_number": 17,
-        "run_id": "run_20261212T001302Z_39ae42d9",
-        "ingested_at": "2026-12-12T00:13:02.448026+00:00",
+        "run_id": "run_20261213T143006Z_bfb27f7f",
+        "ingested_at": "2026-12-13T14:30:06.545463+00:00",
         "parser_version": "1.0.0"
       }
     },
@@ -1417,8 +1417,8 @@
         "scenario": "CTU-Honeypot-Capture-4-1",
         "source_file": "CTU-Honeypot-Capture-4-1__conn.log.labeled",
         "line_number": 18,
-        "run_id": "run_20261212T001302Z_39ae42d9",
-        "ingested_at": "2026-12-12T00:13:02.448026+00:00",
+        "run_id": "run_20261213T143006Z_bfb27f7f",
+        "ingested_at": "2026-12-13T14:30:06.545463+00:00",
         "parser_version": "1.0.0"
       }
     },
@@ -1459,8 +1459,8 @@
         "scenario": "CTU-Honeypot-Capture-4-1",
         "source_file": "CTU-Honeypot-Capture-4-1__conn.log.labeled",
         "line_number": 20,
-        "run_id": "run_20261212T001302Z_39ae42d9",
-        "ingested_at": "2026-12-12T00:13:02.448026+00:00",
+        "run_id": "run_20261213T143006Z_bfb27f7f",
+        "ingested_at": "2026-12-13T14:30:06.545463+00:00",
         "parser_version": "1.0.0"
       }
     },
@@ -1501,8 +1501,8 @@
         "scenario": "CTU-Honeypot-Capture-4-1",
         "source_file": "CTU-Honeypot-Capture-4-1__conn.log.labeled",
         "line_number": 19,
-        "run_id": "run_20261212T001302Z_39ae42d9",
-        "ingested_at": "2026-12-12T00:13:02.448026+00:00",
+        "run_id": "run_20261213T143006Z_bfb27f7f",
+        "ingested_at": "2026-12-13T14:30:06.545463+00:00",
         "parser_version": "1.0.0"
       }
     },
@@ -1543,8 +1543,8 @@
         "scenario": "CTU-Honeypot-Capture-4-1",
         "source_file": "CTU-Honeypot-Capture-4-1__conn.log.labeled",
         "line_number": 21,
-        "run_id": "run_20261212T001302Z_39ae42d9",
-        "ingested_at": "2026-12-12T00:13:02.448026+00:00",
+        "run_id": "run_20261213T143006Z_bfb27f7f",
+        "ingested_at": "2026-12-13T14:30:06.545463+00:00",
         "parser_version": "1.0.0"
       }
     },
@@ -1585,8 +1585,8 @@
         "scenario": "CTU-Honeypot-Capture-4-1",
         "source_file": "CTU-Honeypot-Capture-4-1__conn.log.labeled",
         "line_number": 22,
-        "run_id": "run_20261212T001302Z_39ae42d9",
-        "ingested_at": "2026-12-12T00:13:02.448026+00:00",
+        "run_id": "run_20261213T143006Z_bfb27f7f",
+        "ingested_at": "2026-12-13T14:30:06.545463+00:00",
         "parser_version": "1.0.0"
       }
     },
@@ -1627,8 +1627,8 @@
         "scenario": "CTU-Honeypot-Capture-4-1",
         "source_file": "CTU-Honeypot-Capture-4-1__conn.log.labeled",
         "line_number": 23,
-        "run_id": "run_20261212T001302Z_39ae42d9",
-        "ingested_at": "2026-12-12T00:13:02.448026+00:00",
+        "run_id": "run_20261213T143006Z_bfb27f7f",
+        "ingested_at": "2026-12-13T14:30:06.545463+00:00",
         "parser_version": "1.0.0"
       }
     },
@@ -1669,8 +1669,8 @@
         "scenario": "CTU-Honeypot-Capture-4-1",
         "source_file": "CTU-Honeypot-Capture-4-1__conn.log.labeled",
         "line_number": 24,
-        "run_id": "run_20261212T001302Z_39ae42d9",
-        "ingested_at": "2026-12-12T00:13:02.448026+00:00",
+        "run_id": "run_20261213T143006Z_bfb27f7f",
+        "ingested_at": "2026-12-13T14:30:06.545463+00:00",
         "parser_version": "1.0.0"
       }
     },
@@ -1711,8 +1711,8 @@
         "scenario": "CTU-Honeypot-Capture-4-1",
         "source_file": "CTU-Honeypot-Capture-4-1__conn.log.labeled",
         "line_number": 30,
-        "run_id": "run_20261212T001302Z_39ae42d9",
-        "ingested_at": "2026-12-12T00:13:02.448026+00:00",
+        "run_id": "run_20261213T143006Z_bfb27f7f",
+        "ingested_at": "2026-12-13T14:30:06.545463+00:00",
         "parser_version": "1.0.0"
       }
     },
@@ -1753,8 +1753,8 @@
         "scenario": "CTU-Honeypot-Capture-4-1",
         "source_file": "CTU-Honeypot-Capture-4-1__conn.log.labeled",
         "line_number": 27,
-        "run_id": "run_20261212T001302Z_39ae42d9",
-        "ingested_at": "2026-12-12T00:13:02.448026+00:00",
+        "run_id": "run_20261213T143006Z_bfb27f7f",
+        "ingested_at": "2026-12-13T14:30:06.545463+00:00",
         "parser_version": "1.0.0"
       }
     },
@@ -1795,8 +1795,8 @@
         "scenario": "CTU-Honeypot-Capture-4-1",
         "source_file": "CTU-Honeypot-Capture-4-1__conn.log.labeled",
         "line_number": 26,
-        "run_id": "run_20261212T001302Z_39ae42d9",
-        "ingested_at": "2026-12-12T00:13:02.448026+00:00",
+        "run_id": "run_20261213T143006Z_bfb27f7f",
+        "ingested_at": "2026-12-13T14:30:06.545463+00:00",
         "parser_version": "1.0.0"
       }
     },
@@ -1837,8 +1837,8 @@
         "scenario": "CTU-Honeypot-Capture-4-1",
         "source_file": "CTU-Honeypot-Capture-4-1__conn.log.labeled",
         "line_number": 28,
-        "run_id": "run_20261212T001302Z_39ae42d9",
-        "ingested_at": "2026-12-12T00:13:02.448026+00:00",
+        "run_id": "run_20261213T143006Z_bfb27f7f",
+        "ingested_at": "2026-12-13T14:30:06.545463+00:00",
         "parser_version": "1.0.0"
       }
     },
@@ -1879,8 +1879,8 @@
         "scenario": "CTU-Honeypot-Capture-4-1",
         "source_file": "CTU-Honeypot-Capture-4-1__conn.log.labeled",
         "line_number": 29,
-        "run_id": "run_20261212T001302Z_39ae42d9",
-        "ingested_at": "2026-12-12T00:13:02.448026+00:00",
+        "run_id": "run_20261213T143006Z_bfb27f7f",
+        "ingested_at": "2026-12-13T14:30:06.545463+00:00",
         "parser_version": "1.0.0"
       }
     },
@@ -1921,8 +1921,8 @@
         "scenario": "CTU-Honeypot-Capture-4-1",
         "source_file": "CTU-Honeypot-Capture-4-1__conn.log.labeled",
         "line_number": 31,
-        "run_id": "run_20261212T001302Z_39ae42d9",
-        "ingested_at": "2026-12-12T00:13:02.448026+00:00",
+        "run_id": "run_20261213T143006Z_bfb27f7f",
+        "ingested_at": "2026-12-13T14:30:06.545463+00:00",
         "parser_version": "1.0.0"
       }
     },
@@ -1963,8 +1963,8 @@
         "scenario": "CTU-Honeypot-Capture-4-1",
         "source_file": "CTU-Honeypot-Capture-4-1__conn.log.labeled",
         "line_number": 40,
-        "run_id": "run_20261212T001302Z_39ae42d9",
-        "ingested_at": "2026-12-12T00:13:02.448026+00:00",
+        "run_id": "run_20261213T143006Z_bfb27f7f",
+        "ingested_at": "2026-12-13T14:30:06.545463+00:00",
         "parser_version": "1.0.0"
       }
     },
@@ -2005,8 +2005,8 @@
         "scenario": "CTU-Honeypot-Capture-4-1",
         "source_file": "CTU-Honeypot-Capture-4-1__conn.log.labeled",
         "line_number": 42,
-        "run_id": "run_20261212T001302Z_39ae42d9",
-        "ingested_at": "2026-12-12T00:13:02.448026+00:00",
+        "run_id": "run_20261213T143006Z_bfb27f7f",
+        "ingested_at": "2026-12-13T14:30:06.545463+00:00",
         "parser_version": "1.0.0"
       }
     },
@@ -2047,8 +2047,8 @@
         "scenario": "CTU-Honeypot-Capture-4-1",
         "source_file": "CTU-Honeypot-Capture-4-1__conn.log.labeled",
         "line_number": 34,
-        "run_id": "run_20261212T001302Z_39ae42d9",
-        "ingested_at": "2026-12-12T00:13:02.448026+00:00",
+        "run_id": "run_20261213T143006Z_bfb27f7f",
+        "ingested_at": "2026-12-13T14:30:06.545463+00:00",
         "parser_version": "1.0.0"
       }
     },
@@ -2089,8 +2089,8 @@
         "scenario": "CTU-Honeypot-Capture-4-1",
         "source_file": "CTU-Honeypot-Capture-4-1__conn.log.labeled",
         "line_number": 35,
-        "run_id": "run_20261212T001302Z_39ae42d9",
-        "ingested_at": "2026-12-12T00:13:02.448026+00:00",
+        "run_id": "run_20261213T143006Z_bfb27f7f",
+        "ingested_at": "2026-12-13T14:30:06.545463+00:00",
         "parser_version": "1.0.0"
       }
     },
@@ -2131,8 +2131,8 @@
         "scenario": "CTU-Honeypot-Capture-4-1",
         "source_file": "CTU-Honeypot-Capture-4-1__conn.log.labeled",
         "line_number": 32,
-        "run_id": "run_20261212T001302Z_39ae42d9",
-        "ingested_at": "2026-12-12T00:13:02.448026+00:00",
+        "run_id": "run_20261213T143006Z_bfb27f7f",
+        "ingested_at": "2026-12-13T14:30:06.545463+00:00",
         "parser_version": "1.0.0"
       }
     },
@@ -2173,8 +2173,8 @@
         "scenario": "CTU-Honeypot-Capture-4-1",
         "source_file": "CTU-Honeypot-Capture-4-1__conn.log.labeled",
         "line_number": 36,
-        "run_id": "run_20261212T001302Z_39ae42d9",
-        "ingested_at": "2026-12-12T00:13:02.448026+00:00",
+        "run_id": "run_20261213T143006Z_bfb27f7f",
+        "ingested_at": "2026-12-13T14:30:06.545463+00:00",
         "parser_version": "1.0.0"
       }
     },
@@ -2215,8 +2215,8 @@
         "scenario": "CTU-Honeypot-Capture-4-1",
         "source_file": "CTU-Honeypot-Capture-4-1__conn.log.labeled",
         "line_number": 37,
-        "run_id": "run_20261212T001302Z_39ae42d9",
-        "ingested_at": "2026-12-12T00:13:02.448026+00:00",
+        "run_id": "run_20261213T143006Z_bfb27f7f",
+        "ingested_at": "2026-12-13T14:30:06.545463+00:00",
         "parser_version": "1.0.0"
       }
     },
@@ -2257,8 +2257,8 @@
         "scenario": "CTU-Honeypot-Capture-4-1",
         "source_file": "CTU-Honeypot-Capture-4-1__conn.log.labeled",
         "line_number": 33,
-        "run_id": "run_20261212T001302Z_39ae42d9",
-        "ingested_at": "2026-12-12T00:13:02.448026+00:00",
+        "run_id": "run_20261213T143006Z_bfb27f7f",
+        "ingested_at": "2026-12-13T14:30:06.545463+00:00",
         "parser_version": "1.0.0"
       }
     },
@@ -2299,8 +2299,8 @@
         "scenario": "CTU-Honeypot-Capture-4-1",
         "source_file": "CTU-Honeypot-Capture-4-1__conn.log.labeled",
         "line_number": 39,
-        "run_id": "run_20261212T001302Z_39ae42d9",
-        "ingested_at": "2026-12-12T00:13:02.448026+00:00",
+        "run_id": "run_20261213T143006Z_bfb27f7f",
+        "ingested_at": "2026-12-13T14:30:06.545463+00:00",
         "parser_version": "1.0.0"
       }
     },
@@ -2341,8 +2341,8 @@
         "scenario": "CTU-Honeypot-Capture-4-1",
         "source_file": "CTU-Honeypot-Capture-4-1__conn.log.labeled",
         "line_number": 38,
-        "run_id": "run_20261212T001302Z_39ae42d9",
-        "ingested_at": "2026-12-12T00:13:02.448026+00:00",
+        "run_id": "run_20261213T143006Z_bfb27f7f",
+        "ingested_at": "2026-12-13T14:30:06.545463+00:00",
         "parser_version": "1.0.0"
       }
     },
@@ -2383,8 +2383,8 @@
         "scenario": "CTU-Honeypot-Capture-4-1",
         "source_file": "CTU-Honeypot-Capture-4-1__conn.log.labeled",
         "line_number": 41,
-        "run_id": "run_20261212T001302Z_39ae42d9",
-        "ingested_at": "2026-12-12T00:13:02.448026+00:00",
+        "run_id": "run_20261213T143006Z_bfb27f7f",
+        "ingested_at": "2026-12-13T14:30:06.545463+00:00",
         "parser_version": "1.0.0"
       }
     },
@@ -2425,8 +2425,8 @@
         "scenario": "CTU-Honeypot-Capture-4-1",
         "source_file": "CTU-Honeypot-Capture-4-1__conn.log.labeled",
         "line_number": 46,
-        "run_id": "run_20261212T001302Z_39ae42d9",
-        "ingested_at": "2026-12-12T00:13:02.448026+00:00",
+        "run_id": "run_20261213T143006Z_bfb27f7f",
+        "ingested_at": "2026-12-13T14:30:06.545463+00:00",
         "parser_version": "1.0.0"
       }
     },
@@ -2467,8 +2467,8 @@
         "scenario": "CTU-Honeypot-Capture-4-1",
         "source_file": "CTU-Honeypot-Capture-4-1__conn.log.labeled",
         "line_number": 43,
-        "run_id": "run_20261212T001302Z_39ae42d9",
-        "ingested_at": "2026-12-12T00:13:02.448026+00:00",
+        "run_id": "run_20261213T143006Z_bfb27f7f",
+        "ingested_at": "2026-12-13T14:30:06.545463+00:00",
         "parser_version": "1.0.0"
       }
     },
@@ -2509,8 +2509,8 @@
         "scenario": "CTU-Honeypot-Capture-4-1",
         "source_file": "CTU-Honeypot-Capture-4-1__conn.log.labeled",
         "line_number": 45,
-        "run_id": "run_20261212T001302Z_39ae42d9",
-        "ingested_at": "2026-12-12T00:13:02.448026+00:00",
+        "run_id": "run_20261213T143006Z_bfb27f7f",
+        "ingested_at": "2026-12-13T14:30:06.545463+00:00",
         "parser_version": "1.0.0"
       }
     },
@@ -2551,8 +2551,8 @@
         "scenario": "CTU-Honeypot-Capture-4-1",
         "source_file": "CTU-Honeypot-Capture-4-1__conn.log.labeled",
         "line_number": 44,
-        "run_id": "run_20261212T001302Z_39ae42d9",
-        "ingested_at": "2026-12-12T00:13:02.448026+00:00",
+        "run_id": "run_20261213T143006Z_bfb27f7f",
+        "ingested_at": "2026-12-13T14:30:06.545463+00:00",
         "parser_version": "1.0.0"
       }
     },
@@ -2593,8 +2593,8 @@
         "scenario": "CTU-Honeypot-Capture-4-1",
         "source_file": "CTU-Honeypot-Capture-4-1__conn.log.labeled",
         "line_number": 54,
-        "run_id": "run_20261212T001302Z_39ae42d9",
-        "ingested_at": "2026-12-12T00:13:02.448026+00:00",
+        "run_id": "run_20261213T143006Z_bfb27f7f",
+        "ingested_at": "2026-12-13T14:30:06.545463+00:00",
         "parser_version": "1.0.0"
       }
     },
@@ -2635,8 +2635,8 @@
         "scenario": "CTU-Honeypot-Capture-4-1",
         "source_file": "CTU-Honeypot-Capture-4-1__conn.log.labeled",
         "line_number": 48,
-        "run_id": "run_20261212T001302Z_39ae42d9",
-        "ingested_at": "2026-12-12T00:13:02.448026+00:00",
+        "run_id": "run_20261213T143006Z_bfb27f7f",
+        "ingested_at": "2026-12-13T14:30:06.545463+00:00",
         "parser_version": "1.0.0"
       }
     },
@@ -2677,8 +2677,8 @@
         "scenario": "CTU-Honeypot-Capture-4-1",
         "source_file": "CTU-Honeypot-Capture-4-1__conn.log.labeled",
         "line_number": 47,
-        "run_id": "run_20261212T001302Z_39ae42d9",
-        "ingested_at": "2026-12-12T00:13:02.448026+00:00",
+        "run_id": "run_20261213T143006Z_bfb27f7f",
+        "ingested_at": "2026-12-13T14:30:06.545463+00:00",
         "parser_version": "1.0.0"
       }
     },
@@ -2719,8 +2719,8 @@
         "scenario": "CTU-Honeypot-Capture-4-1",
         "source_file": "CTU-Honeypot-Capture-4-1__conn.log.labeled",
         "line_number": 49,
-        "run_id": "run_20261212T001302Z_39ae42d9",
-        "ingested_at": "2026-12-12T00:13:02.448026+00:00",
+        "run_id": "run_20261213T143006Z_bfb27f7f",
+        "ingested_at": "2026-12-13T14:30:06.545463+00:00",
         "parser_version": "1.0.0"
       }
     },
@@ -2761,8 +2761,8 @@
         "scenario": "CTU-Honeypot-Capture-4-1",
         "source_file": "CTU-Honeypot-Capture-4-1__conn.log.labeled",
         "line_number": 50,
-        "run_id": "run_20261212T001302Z_39ae42d9",
-        "ingested_at": "2026-12-12T00:13:02.448026+00:00",
+        "run_id": "run_20261213T143006Z_bfb27f7f",
+        "ingested_at": "2026-12-13T14:30:06.545463+00:00",
         "parser_version": "1.0.0"
       }
     },
@@ -2803,8 +2803,8 @@
         "scenario": "CTU-Honeypot-Capture-4-1",
         "source_file": "CTU-Honeypot-Capture-4-1__conn.log.labeled",
         "line_number": 51,
-        "run_id": "run_20261212T001302Z_39ae42d9",
-        "ingested_at": "2026-12-12T00:13:02.448026+00:00",
+        "run_id": "run_20261213T143006Z_bfb27f7f",
+        "ingested_at": "2026-12-13T14:30:06.545463+00:00",
         "parser_version": "1.0.0"
       }
     },
@@ -2845,8 +2845,8 @@
         "scenario": "CTU-Honeypot-Capture-4-1",
         "source_file": "CTU-Honeypot-Capture-4-1__conn.log.labeled",
         "line_number": 53,
-        "run_id": "run_20261212T001302Z_39ae42d9",
-        "ingested_at": "2026-12-12T00:13:02.448026+00:00",
+        "run_id": "run_20261213T143006Z_bfb27f7f",
+        "ingested_at": "2026-12-13T14:30:06.545463+00:00",
         "parser_version": "1.0.0"
       }
     },
@@ -2887,8 +2887,8 @@
         "scenario": "CTU-Honeypot-Capture-4-1",
         "source_file": "CTU-Honeypot-Capture-4-1__conn.log.labeled",
         "line_number": 52,
-        "run_id": "run_20261212T001302Z_39ae42d9",
-        "ingested_at": "2026-12-12T00:13:02.448026+00:00",
+        "run_id": "run_20261213T143006Z_bfb27f7f",
+        "ingested_at": "2026-12-13T14:30:06.545463+00:00",
         "parser_version": "1.0.0"
       }
     },
@@ -2929,8 +2929,8 @@
         "scenario": "CTU-Honeypot-Capture-4-1",
         "source_file": "CTU-Honeypot-Capture-4-1__conn.log.labeled",
         "line_number": 55,
-        "run_id": "run_20261212T001302Z_39ae42d9",
-        "ingested_at": "2026-12-12T00:13:02.448026+00:00",
+        "run_id": "run_20261213T143006Z_bfb27f7f",
+        "ingested_at": "2026-12-13T14:30:06.545463+00:00",
         "parser_version": "1.0.0"
       }
     },
@@ -2971,8 +2971,8 @@
         "scenario": "CTU-Honeypot-Capture-4-1",
         "source_file": "CTU-Honeypot-Capture-4-1__conn.log.labeled",
         "line_number": 56,
-        "run_id": "run_20261212T001302Z_39ae42d9",
-        "ingested_at": "2026-12-12T00:13:02.448026+00:00",
+        "run_id": "run_20261213T143006Z_bfb27f7f",
+        "ingested_at": "2026-12-13T14:30:06.545463+00:00",
         "parser_version": "1.0.0"
       }
     },
@@ -3013,8 +3013,8 @@
         "scenario": "CTU-Honeypot-Capture-4-1",
         "source_file": "CTU-Honeypot-Capture-4-1__conn.log.labeled",
         "line_number": 57,
-        "run_id": "run_20261212T001302Z_39ae42d9",
-        "ingested_at": "2026-12-12T00:13:02.448026+00:00",
+        "run_id": "run_20261213T143006Z_bfb27f7f",
+        "ingested_at": "2026-12-13T14:30:06.545463+00:00",
         "parser_version": "1.0.0"
       }
     },
@@ -3055,8 +3055,8 @@
         "scenario": "CTU-Honeypot-Capture-4-1",
         "source_file": "CTU-Honeypot-Capture-4-1__conn.log.labeled",
         "line_number": 71,
-        "run_id": "run_20261212T001302Z_39ae42d9",
-        "ingested_at": "2026-12-12T00:13:02.448026+00:00",
+        "run_id": "run_20261213T143006Z_bfb27f7f",
+        "ingested_at": "2026-12-13T14:30:06.545463+00:00",
         "parser_version": "1.0.0"
       }
     }

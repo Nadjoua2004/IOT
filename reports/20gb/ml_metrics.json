@@ -1,0 +1,156 @@
+{
+  "dataset_size": "20gb_large_tier",
+  "random_seed": 42,
+  "generated_at": "2026-12-13T14:59:07.826076+00:00",
+  "split": {
+    "strategy": "Fixed leave-5-scenarios-out",
+    "train_rows": 312981,
+    "test_rows": 40130,
+    "train_scenarios": [
+      "CTU-Honeypot-Capture-4-1",
+      "CTU-Honeypot-Capture-5-1",
+      "CTU-IoT-Malware-Capture-17-1",
+      "CTU-IoT-Malware-Capture-20-1",
+      "CTU-IoT-Malware-Capture-21-1",
+      "CTU-IoT-Malware-Capture-33-1",
+      "CTU-IoT-Malware-Capture-35-1",
+      "CTU-IoT-Malware-Capture-36-1",
+      "CTU-IoT-Malware-Capture-39-1",
+      "CTU-IoT-Malware-Capture-42-1",
+      "CTU-IoT-Malware-Capture-43-1",
+      "CTU-IoT-Malware-Capture-44-1",
+      "CTU-IoT-Malware-Capture-48-1",
+      "CTU-IoT-Malware-Capture-49-1",
+      "CTU-IoT-Malware-Capture-52-1",
+      "CTU-IoT-Malware-Capture-60-1",
+      "CTU-IoT-Malware-Capture-7-1",
+      "CTU-IoT-Malware-Capture-9-1"
+    ],
+    "test_scenarios": [
+      "CTU-Honeypot-Capture-7-1",
+      "CTU-IoT-Malware-Capture-1-1",
+      "CTU-IoT-Malware-Capture-3-1",
+      "CTU-IoT-Malware-Capture-34-1",
+      "CTU-IoT-Malware-Capture-8-1"
+    ]
+  },
+  "binary_models": [
+    {
+      "model": "LightGBM",
+      "precision_malicious": 0.8032,
+      "recall_malicious": 0.0633,
+      "f1_macro": 0.2456,
+      "f1_benign": 0.3738,
+      "f1_malicious": 0.1174,
+      "pr_auc": 0.8557,
+      "roc_auc": 0.6804,
+      "confusion_matrix": [
+        [
+          8776,
+          479
+        ],
+        [
+          28920,
+          1955
+        ]
+      ],
+      "train_seconds": 317.1812,
+      "inference_flows_per_sec": 188581.98,
+      "model_size_kb": 285.9
+    }
+  ],
+  "multiclass_summary": {
+    "classes": [
+      "Attack",
+      "Benign",
+      "C&C",
+      "C&C-HeartBeat",
+      "DDoS",
+      "Okiru",
+      "PartOfAHorizontalPortScan",
+      "other"
+    ],
+    "train_classes_present": [
+      "Attack",
+      "Benign",
+      "C&C",
+      "C&C-HeartBeat",
+      "DDoS",
+      "Okiru",
+      "PartOfAHorizontalPortScan",
+      "other"
+    ],
+    "test_classes_present": [
+      "Attack",
+      "Benign",
+      "C&C",
+      "DDoS",
+      "PartOfAHorizontalPortScan"
+    ],
+    "lightgbm_macro_f1": 0.1495
+  },
+  "feature_importances": {
+    "LightGBM": [
+      {
+        "feature": "num__src_port",
+        "importance": 0.192389
+      },
+      {
+        "feature": "num__dst_port",
+        "importance": 0.162368
+      },
+      {
+        "feature": "num__duration",
+        "importance": 0.116279
+      },
+      {
+        "feature": "num__orig_ip_bytes",
+        "importance": 0.099789
+      },
+      {
+        "feature": "num__orig_bytes",
+        "importance": 0.066808
+      },
+      {
+        "feature": "num__pkts_ratio",
+        "importance": 0.057082
+      },
+      {
+        "feature": "num__orig_pkts",
+        "importance": 0.052008
+      },
+      {
+        "feature": "num__resp_pkts",
+        "importance": 0.041015
+      },
+      {
+        "feature": "cat__proto_tcp",
+        "importance": 0.03129
+      },
+      {
+        "feature": "num__scan_like_flag",
+        "importance": 0.029175
+      },
+      {
+        "feature": "cat__conn_state_REJ",
+        "importance": 0.02241
+      },
+      {
+        "feature": "num__total_pkts",
+        "importance": 0.02241
+      },
+      {
+        "feature": "num__resp_ip_bytes",
+        "importance": 0.018182
+      },
+      {
+        "feature": "num__total_bytes",
+        "importance": 0.014376
+      },
+      {
+        "feature": "num__bytes_ratio",
+        "importance": 0.013953
+      }
+    ]
+  }
+}

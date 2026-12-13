@@ -4,14 +4,14 @@
   "duplicates_skipped": 0,
   "total_flows_in_db": 1030,
   "rejects_loaded": 0,
-  "load_seconds": 0.2897,
-  "rows_per_second": 3555.47,
+  "load_seconds": 0.1984,
+  "rows_per_second": 5192.58,
   "index_timings": {
-    "idx_ts": 0.0956,
-    "idx_src_ip_ts": 0.0575,
-    "idx_dst_ip_ts": 0.0534,
-    "idx_scenario_label": 0.0486,
-    "idx_dst_port": 0.0838
+    "idx_ts": 0.0464,
+    "idx_src_ip_ts": 0.038,
+    "idx_dst_ip_ts": 0.038,
+    "idx_scenario_label": 0.025,
+    "idx_dst_port": 0.0497
   },
   "data_size_bytes": 763255,
   "storage_size_bytes": 4096,
