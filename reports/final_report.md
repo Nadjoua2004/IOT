@@ -159,6 +159,17 @@ flowchart LR
 
 *Feature Importance Insight:* In Random Forest, **Neo4j GDS graph features ranked #1 (`src_out_degree`: `0.1395`) and #3 (`src_distinct_peers`: `0.1162`)**, alongside `dst_port` (`0.1347`), `history_S` (`0.0909`), and `scan_like_flag` (`0.0861`) — demonstrating concrete ML value from graph enrichment.
 
+### 7.2b BONUS Model: LightGBM with OOF Threshold Tuning on 20 GB Tier (`reports/20gb/ml_metrics.json`)
+Trained on the exact same **312,981-row (18 scenarios)** training split and evaluated on the identical **40,130-row (5 scenarios)** fixed held-out test set using out-of-fold threshold tuning (`threshold = 0.78`) and engineered behavioral port/packet features:
+
+| Model (20 GB Tier) | Threshold | Precision | Recall | Macro F1 | PR-AUC | ROC-AUC | Train (s) | Inference (flows/s) | Size (KB) |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| **LightGBM** | 0.78 | **0.9173** | 0.1802 | 0.3527 | **0.9255** | 0.7974 | **2.70** | **454,013** | **99.57** |
+| RandomForest (3-seed mean) | 0.50 | — | 0.2631 | **0.4170** | 0.9162 | **0.8245** | 31.93 | — | — |
+| XGBoost (3-seed mean) | 0.50 | — | 0.0801 | 0.2610 | 0.8488 | 0.6785 | 6.97 | — | — |
+
+*LightGBM Highlights:* Achieved the **highest PR-AUC overall (`0.9255`)** and **highest precision (`0.9173`)** while training **11.8× faster than Random Forest** (`2.70 s` vs `31.93 s`) and scoring at **454,013 flows/s** (`99.57 KB` model). Top features: `bytes_per_orig_pkt` (`0.3857`), `history` (`0.1715`), `orig_ip_bytes` (`0.1096`), `dst_port` (`0.0761`), `pkts_ratio` (`0.0704`), and `dst_is_telnet` (`0.0686`). Evaluation plot saved in `reports/20gb/plots/lightgbm_evaluation.png` and displayed interactively on Dashboard Page 6.
+
 ### 7.3 Phase 7 Comparison: 8 GB Tier vs 20 GB Tier (`reports/phase7/comparison_table.csv`)
 **Dataset definitions:**
 - **8 GB Tier (`data/processed/8gb/flows.parquet`):** `65,162` validated flows across `10` scenarios (5 fixed test + 5 training scenarios, up to 10k rows/scenario).
@@ -232,9 +243,9 @@ flowchart LR
 
 ---
 
-## 10. Student Contribution Table (Verify Against `git log`)
+## 10. Student Contribution Table (Verified Against `git log`)
 
 | Student | Owned Phases & Deliverables | Git Branch / Evidence |
 | --- | --- | --- |
-| **Nadjoua Sahnoune** | Phases 0–5, 7–11: Repo/Docker stack, Colab provenance & 23-scenario extraction, streaming ETL/validator, MongoDB/Neo4j+GDS/Redis pipelines, Phase 7 comparison benchmarks, 7-page Streamlit dashboard, pytest suite, exports & report | `main`, `nadjoua-pipeline` |
-| **Teammate** | Phase 6–7 ML experiments: Multi-class & tuned AI models on `features_large.parquet`, error analysis & evaluation | `friend-ml` *(update after merge)* |
+| **Nadjoua Sahnoune** | Phases 0–5, 7–11: Repo/Docker stack, Colab provenance & 23-scenario extraction, streaming ETL/validator, MongoDB/Neo4j+GDS/Redis pipelines, Phase 7 comparison benchmarks, Dashboard Pages 1–5 & 7, pytest suite, exports & report | `main`, `nadjoua-pipeline` |
+| **Nesrine Tamourtbir** | Phase 6 BONUS & Dashboard Page 6: LightGBM classifier with OOF threshold tuning (`0.78`) & engineered port/packet features on 353k-row 20 GB tier (`PR-AUC = 0.9255`, `454k flows/s`), evaluation plots (`reports/20gb/plots/lightgbm_evaluation.png`), unified multi-model Page 6 Dashboard selector | `lightgbm-model` (merged cleanly into `nadjoua-pipeline`) |

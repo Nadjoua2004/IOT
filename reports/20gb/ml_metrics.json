@@ -1,0 +1,129 @@
+{
+  "dataset_size": "20gb_large_tier",
+  "random_seed": 42,
+  "generated_at": "2026-12-13T23:35:42.808933+00:00",
+  "split": {
+    "strategy": "Fixed leave-5-scenarios-out (OOF threshold=0.78)",
+    "train_rows": 312981,
+    "test_rows": 40130,
+    "train_scenarios": [
+      "CTU-Honeypot-Capture-4-1",
+      "CTU-Honeypot-Capture-5-1",
+      "CTU-IoT-Malware-Capture-17-1",
+      "CTU-IoT-Malware-Capture-20-1",
+      "CTU-IoT-Malware-Capture-21-1",
+      "CTU-IoT-Malware-Capture-33-1",
+      "CTU-IoT-Malware-Capture-35-1",
+      "CTU-IoT-Malware-Capture-36-1",
+      "CTU-IoT-Malware-Capture-39-1",
+      "CTU-IoT-Malware-Capture-42-1",
+      "CTU-IoT-Malware-Capture-43-1",
+      "CTU-IoT-Malware-Capture-44-1",
+      "CTU-IoT-Malware-Capture-48-1",
+      "CTU-IoT-Malware-Capture-49-1",
+      "CTU-IoT-Malware-Capture-52-1",
+      "CTU-IoT-Malware-Capture-60-1",
+      "CTU-IoT-Malware-Capture-7-1",
+      "CTU-IoT-Malware-Capture-9-1"
+    ],
+    "test_scenarios": [
+      "CTU-Honeypot-Capture-7-1",
+      "CTU-IoT-Malware-Capture-1-1",
+      "CTU-IoT-Malware-Capture-3-1",
+      "CTU-IoT-Malware-Capture-34-1",
+      "CTU-IoT-Malware-Capture-8-1"
+    ]
+  },
+  "binary_models": [
+    {
+      "model": "LightGBM",
+      "precision_malicious": 0.9173,
+      "recall_malicious": 0.1802,
+      "f1_macro": 0.3527,
+      "f1_benign": 0.4041,
+      "f1_malicious": 0.3013,
+      "pr_auc": 0.9255,
+      "roc_auc": 0.7974,
+      "confusion_matrix": [
+        [
+          8753,
+          502
+        ],
+        [
+          25310,
+          5565
+        ]
+      ],
+      "train_seconds": 2.6999,
+      "inference_flows_per_sec": 454013.25,
+      "model_size_kb": 99.57
+    }
+  ],
+  "multiclass_summary": {
+    "lightgbm_macro_f1": 0.0527
+  },
+  "feature_importances": {
+    "LightGBM": [
+      {
+        "feature": "bytes_per_orig_pkt",
+        "importance": 0.385716
+      },
+      {
+        "feature": "history",
+        "importance": 0.171518
+      },
+      {
+        "feature": "orig_ip_bytes",
+        "importance": 0.109637
+      },
+      {
+        "feature": "dst_port",
+        "importance": 0.076088
+      },
+      {
+        "feature": "pkts_ratio",
+        "importance": 0.070355
+      },
+      {
+        "feature": "dst_is_telnet",
+        "importance": 0.068618
+      },
+      {
+        "feature": "duration",
+        "importance": 0.062951
+      },
+      {
+        "feature": "orig_pkts",
+        "importance": 0.029873
+      },
+      {
+        "feature": "total_pkts",
+        "importance": 0.007536
+      },
+      {
+        "feature": "duration_missing",
+        "importance": 0.004038
+      },
+      {
+        "feature": "dst_is_well_known",
+        "importance": 0.003621
+      },
+      {
+        "feature": "scan_like_flag",
+        "importance": 0.003217
+      },
+      {
+        "feature": "dst_is_http",
+        "importance": 0.00167
+      },
+      {
+        "feature": "conn_state",
+        "importance": 0.001606
+      },
+      {
+        "feature": "dst_port_bucket",
+        "importance": 0.001307
+      }
+    ]
+  }
+}
