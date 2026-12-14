@@ -1,0 +1,313 @@
+{
+  "generated_at": "2026-12-13T13:49:57.276317+00:00",
+  "fixed_test_scenarios": [
+    "CTU-Honeypot-Capture-7-1",
+    "CTU-IoT-Malware-Capture-1-1",
+    "CTU-IoT-Malware-Capture-3-1",
+    "CTU-IoT-Malware-Capture-34-1",
+    "CTU-IoT-Malware-Capture-8-1"
+  ],
+  "small_8gb": {
+    "mongo": {
+      "db_name": "iot23_8gb",
+      "rows": 65162,
+      "load_seconds": 7.11,
+      "index_seconds": 1.31,
+      "ingest_rows_per_sec": 9168.2,
+      "data_size_mb": 44.39,
+      "index_size_mb": 4.65,
+      "query_p50_ms": 81.03,
+      "query_p95_ms": 182.07
+    },
+    "neo4j": {
+      "nodes": 25528,
+      "edges": 25764,
+      "load_seconds": 12.17
+    },
+    "redis": {
+      "events_produced": 65162,
+      "elapsed_seconds": 3.37,
+      "throughput_events_per_sec": 19312.9,
+      "memory_human": "8.24M"
+    },
+    "ml": {
+      "train_rows": 25032,
+      "test_rows": 40130,
+      "models": {
+        "RandomForest": {
+          "f1_macro_mean": 0.4023,
+          "f1_macro_std": 0.0002,
+          "minority_recall_mean": 0.242,
+          "minority_recall_std": 0.0,
+          "benign_recall_mean": 0.9398,
+          "pr_auc_mean": 0.7981,
+          "pr_auc_std": 0.0033,
+          "roc_auc_mean": 0.4779,
+          "train_seconds_mean": 0.84
+        },
+        "XGBoost": {
+          "f1_macro_mean": 0.2983,
+          "f1_macro_std": 0.0,
+          "minority_recall_mean": 0.2053,
+          "minority_recall_std": 0.0,
+          "benign_recall_mean": 0.6096,
+          "pr_auc_mean": 0.7611,
+          "pr_auc_std": 0.0,
+          "roc_auc_mean": 0.4967,
+          "train_seconds_mean": 0.69
+        }
+      },
+      "learning_curve": []
+    },
+    "peak_ram_mb": 0.0
+  },
+  "large_20gb": {
+    "mongo": {
+      "db_name": "iot23_20gb",
+      "rows": 353111,
+      "load_seconds": 39.89,
+      "index_seconds": 20.55,
+      "ingest_rows_per_sec": 8852.3,
+      "data_size_mb": 243.86,
+      "index_size_mb": 31.36,
+      "query_p50_ms": 323.67,
+      "query_p95_ms": 728.61
+    },
+    "neo4j": {
+      "nodes": 259477,
+      "edges": 260143,
+      "load_seconds": 106.82
+    },
+    "redis": {
+      "events_produced": 353111,
+      "elapsed_seconds": 31.21,
+      "throughput_events_per_sec": 11315.1,
+      "memory_human": "8.41M"
+    },
+    "ml": {
+      "train_rows": 312981,
+      "test_rows": 40130,
+      "models": {
+        "RandomForest": {
+          "f1_macro_mean": 0.417,
+          "f1_macro_std": 0.0707,
+          "minority_recall_mean": 0.2631,
+          "minority_recall_std": 0.0925,
+          "benign_recall_mean": 0.9435,
+          "pr_auc_mean": 0.9162,
+          "pr_auc_std": 0.0021,
+          "roc_auc_mean": 0.8245,
+          "train_seconds_mean": 31.93
+        },
+        "XGBoost": {
+          "f1_macro_mean": 0.261,
+          "f1_macro_std": 0.0,
+          "minority_recall_mean": 0.0801,
+          "minority_recall_std": 0.0,
+          "benign_recall_mean": 0.942,
+          "pr_auc_mean": 0.8488,
+          "pr_auc_std": 0.0,
+          "roc_auc_mean": 0.6785,
+          "train_seconds_mean": 6.97
+        }
+      },
+      "learning_curve": [
+        {
+          "fraction_pct": 10,
+          "train_rows": 31298,
+          "model": "RandomForest",
+          "f1_macro_mean": 0.3698,
+          "f1_macro_std": 0.0101,
+          "minority_recall_mean": 0.1997,
+          "minority_recall_std": 0.0123,
+          "pr_auc_mean": 0.856,
+          "pr_auc_std": 0.0094,
+          "train_seconds_mean": 1.22
+        },
+        {
+          "fraction_pct": 10,
+          "train_rows": 31298,
+          "model": "XGBoost",
+          "f1_macro_mean": 0.3533,
+          "f1_macro_std": 0.0016,
+          "minority_recall_mean": 0.1808,
+          "minority_recall_std": 0.0023,
+          "pr_auc_mean": 0.8329,
+          "pr_auc_std": 0.0163,
+          "train_seconds_mean": 0.49
+        },
+        {
+          "fraction_pct": 25,
+          "train_rows": 78245,
+          "model": "RandomForest",
+          "f1_macro_mean": 0.3812,
+          "f1_macro_std": 0.0101,
+          "minority_recall_mean": 0.2156,
+          "minority_recall_std": 0.0123,
+          "pr_auc_mean": 0.8675,
+          "pr_auc_std": 0.0182,
+          "train_seconds_mean": 3.92
+        },
+        {
+          "fraction_pct": 25,
+          "train_rows": 78245,
+          "model": "XGBoost",
+          "f1_macro_mean": 0.2846,
+          "f1_macro_std": 0.0486,
+          "minority_recall_mean": 0.1057,
+          "minority_recall_std": 0.0528,
+          "pr_auc_mean": 0.8497,
+          "pr_auc_std": 0.0104,
+          "train_seconds_mean": 1.45
+        },
+        {
+          "fraction_pct": 50,
+          "train_rows": 156490,
+          "model": "RandomForest",
+          "f1_macro_mean": 0.3782,
+          "f1_macro_std": 0.0043,
+          "minority_recall_mean": 0.2119,
+          "minority_recall_std": 0.0053,
+          "pr_auc_mean": 0.8775,
+          "pr_auc_std": 0.0184,
+          "train_seconds_mean": 9.15
+        },
+        {
+          "fraction_pct": 50,
+          "train_rows": 156490,
+          "model": "XGBoost",
+          "f1_macro_mean": 0.327,
+          "f1_macro_std": 0.0509,
+          "minority_recall_mean": 0.1534,
+          "minority_recall_std": 0.0563,
+          "pr_auc_mean": 0.8981,
+          "pr_auc_std": 0.0146,
+          "train_seconds_mean": 2.85
+        },
+        {
+          "fraction_pct": 75,
+          "train_rows": 234736,
+          "model": "RandomForest",
+          "f1_macro_mean": 0.4486,
+          "f1_macro_std": 0.0606,
+          "minority_recall_mean": 0.3038,
+          "minority_recall_std": 0.0799,
+          "pr_auc_mean": 0.8941,
+          "pr_auc_std": 0.0231,
+          "train_seconds_mean": 16.31
+        },
+        {
+          "fraction_pct": 75,
+          "train_rows": 234736,
+          "model": "XGBoost",
+          "f1_macro_mean": 0.2699,
+          "f1_macro_std": 0.0145,
+          "minority_recall_mean": 0.0895,
+          "minority_recall_std": 0.0153,
+          "pr_auc_mean": 0.9008,
+          "pr_auc_std": 0.0147,
+          "train_seconds_mean": 5.35
+        },
+        {
+          "fraction_pct": 100,
+          "train_rows": 312981,
+          "model": "RandomForest",
+          "f1_macro_mean": 0.4207,
+          "f1_macro_std": 0.0333,
+          "minority_recall_mean": 0.2648,
+          "minority_recall_std": 0.0422,
+          "pr_auc_mean": 0.9177,
+          "pr_auc_std": 0.0008,
+          "train_seconds_mean": 24.29
+        },
+        {
+          "fraction_pct": 100,
+          "train_rows": 312981,
+          "model": "XGBoost",
+          "f1_macro_mean": 0.2605,
+          "f1_macro_std": 0.0008,
+          "minority_recall_mean": 0.0795,
+          "minority_recall_std": 0.0009,
+          "pr_auc_mean": 0.8431,
+          "pr_auc_std": 0.009,
+          "train_seconds_mean": 8.28
+        }
+      ]
+    },
+    "peak_ram_mb": 0.0
+  },
+  "table": [
+    {
+      "Metric": "Rows (flows)",
+      "8 GB Tier (10 scenarios)": "65,162",
+      "20 GB Tier (All 23 scenarios)": "353,111",
+      "Gain / cost": "5.42x"
+    },
+    {
+      "Metric": "Scenarios / detailed labels covered",
+      "8 GB Tier (10 scenarios)": "10 / 9",
+      "20 GB Tier (All 23 scenarios)": "23 / 12",
+      "Gain / cost": "+13 scenarios, +3 rare labels"
+    },
+    {
+      "Metric": "MongoDB load + index time",
+      "8 GB Tier (10 scenarios)": "7.11s + 1.31s",
+      "20 GB Tier (All 23 scenarios)": "39.89s + 20.55s",
+      "Gain / cost": "7.18x"
+    },
+    {
+      "Metric": "MongoDB data + index size",
+      "8 GB Tier (10 scenarios)": "44.39 MB + 4.65 MB",
+      "20 GB Tier (All 23 scenarios)": "243.86 MB + 31.36 MB",
+      "Gain / cost": "5.61x"
+    },
+    {
+      "Metric": "Query latency p50 / p95",
+      "8 GB Tier (10 scenarios)": "81.03 ms / 182.07 ms",
+      "20 GB Tier (All 23 scenarios)": "323.67 ms / 728.61 ms",
+      "Gain / cost": "p50 3.99x"
+    },
+    {
+      "Metric": "Neo4j nodes / edges",
+      "8 GB Tier (10 scenarios)": "25,528 / 25,764",
+      "20 GB Tier (All 23 scenarios)": "259,477 / 260,143",
+      "Gain / cost": "edges 10.10x"
+    },
+    {
+      "Metric": "Graph load time",
+      "8 GB Tier (10 scenarios)": "12.17 s",
+      "20 GB Tier (All 23 scenarios)": "106.82 s",
+      "Gain / cost": "8.78x"
+    },
+    {
+      "Metric": "Redis replay throughput (events/s)",
+      "8 GB Tier (10 scenarios)": "19,313",
+      "20 GB Tier (All 23 scenarios)": "11,315",
+      "Gain / cost": "0.59x"
+    },
+    {
+      "Metric": "Peak RAM (local benchmark / Colab ETL)",
+      "8 GB Tier (10 scenarios)": "0.0 MB (Colab: 298.1 MB)",
+      "20 GB Tier (All 23 scenarios)": "0.0 MB (Colab: 298.1 MB)",
+      "Gain / cost": "flat"
+    },
+    {
+      "Metric": "RF: macro F1 / malicious recall (3 seeds)",
+      "8 GB Tier (10 scenarios)": "0.4023\u00b10.0002 / 0.2420",
+      "20 GB Tier (All 23 scenarios)": "0.4170\u00b10.0707 / 0.2631",
+      "Gain / cost": "F1 +0.0147"
+    },
+    {
+      "Metric": "XGBoost: macro F1 / malicious recall (3 seeds)",
+      "8 GB Tier (10 scenarios)": "0.2983\u00b10.0000 / 0.2053",
+      "20 GB Tier (All 23 scenarios)": "0.2610\u00b10.0000 / 0.0801",
+      "Gain / cost": "F1 -0.0373"
+    },
+    {
+      "Metric": "Training time (RF / XGBoost)",
+      "8 GB Tier (10 scenarios)": "0.84s / 0.69s",
+      "20 GB Tier (All 23 scenarios)": "31.93s / 6.97s",
+      "Gain / cost": "RF 38.01x, XGB 10.10x"
+    }
+  ]
+}

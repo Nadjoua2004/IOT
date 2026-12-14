@@ -194,14 +194,31 @@ elif page.startswith("3."):
     else:
         grp_bin = df_filtered.groupby(["scenario_id", "label_binary"]).size().reset_index(name="flows")
         st.plotly_chart(
-            px.bar(grp_bin, x="scenario_id", y="flows", color="label_binary", barmode="group", title="Benign vs Malicious per Scenario"),
+            px.bar(grp_bin, x="scenario_id", y="flows", color="label_binary", barmode="group", title="Benign vs Malicious per Scenario (Active Dataset)"),
             use_container_width=True,
         )
         grp_det = df_filtered.groupby(["scenario_id", "label_detailed"]).size().reset_index(name="flows")
         st.plotly_chart(
-            px.bar(grp_det, x="scenario_id", y="flows", color="label_detailed", title="Detailed Attack Labels per Scenario"),
+            px.bar(grp_det, x="scenario_id", y="flows", color="label_detailed", title="Detailed Attack Labels per Scenario (Active Dataset)"),
             use_container_width=True,
         )
+
+    p7_ext = load_json_if_exists(config.PROJECT_ROOT / "docs" / "phase7_extraction_summary.json")
+    if p7_ext:
+        st.subheader("Full 23-Scenario Data Richness: 8 GB Tier (10 Scenarios) vs 20 GB Tier (All 23 Scenarios)")
+        s_lbls = p7_ext["small_tier"]["labels"]
+        l_lbls = p7_ext["large_tier"]["labels"]
+        rich_rows = []
+        for lbl in sorted(set(s_lbls) | set(l_lbls), key=lambda k: l_lbls.get(k, 0), reverse=True):
+            rich_rows.append(
+                {
+                    "Detailed Label": lbl,
+                    "8 GB Tier (10 scenarios)": s_lbls.get(lbl, 0),
+                    "20 GB Tier (23 scenarios)": l_lbls.get(lbl, 0),
+                    "Missing in 8 GB Tier": "YES" if lbl not in s_lbls else "No",
+                }
+            )
+        st.dataframe(pd.DataFrame(rich_rows), use_container_width=True)
 
 
 # ---------------------------------------------------------------------------
@@ -247,6 +264,17 @@ elif page.startswith("4."):
             px.scatter(gdf.head(50), x="out_degree", y="pagerank", size="distinct_peers", color="community_id", hover_name="ip", title="Host Topology: Out-Degree vs PageRank"),
             use_container_width=True,
         )
+
+    neo_q = load_json_if_exists(config.REPORTS_DIR / "neo4j_query_results.json")
+    if neo_q:
+        st.subheader("8 Cypher Query Results & Latencies")
+        q_pick = st.selectbox("Select Cypher Query", sorted(neo_q["results"].keys()))
+        st.caption(f"Execution time: `{neo_q['timings_ms'].get(q_pick, 0)} ms`")
+        q_rows = neo_q["results"].get(q_pick, [])
+        if q_rows:
+            st.dataframe(pd.DataFrame(q_rows), use_container_width=True)
+        else:
+            st.info("0 matching rows on this sample subset (expected for sparse cross-scenario paths).")
 
 
 # ---------------------------------------------------------------------------
@@ -330,26 +358,49 @@ elif page.startswith("6."):
 # PAGE 7: 8 GB vs 20 GB / Scaling Comparison
 # ---------------------------------------------------------------------------
 elif page.startswith("7."):
-    st.title("7. Scaling Study & Learning Curve (Phase 7)")
-    lc_csv = config.REPORTS_DIR / "learning_curve.csv"
+    st.title("7. Scaling Study & Learning Curve (Phase 7: 8 GB vs 20 GB Tier)")
+
+    p7_dir = config.PROJECT_ROOT / "reports" / "phase7"
+    comp_csv = p7_dir / "comparison_table.csv"
+    if comp_csv.exists():
+        st.subheader("Comparison Table: 8 GB Tier (10 Scenarios) vs 20 GB Tier (All 23 Scenarios)")
+        st.dataframe(pd.read_csv(comp_csv), use_container_width=True)
+
+    lc_csv = p7_dir / "learning_curve.csv"
     if not lc_csv.exists():
-        st.warning("Run Phase 7 scaling study first (`python -m src.ml.scaling_study`).")
+        lc_csv = config.REPORTS_DIR / "learning_curve.csv"
+
+    if not lc_csv.exists():
+        st.warning("Run Phase 7 comparison (`python -m src.ml.phase7_compare`) or scaling study (`python -m src.ml.scaling_study`) first.")
     else:
         lc_df = pd.read_csv(lc_csv)
-        st.subheader("Learning Curve: Macro F1 vs Training Volume (3-Seed Mean ± Std)")
-        fig = px.line(
-            lc_df,
-            x="train_rows",
-            y="f1_macro_mean",
-            error_y="f1_macro_std",
-            color="model",
-            markers=True,
-            title="Macro F1 on Fixed Held-Out Scenario Test Set",
-        )
-        st.plotly_chart(fig, use_container_width=True)
+        st.subheader("Learning Curves vs Training Volume (3-Seed Mean +/- Std on Fixed Test Set)")
+        c1, c2 = st.columns(2)
+        with c1:
+            fig_pr = px.line(
+                lc_df,
+                x="train_rows",
+                y="pr_auc_mean",
+                error_y="pr_auc_std",
+                color="model",
+                markers=True,
+                title="PR-AUC vs Training Rows",
+            )
+            st.plotly_chart(fig_pr, use_container_width=True)
+        with c2:
+            fig_f1 = px.line(
+                lc_df,
+                x="train_rows",
+                y="f1_macro_mean",
+                error_y="f1_macro_std",
+                color="model",
+                markers=True,
+                title="Macro F1 (@0.5) vs Training Rows",
+            )
+            st.plotly_chart(fig_f1, use_container_width=True)
         st.dataframe(lc_df, use_container_width=True)
 
     bench_csv = config.REPORTS_DIR / "benchmarks.csv"
     if bench_csv.exists():
-        st.subheader("Infrastructure Benchmarks (`benchmarks.csv`)")
+        st.subheader("Sample Infrastructure Benchmarks (`benchmarks.csv`)")
         st.dataframe(pd.read_csv(bench_csv), use_container_width=True)
